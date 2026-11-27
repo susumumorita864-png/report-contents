@@ -1,132 +1,244 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Next-generation wireless communications</title>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: 'Meiryo', 'Yu Gothic', 'Hiragino Kaku Gothic ProN', sans-serif;
-      font-size: 13px;
-      line-height: 1.25;
-      color: #333;
-      background-color: #fcfcf9;
-      padding: 12px;
-    }
-    .container {
-      max-width: 880px;
-      margin: 0 auto;
-      background-color: white;
-      padding: 18px 20px;
-      border-radius: 10px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
-    }
-    h1 {
-      font-size: 17px;
-      color: #32808d;
-      border-bottom: 1px solid #32808d;
-      padding-bottom: 7px;
-      margin-bottom: 14px;
-      font-weight: bold;
-      line-height: 1.2;
-      letter-spacing: 0.01em;
-    }
-    h2 {
-      font-size: 13px;
-      color: #333;
-      margin-top: 14px;
-      margin-bottom: 8px;
-      padding-left: 0;
-      font-weight: bold;
-      line-height: 1.2;
-    }
-    h3 {
-      font-size: 13px;
-      color: #626c71;
-      margin-top: 14px;
-      margin-bottom: 8px;
-      padding-left: 20px;
-      font-weight: normal;
-      line-height: 1.2;
-    }
-    h4, h5, h6 {
-      font-size: 13px;
-      font-weight: bold;
-      margin-top: 14px;
-      margin-bottom: 4px;
-      line-height: 1.2;
-    }
-    p {
-      margin-bottom: 7px;
-      font-size: 1em;
-      line-height: 1.25;
-    }
-    ul {
-      list-style-type: none;
-      padding-left: 0;
-      margin-bottom: 10px;
-      font-size: 13px;
-      line-height: 1.25;
-    }
-    li {
-      padding: 4px 0;
-      padding-left: 13px;
-      border-bottom: 1px solid #eee;
-      position: relative;
-      font-size: 13px;
-      line-height: 1.25;
-    }
-    li:before {
-      content: "▸";
-      position: absolute;
-      left: 0;
-      color: #32808d;
-      font-weight: bold;
-      font-size: 12px;
-    }
-    .level-2 {
-      padding-left: 20px;
-      font-size: 12px;
-      line-height: 1.15;
-    }
-    .level-3 {
-      padding-left: 26px;
-      font-size: 11px;
-      color: #626c71;
-      line-height: 1.15;
-    }
-    .level-4 {
-      padding-left: 32px;
-      font-size: 11px;
-      color: #888;
-      line-height: 1.15;
-      margin-left: 0;
-    }
-    .h3-item {
-      padding: 0;
-      border-bottom: none;
-      padding-left: 0;
-      margin: 6px 0;
-      font-size: 13px;
-      line-height: 1.2;
-    }
-    .h3-item:before {
-      content: "";
-      display: none;
-    }
-    @media (max-width: 768px) {
-      body { padding: 7px; font-size: 12px; }
-      .container { padding: 6px 3px; }
-      h1 { font-size: 15px; }
-      h2 { font-size: 13px; }
-    }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <h1>Next-generation wireless communications</h1>
-
-  </div>
-</body>
-</html>
+<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>next-generation-wireless-communications</title><style>
+* {box-sizing:border-box;margin:0;padding:0}
+body {font-family:Meiryo,'Yu Gothic',sans-serif;font-size:13px;line-height:1.4;color:#333;background:#fcfcf9;padding:12px}
+main {max-width:900px;margin:auto;padding:20px;background:white;border-radius:10px;box-shadow:0 2px 8px #0001;overflow-wrap:anywhere}
+.build {font-size:11px;font-weight:400;color:#666;background:#f0f7f8;padding:8px;margin-bottom:14px}
+h1 {font-size:20px;font-weight:700;color:#32808d;border-bottom:2px solid #32808d;padding-bottom:10px;margin:24px 0 18px}
+h1.title {margin-top:0;font-size:22px}
+h1.intro-heading {font-size:16px}
+h2 {font-size:16px;font-weight:700;color:#626c71;border-left:3px solid #32808d;padding-left:8px;margin:24px 0 10px}
+h3 {font-size:13px;font-weight:400;color:#333;margin:10px 0 6px 20px;white-space:pre-wrap}
+p {font-weight:400;margin-bottom:8px;white-space:pre-wrap}
+ul {list-style:none;margin-bottom:10px}
+li {font-weight:700;position:relative;padding:5px 0 5px 18px;border-bottom:1px solid #eee}
+li::before {content:'▸';position:absolute;left:0;color:#32808d}
+.level-2 {padding-left:32px}
+.level-3 {padding-left:46px;color:#626c71}
+@media(max-width:768px) {body{padding:7px} main{padding:14px} h1.title{font-size:19px} h2{font-size:15px}}
+</style></head><body><main><div class="build">書式改良版 v4.1 ／ 生成日時：2026-11-27 10:57:59</div><h1 class="title">next-generation-wireless-communications</h1><h1 class="intro-heading">【　緒言　】</h1>
+<h2>1 市場の現在地と成長エンジン:電波は「土管」から「知能基盤」へ</h2>
+<ul>
+<li>1.1 市場の主要トレンドと構造変化</li>
+</ul>
+<h3>①	通信インフラから統合デジタル基盤(通信・AI計算・センシング)へのパラダイムシフト</h3>
+<h3>②	5Gの高速・大容量の限界と6Gの性能目標(100Gbps超・遅延1/10)</h3>
+<h3>③	B2B2X市場(産業IoT・自動運転・ロボティクス)への重心移動</h3>
+<h3>④	通信エリアの3D化(陸・海・空・宇宙)と全地球カバレッジ</h3>
+<h3>⑤	RANのオープン化・仮想化(O-RAN)とベンダーロックイン排除</h3>
+<h3>⑥	ソフトウェア定義・クラウドネイティブ型通信アーキテクチャへの移行</h3>
+<h3>⑦	光技術と無線技術のシームレスな融合</h3>
+<h3>⑧	デジタルツイン社会の基盤としての通信</h3>
+<h3>⑨	超安全・高信頼通信への市場要求の高まり</h3>
+<h3>⑩	5G、5G-Advanced、6Gの世代進化と重なり合う市場の現在地</h3>
+<h3>⑪	成長領域と縮小領域の見取り図(5G SA・NTN・ISAC・従来型RAN・専用HW機器)</h3>
+<ul>
+<li>1.2 市場規模・CAGR・収益ベース</li>
+</ul>
+<h3>①	国内IoTサービス市場規模(2030年度に約22兆円との予測)</h3>
+<h3>②	無線通信機器メーカー市場規模(2030年に約3.3兆円との予測)</h3>
+<h3>③	法人向けモバイルWAN契約数(2030年度に1億5,200万件超との予測)</h3>
+<h3>④	世界の6G・RAN・NTN・MEC市場規模とCAGRの調査機関別比較</h3>
+<h3>⑤	ローカルNW(Wi-Fi・Bluetooth等)とセルラーの規模比較(約12倍との見方)</h3>
+<h3>⑥	収益モデルの変化(回線収入、法人ソリューション、API開放、計算資源販売、衛星直接通信)</h3>
+<h3>⑦	市場をリードするセグメント(用途別・技術別・地域別・事業者別)</h3>
+<h3>⑧	日本・米国・欧州・中国・韓国・インドの市場規模比較</h3>
+<h3>⑨	数値予測の前提条件と確度の整理</h3>
+<ul>
+<li>1.3 成長要因と市場機会</li>
+</ul>
+<h3>①	産業IoT・遠隔監視需要による法人回線の拡大</h3>
+<h3>②	MEC・エッジAIによる基地局の計算資源化</h3>
+<h3>③	ISAC関連市場の立ち上がりと新規収益源</h3>
+<h3>④	NTN・衛星直接通信による未接続領域の収益化</h3>
+<h3>⑤	化合物半導体(InP・GaN)・光電融合デバイスへの波及需要</h3>
+<h3>⑥	グリーンインフラ市場の形成と省電力化投資</h3>
+<h3>⑦	事業機会と投資優先領域のヒートマップ(技術×成熟度×収益性)</h3>
+<h3>⑧	技術・市場・政策の転換点(5G SA普及、3GPP Release 20、WRC、2030年商用化)</h3>
+<h2>2 資本は何に賭けているか:投資・資金調達と未来の分岐点</h2>
+<ul>
+<li>2.1 投資・資金調達動向と関与機関</li>
+</ul>
+<h3>①	通信キャリアの設備投資(CAPEX)サイクルと5G-Advanced前倒し</h3>
+<h3>②	国家予算規模の研究開発ファンド(Beyond 5G推進戦略・基金事業)</h3>
+<h3>③	米・欧・中・韓の6G公的投資とプロジェクト(Hexa-X等)</h3>
+<h3>④	衛星コンステレーション・HAPSへの民間投資とVC調達</h3>
+<h3>⑤	化合物半導体・光電融合・アンテナ素材への投資動向</h3>
+<h3>⑥	O-RAN・ソフトウェア系スタートアップの資金調達とM&amp;A</h3>
+<h3>⑦	ソブリンファンド・インフラファンド・PEによる通信資産投資</h3>
+<h3>⑧	周波数オークション・割当コストと投資回収の関係</h3>
+<h3>⑨	資金・技術・特許・データのフロー図(政府→研究機関→ベンダー→キャリア→顧客)</h3>
+<h3>⑩	設備過剰・投資回収遅延を見極める指標</h3>
+<ul>
+<li>2.2 近未来シナリオ:ベース・上振れ・下振れ</li>
+</ul>
+<h3>①	ベースシナリオ:5G-Advancedから6Gへ段階移行し2030年頃に初期商用化</h3>
+<h3>②	上振れシナリオ:AIネイティブ・NTN・ISACが新収益源として早期に立ち上がる</h3>
+<h3>③	下振れシナリオ:投資回収難・標準分断・周波数調整遅延・地政学による減速</h3>
+<h3>④	シナリオを分岐させる先行指標とトリガー(周波数割当、3GPP仕様、CAPEX、端末対応)</h3>
+<h3>⑤	AI Native Networkの完成と自律運用</h3>
+<h3>⑥	空・海・宇宙を含む3D通信グリッド社会</h3>
+<h3>⑦	災害時に数分で構築される衛星・HAPSバックアップ網</h3>
+<h3>⑧	距離を意識しない遠隔操作・遠隔手術環境</h3>
+<h3>⑨	スマホを超えるウェアラブル・空間コンピューティング端末</h3>
+<h3>⑩	センシング通信によるカメラ不要の見守り・防犯</h3>
+<h3>⑪	環境発電型IoTと電池レス社会</h3>
+<h3>⑫	計算資源の究極の分散化と動的リソース結集</h3>
+<h3>⑬	環境データによる高確度予測システム</h3>
+<h3>⑭	Mind-to-Mind通信など長期ビジョンの現実性評価</h3>
+<h2>3 競争のルールを読む:業界構造とバリューチェーン</h2>
+<ul>
+<li>3.1 業界別の構造変化</li>
+</ul>
+<h3>①	通信事業者:土管化からの脱却とAI・データ統合型サービス</h3>
+<h3>②	通信機器ベンダー:O-RAN時代のシェア防衛とAIネイティブSON</h3>
+<h3>③	クラウドベンダー:コアネットワークのホスティングと通信の裏側支配</h3>
+<h3>④	半導体・デバイス:テラヘルツ・省電力に向けた化合物半導体投資</h3>
+<h3>⑤	宇宙・航空:LEOコンステレーションとHAPSによるNTN構築競争</h3>
+<h3>⑥	自動車OEM:SDVとV2Xモジュール標準搭載</h3>
+<h3>⑦	光通信:IOWNとオール光ネットワークの国際標準化</h3>
+<h3>⑧	計測器メーカー:生成AIを用いたテスト・測定の高度化</h3>
+<h3>⑨	スマートシティ:透明アンテナ・街灯基地局による高密度整備</h3>
+<h3>⑩	メディア・コンテンツ:XR制作パイプラインと没入型体験への布石</h3>
+<ul>
+<li>3.2 バリューチェーンと連携構造</li>
+</ul>
+<h3>①	端末・チップ・基地局・コア・クラウド・サービスの価値配分</h3>
+<h3>②	周波数・設備・データ・計算資源のフロー構造図</h3>
+<h3>③	ネットワーク共有・タワーカンパニー・中立ホスト事業の台頭</h3>
+<h3>④	通信×AI×クラウド×半導体の異業種連携モデル</h3>
+<h3>⑤	参入・提携・投資・撤退の戦略的選択肢(事業者タイプ別)</h3>
+<h2>4 技術の最前線:周波数・アンテナ・AI・光のブレークスルー</h2>
+<ul>
+<li>4.1 無線物理層とアンテナ技術</li>
+</ul>
+<h3>①	テラヘルツ波(100GHz〜10THz)通信の可能性と限界</h3>
+<h3>②	サブテラヘルツ帯・上位6GHz帯・ミリ波の使い分け</h3>
+<h3>③	超大規模MIMO(Ultra-Massive MIMO)</h3>
+<h3>④	Cell-Free Massive MIMOとセルの境界消失</h3>
+<h3>⑤	RIS(インテリジェント反射面)による死角解消</h3>
+<h3>⑥	フルデュプレックス(全二重)無線</h3>
+<h3>⑦	光無線通信(空間光通信)</h3>
+<h3>⑧	テラヘルツRFIC・化合物半導体デバイス</h3>
+<h3>⑨	新波形・符号化・変復調と物理層の再設計</h3>
+<ul>
+<li>4.2 AI・センシング・計算の融合</li>
+</ul>
+<h3>①	AI for RAN(Layer 1 AI最適化)</h3>
+<h3>②	AIネイティブ6Gコアとネットワーク自律運用</h3>
+<h3>③	ISAC:通信とセンシングの融合技術</h3>
+<h3>④	MEC・エッジコンピューティングとAI統合</h3>
+<h3>⑤	デジタルツイン・ネットワークシミュレータ</h3>
+<h3>⑥	ボリュメトリックビデオ伝送プロトコルと没入型コーデック</h3>
+<h3>⑦	セマンティック通信・意味伝送という新パラダイム</h3>
+<h3>⑧	通信特化DPU・AIアクセラレータとGPU基地局(AI-RAN)</h3>
+<h3>⑨	環境発電・ワイヤレス給電とバックスキャッタ通信</h3>
+<ul>
+<li>4.3 ネットワーク基盤・非地上系・セキュリティ</li>
+</ul>
+<h3>①	IOWN・オール光ネットワーク(APN)と光電融合</h3>
+<h3>②	NTN:静止軌道・LEO・HAPSの連携</h3>
+<h3>③	衛星直接通信(Direct-to-Device)とスマートフォン統合</h3>
+<h3>④	O-RANのインターフェース標準とマルチベンダー運用</h3>
+<h3>⑤	量子通信・QKDと量子耐性暗号(PQC)</h3>
+<h3>⑥	ゼロトラスト・アーキテクチャの通信網への適用</h3>
+<h3>⑦	超低消費電力化技術(省電力半導体・スリープ制御・AI電力最適化)</h3>
+<h3>⑧	ネットワークスライシングと用途別品質保証</h3>
+<h2>5 勢力図を読む:主要プレーヤーの戦略とポジション</h2>
+<ul>
+<li>5.1 通信事業者・国内勢の戦略</li>
+</ul>
+<h3>①	ソフトバンク:AI for RANとテラヘルツ・センシング実証</h3>
+<h3>②	NTTグループ:IOWN構想と2028年共通基盤確立ロードマップ</h3>
+<h3>③	KDDI:Beyond 5G/6Gホワイトペーパーと五感転送ビジョン</h3>
+<h3>④	楽天モバイル:完全仮想化ネットワークとSymphonyの海外展開</h3>
+<h3>⑤	国内ベンダー・計測器・部材メーカー(NEC・富士通・アンリツ等)の位置づけ</h3>
+<h3>⑥	日本企業の競争優位・劣位と提携余地</h3>
+<ul>
+<li>5.2 海外ベンダー・デバイス・衛星・IT勢</li>
+</ul>
+<h3>①	Nokia・Ericsson:Hexa-XとAIネイティブ6G標準化</h3>
+<h3>②	Huawei・ZTE:6G基礎特許の出願と国家戦略</h3>
+<h3>③	Samsung Electronics:6Gビジョンとテラヘルツ RFIC</h3>
+<h3>④	Qualcomm・Apple:モデムAI推論と衛星通信の統合</h3>
+<h3>⑤	SpaceX(Starlink)・Amazon(Project Kuiper)ほかLEO勢の覇権争い</h3>
+<h3>⑥	NVIDIA:AI-on-5G/6GとAI-RAN構想</h3>
+<h3>⑦	AWS・Azure・Google Cloud:通信クラウドとコア機能ホスティング</h3>
+<h3>⑧	研究機関・大学・アライアンス(Next G Alliance・6G-IA・Beyond 5G推進コンソーシアム等)</h3>
+<h3>⑨	競争ポジションマップ(通信事業者型/ベンダー型/IT型/衛星型/半導体型)</h3>
+<h3>⑩	勢力図を動かす先行指標(特許出願、標準寄書、基地局シェア、衛星打ち上げ数)</h3>
+<h2>6 応用が広がる:用途別インサイトと実装事例</h2>
+<ul>
+<li>6.1 産業・モビリティ・医療</li>
+</ul>
+<h3>①	スマートファクトリー:ロボット・AGVのミリ秒協調制御</h3>
+<h3>②	遠隔医療・遠隔手術と超信頼通信</h3>
+<h3>③	高度自動運転・協調モビリティとV2X</h3>
+<h3>④	空飛ぶクルマ(eVTOL)・ドローン運航の3D通信</h3>
+<h3>⑤	物流・港湾・建設・鉱業の自動化</h3>
+<h3>⑥	業種別ROIと導入効果の定量指標比較</h3>
+<ul>
+<li>6.2 社会・環境・生活・極限環境</li>
+</ul>
+<h3>①	イマーシブ・エンターテインメントとホログラム通信</h3>
+<h3>②	農業・水産業の高精度環境モニタリング</h3>
+<h3>③	災害監視と自動レスキュー網(電波センシング)</h3>
+<h3>④	スマートリテール・無人店舗の高度化</h3>
+<h3>⑤	極限環境(深海・月面・宇宙)の通信と資源開発</h3>
+<h3>⑥	スマートシティ・公共インフラ・エネルギー管理</h3>
+<h3>⑦	見守り・ヘルスケアとセンシング通信の社会実装</h3>
+<h2>7 障壁を越える:課題・リスクと対処</h2>
+<ul>
+<li>7.1 技術・経済上の課題</li>
+</ul>
+<h3>①	高周波数帯の伝搬限界とインフラ整備コスト</h3>
+<h3>②	超低消費電力化の技術的パラドックス</h3>
+<h3>③	複雑化するシステムのAI自律制御とブラックボックス化リスク</h3>
+<h3>④	端末・チップ・アンテナの発熱・コスト・小型化の壁</h3>
+<h3>⑤	投資回収モデルと収益化の不確実性</h3>
+<h3>⑥	障壁の優先度と解消難易度のマトリクス</h3>
+<ul>
+<li>7.2 社会・倫理・サプライチェーン</li>
+</ul>
+<h3>①	デジタルディバイドの再拡大</h3>
+<h3>②	センシングによるプライバシー侵害と倫理的ハードル</h3>
+<h3>③	地政学とサプライチェーン分断(ベンダー排除・輸出管理)</h3>
+<h3>④	人材不足(無線・AI・光の横断人材)</h3>
+<h3>⑤	電波ばく露と健康影響への社会的受容</h3>
+<h3>⑥	環境負荷・ESG・衛星デブリ・天文観測への影響</h3>
+<h2>8 ルールが変わる:周波数・標準化・ガバナンス</h2>
+<ul>
+<li>8.1 周波数・標準化</li>
+</ul>
+<h3>①	WRCとITU-Rによる6G新周波数帯の調整</h3>
+<h3>②	3GPP Release 20以降の6G仕様策定と標準化覇権</h3>
+<h3>③	特許・SEP・ライセンス料率の動向</h3>
+<h3>④	O-RAN ALLIANCE・IOWN Global Forum等の標準化連携</h3>
+<h3>⑤	規制施行時期と企業対応のタイムライン</h3>
+<ul>
+<li>8.2 法規制・セキュリティ・安全基準</li>
+</ul>
+<h3>①	セキュリティ法制とサイバー防衛の強化</h3>
+<h3>②	量子時代を見据えた暗号移行政策</h3>
+<h3>③	O-RAN時代の責任分界点と法的ガイドライン</h3>
+<h3>④	電波ばく露(SAR等)の安全基準と国際合意</h3>
+<h3>⑤	データ保護・プライバシー法制とセンシングデータの扱い</h3>
+<h3>⑥	各国の6G国家戦略・産業政策の比較</h3>
+<h2>9 2030年への航路:ロードマップ・KPI・アクションプラン</h2>
+<ul>
+<li>9.1 実装ロードマップとKPI</li>
+</ul>
+<h3>①	2027〜2030年の技術・市場・政策の段階別ロードマップ</h3>
+<h3>②	事業者タイプ別マイルストーンと成功条件</h3>
+<h3>③	経営層KPI(ARPU、CAPEX効率、法人売上比率、電力原単位)</h3>
+<h3>④	現場部門KPI(実証件数、通信品質、稼働率、障害復旧時間)</h3>
+<h3>⑤	実証からPoC、商用展開へのスケール戦略</h3>
+<h3>⑥	組織・人材・パートナー体制の再設計</h3>
+<ul>
+<li>9.2 経営層・現場への示唆</li>
+</ul>
+<h3>①	経営層が今期判断すべき投資・提携・撤退</h3>
+<h3>②	事業責任者向けの優先領域・ポジション選定基準</h3>
+<h3>③	実務部門向けの企画・調達・運用・セキュリティチェックリスト</h3>
+<h3>④	注視すべき先行指標ダッシュボード</h3>
+<h3>⑤	キャリア・ベンダー・半導体・衛星・クラウド・投資家別の推奨アクション</h3>
+<p>［以上］</p></main></body></html>

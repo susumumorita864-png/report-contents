@@ -1,132 +1,339 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Agent-based factory</title>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: 'Meiryo', 'Yu Gothic', 'Hiragino Kaku Gothic ProN', sans-serif;
-      font-size: 13px;
-      line-height: 1.25;
-      color: #333;
-      background-color: #fcfcf9;
-      padding: 12px;
-    }
-    .container {
-      max-width: 880px;
-      margin: 0 auto;
-      background-color: white;
-      padding: 18px 20px;
-      border-radius: 10px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
-    }
-    h1 {
-      font-size: 17px;
-      color: #32808d;
-      border-bottom: 1px solid #32808d;
-      padding-bottom: 7px;
-      margin-bottom: 14px;
-      font-weight: bold;
-      line-height: 1.2;
-      letter-spacing: 0.01em;
-    }
-    h2 {
-      font-size: 13px;
-      color: #333;
-      margin-top: 14px;
-      margin-bottom: 8px;
-      padding-left: 0;
-      font-weight: bold;
-      line-height: 1.2;
-    }
-    h3 {
-      font-size: 13px;
-      color: #626c71;
-      margin-top: 14px;
-      margin-bottom: 8px;
-      padding-left: 20px;
-      font-weight: normal;
-      line-height: 1.2;
-    }
-    h4, h5, h6 {
-      font-size: 13px;
-      font-weight: bold;
-      margin-top: 14px;
-      margin-bottom: 4px;
-      line-height: 1.2;
-    }
-    p {
-      margin-bottom: 7px;
-      font-size: 1em;
-      line-height: 1.25;
-    }
-    ul {
-      list-style-type: none;
-      padding-left: 0;
-      margin-bottom: 10px;
-      font-size: 13px;
-      line-height: 1.25;
-    }
-    li {
-      padding: 4px 0;
-      padding-left: 13px;
-      border-bottom: 1px solid #eee;
-      position: relative;
-      font-size: 13px;
-      line-height: 1.25;
-    }
-    li:before {
-      content: "▸";
-      position: absolute;
-      left: 0;
-      color: #32808d;
-      font-weight: bold;
-      font-size: 12px;
-    }
-    .level-2 {
-      padding-left: 20px;
-      font-size: 12px;
-      line-height: 1.15;
-    }
-    .level-3 {
-      padding-left: 26px;
-      font-size: 11px;
-      color: #626c71;
-      line-height: 1.15;
-    }
-    .level-4 {
-      padding-left: 32px;
-      font-size: 11px;
-      color: #888;
-      line-height: 1.15;
-      margin-left: 0;
-    }
-    .h3-item {
-      padding: 0;
-      border-bottom: none;
-      padding-left: 0;
-      margin: 6px 0;
-      font-size: 13px;
-      line-height: 1.2;
-    }
-    .h3-item:before {
-      content: "";
-      display: none;
-    }
-    @media (max-width: 768px) {
-      body { padding: 7px; font-size: 12px; }
-      .container { padding: 6px 3px; }
-      h1 { font-size: 15px; }
-      h2 { font-size: 13px; }
-    }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <h1>Agent-based factory</h1>
-
-  </div>
-</body>
-</html>
+<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>agent-based-factory</title><style>
+* {box-sizing:border-box;margin:0;padding:0}
+body {font-family:Meiryo,'Yu Gothic',sans-serif;font-size:13px;line-height:1.4;color:#333;background:#fcfcf9;padding:12px}
+main {max-width:900px;margin:auto;padding:20px;background:white;border-radius:10px;box-shadow:0 2px 8px #0001;overflow-wrap:anywhere}
+.build {font-size:11px;font-weight:400;color:#666;background:#f0f7f8;padding:8px;margin-bottom:14px}
+h1 {font-size:20px;font-weight:700;color:#32808d;border-bottom:2px solid #32808d;padding-bottom:10px;margin:24px 0 18px}
+h1.title {margin-top:0;font-size:22px}
+h1.intro-heading {font-size:16px}
+h2 {font-size:16px;font-weight:700;color:#626c71;border-left:3px solid #32808d;padding-left:8px;margin:24px 0 10px}
+h3 {font-size:13px;font-weight:400;color:#333;margin:10px 0 6px 20px;white-space:pre-wrap}
+p {font-weight:400;margin-bottom:8px;white-space:pre-wrap}
+ul {list-style:none;margin-bottom:10px}
+li {font-weight:700;position:relative;padding:5px 0 5px 18px;border-bottom:1px solid #eee}
+li::before {content:'▸';position:absolute;left:0;color:#32808d}
+.level-2 {padding-left:32px}
+.level-3 {padding-left:46px;color:#626c71}
+@media(max-width:768px) {body{padding:7px} main{padding:14px} h1.title{font-size:19px} h2{font-size:15px}}
+</style></head><body><main><div class="build">書式改良版 v4.1 ／ 生成日時：2026-11-27 10:57:59</div><h1 class="title">agent-based-factory</h1><h1 class="intro-heading">【　緒言　】</h1>
+<h2>1 市場の全体像と成長構造 ― 規模・収益モデル・成長セグメント</h2>
+<ul>
+<li>1.1 市場の現在地と成長ドライバー</li>
+</ul>
+<h3>①	市場の現在地と構造変化(ダッシュボードからエージェントへ、2026年の実装元年)</h3>
+<h3>②	市場範囲の定義と境界(産業用AIエージェント/フィジカルAI/スマートファクトリー関連)</h3>
+<h3>③	産業用AIエージェント市場規模(2025年55億ドル→2030年168億ドル)</h3>
+<h3>④	AIエージェント全体市場(2025年76〜78億ドル→2030年526億ドル、CAGR 46.3%)</h3>
+<h3>⑤	産業セグメントの最速成長(2026〜2033年CAGR 49.2%)</h3>
+<h3>⑥	長期市場ポテンシャル(エージェント型AI 2035年107億ドル、フィジカルAI 2035年80億ドル)の前提条件</h3>
+<h3>⑦	調査機関間の予測差異と定義の違い</h3>
+<h3>⑧	産業用ロボット市場の過去最高更新(2026年1月・IFR報告、167億ドル)</h3>
+<h3>⑨	導入意向の調査結果(74%が今後2年以内に導入計画、58%が既にフィジカルAIを使用:Deloitte)</h3>
+<h3>⑩	収益ベースの構造(ライセンス・SFaaS・サブスク・成果課金・SI)</h3>
+<h3>⑪	市場をリードするセグメントと成長機会</h3>
+<h3>⑫	成長領域と縮小領域の見極め</h3>
+<h3>⑬	推進要因(ダウンタイム削減・労働力不足・技能継承・再工業化)</h3>
+<h3>⑭	阻害要因(レガシー統合・初期投資・データ品質・組織変革抵抗)</h3>
+<h3>⑮	PoCから本番展開への壁とROI検証</h3>
+<h3>⑯	米国製造業・半導体・製薬への1.2兆ドル設備投資宣言の背景</h3>
+<h3>⑰	技術・市場・政策上の転換点(年表)</h3>
+<h3>⑱	事業機会マップ(業種×用途×導入難易度)</h3>
+<h3>⑲	経営層向け要点サマリー(市場機会と主要リスク)</h3>
+<h2>2 資本の流れと投資家マップ ― 設備投資・サブスク・ベンダー資金</h2>
+<ul>
+<li>2.1 投資・資金調達動向と投資機関</li>
+</ul>
+<h3>①	製造業の設備投資動向とエージェント型工場向け予算配分</h3>
+<h3>②	SFaaS(スマートファクトリー・アズ・ア・サービス)とサブスクリプション型収益モデル</h3>
+<h3>③	ハイパースケーラー・プラットフォーマーの投資(Microsoft・NVIDIA・Google)</h3>
+<h3>④	産業用AI・フィジカルAIスタートアップの資金調達</h3>
+<h3>⑤	ロボティクス企業への投資(Physical Intelligence・Agility・Figure AI等)</h3>
+<h3>⑥	主要VC・CVC・PE・政府系ファンドのポートフォリオ</h3>
+<h3>⑦	日本・米国・EU・中国の産業政策と補助金</h3>
+<h3>⑧	投資対効果(ROI)の定量的検証手法(MTTR削減・OEE向上・スクラップ削減)</h3>
+<h3>⑨	グローバル拠点への水平展開の投資モデル</h3>
+<h3>⑩	評価額・M&amp;A・撤退事例の分析</h3>
+<h3>⑪	投資優先領域のスコアリング(成熟度×効果の大きさ×導入容易性)</h3>
+<h3>⑫	デューデリジェンスの観点(データ基盤・OT統合・安全認証・ベンダーロックイン)</h3>
+<h3>⑬	投資判断のKPIと先行指標</h3>
+<h3>⑭	参入・提携・投資・撤退の戦略的選択肢</h3>
+<h3>⑮	資金・データ・技術のフロー図</h3>
+<h2>3 エコシステムの構築者 ― プラットフォームと主要プレーヤー</h2>
+<ul>
+<li>3.1 主要企業・パートナーシップの戦略</li>
+</ul>
+<h3>①	競争ポジション・マップ(プラットフォーム×SI×OT×ロボット)</h3>
+<h3>②	アクセンチュア:Factory Agents and Analyticsの概要と戦略</h3>
+<h3>③	アバナード:アクセンチュアとマイクロソフトの合弁企業の役割</h3>
+<h3>④	マイクロソフト:Azure・Fabric・Foundry・Copilot統合の製造業DX戦略</h3>
+<h3>⑤	Azure OpenAI Serviceの産業応用</h3>
+<h3>⑥	NVIDIA:Omniverse・Isaac・Physical AI Data Factory</h3>
+<h3>⑦	Siemens:Xcelerator・Omniverse対応デジタルツイン</h3>
+<h3>⑧	SAP:ERP×エージェントAI統合</h3>
+<h3>⑨	Rockwell Automation・GE Digital・Honeywell・PTC</h3>
+<h3>⑩	Palantir AIP・C3 AI・Google Cloud(Manufacturing AI・A2A・Gemini)</h3>
+<h3>⑪	ファナック:NVIDIAとのデジタルツイン・ロボット連携</h3>
+<h3>⑫	三菱電機・日立製作所・オムロン・NEC</h3>
+<h3>⑬	先行導入事例:Kruger・Nissha Metallizing Solutions・Suzano・Danfoss・Elanco</h3>
+<h3>⑭	主要企業の提携・M&amp;Aネットワーク図</h3>
+<h3>⑮	プレイヤー別SWOT比較表</h3>
+<h3>⑯	参入障壁と競争優位の源泉</h3>
+<h3>⑰	日本企業の勝ち筋と空白領域</h3>
+<h3>⑱	新規参入者の類型と成功条件</h3>
+<h2>4 工場知性化の号砲 ― エージェント型工場の概念と定義</h2>
+<ul>
+<li>4.1 本質・定義・従来型との差異</li>
+</ul>
+<h3>①	エージェント型工場(Agentic Factory)の定義と概要</h3>
+<h3>②	「ダッシュボードを超えた工場インテリジェンス」というパラダイムシフト</h3>
+<h3>③	従来の製造分析・監視ツールとの本質的差異</h3>
+<h3>④	人・機械・AIエージェント・データのシームレスな連携という設計思想</h3>
+<h3>⑤	自律型マニュファクチャリングへの進化論的位置づけ</h3>
+<h3>⑥	コパイロットから自律エージェントへの進化の文脈</h3>
+<h3>⑦	ゴール指向型AIと従来のif-thenスクリプトの違い</h3>
+<h3>⑧	デジタルアセンブリラインの概念</h3>
+<h3>⑨	マルチエージェントシステム(MAS)の工場への適用</h3>
+<h3>⑩	エージェント型AI4段階(知覚→生成→エージェント→フィジカル)における位置づけ</h3>
+<h3>⑪	「工場がAI搭載の思考機械になる」宣言(2025年GTC)の意味</h3>
+<h3>⑫	インダストリー4.0から5.0への連続性</h3>
+<h3>⑬	「2026年:AIエージェント実装元年」という産業界の認識</h3>
+<h3>⑭	3大課題(ダウンタイム・労働力不足・技能継承)への対応</h3>
+<h3>⑮	自律度レベルの段階モデルと導入ロードマップ</h3>
+<h3>⑯	概念比較表(従来MES/予知保全/エージェント型工場)</h3>
+<h2>5 稼働を止めるな ― ダウンタイム撲滅とOEE最大化</h2>
+<ul>
+<li>5.1 保全・稼働率向上の機能群</li>
+</ul>
+<h3>①	ダウンタイム(計画外停止)の削減:主目的</h3>
+<h3>②	OEE最大化とAIエージェントの寄与</h3>
+<h3>③	MTTR 10〜15%削減の先行事例(Kruger)</h3>
+<h3>④	リアルタイム稼働状況の可視化と閾値監視</h3>
+<h3>⑤	異常検知(Anomaly Detection)</h3>
+<h3>⑥	根本原因分析(RCA)の自動化</h3>
+<h3>⑦	トラブルシューティング支援と初期診断の自動化</h3>
+<h3>⑧	現場オペレーター向け推奨対応策(Prescriptive Actions)</h3>
+<h3>⑨	保全チケットの自動発行(CMMS・EAM連携)</h3>
+<h3>⑩	予備部品の自動発注(MRO調達との統合)</h3>
+<h3>⑪	予知保全(Predictive Maintenance)</h3>
+<h3>⑫	処方型保全(Prescriptive Maintenance)</h3>
+<h3>⑬	スマート保全:ダウンタイムゼロを目指す戦略</h3>
+<h3>⑭	残存寿命(RUL)予測と計画保全の最適化</h3>
+<h3>⑮	FMEA文書のAI活用(RAGによる検索高度化)</h3>
+<h3>⑯	保全KPIと効果測定フレームワーク</h3>
+<h3>⑰	導入前後の効果比較表</h3>
+<h2>6 データが工場を読む ― 統合データ基盤と解析エンジン</h2>
+<ul>
+<li>6.1 データ収集・統合・分析基盤</li>
+</ul>
+<h3>①	構造化データ(MES・センサー)と非構造化データ(マニュアル・記録)の統合</h3>
+<h3>②	機械の過去挙動分析(時系列データ)</h3>
+<h3>③	MESとの双方向連携</h3>
+<h3>④	ERPデータの横断分析</h3>
+<h3>⑤	PLCデータの収集と活用</h3>
+<h3>⑥	SCADAとの統合</h3>
+<h3>⑦	ヒストリアン(時系列データベース)</h3>
+<h3>⑧	状態監視システム(振動・温度・圧力)</h3>
+<h3>⑨	EAM・CMMSとの連携</h3>
+<h3>⑩	Microsoft Fabricによる統合データ基盤</h3>
+<h3>⑪	Microsoft Foundryによる複数データソース横断推論</h3>
+<h3>⑫	データパイプラインとリアルタイムストリーミング</h3>
+<h3>⑬	データレイク・データメッシュの製造業適用</h3>
+<h3>⑭	エッジでのデータ前処理とクラウドへの選択的転送</h3>
+<h3>⑮	産業用時系列DB(OSIsoft PI・InfluxDB等)との連携</h3>
+<h3>⑯	インシデント履歴の自動ドキュメント化とナレッジベース構築</h3>
+<h3>⑰	MCP(Model Context Protocol)による現場リアルタイムデータ接続</h3>
+<h3>⑱	データ品質・ラベリング不足という最大課題への対応</h3>
+<h2>7 エージェントの頭脳 ― AI・LLM・マルチモーダル技術基盤</h2>
+<ul>
+<li>7.1 技術スタックの全体像</li>
+</ul>
+<h3>①	製造業向け生成AIの応用形態</h3>
+<h3>②	LLMの製造業応用:根拠あり推論と意思決定</h3>
+<h3>③	RAGによる設備マニュアル・保全記録の高度検索</h3>
+<h3>④	マルチモーダルAI(画像・振動・音声・テキスト)</h3>
+<h3>⑤	AI Vision(外観検査・異常検知)</h3>
+<h3>⑥	自然言語インターフェース(現場音声入力・会話型操作)</h3>
+<h3>⑦	コンテキストウィンドウ拡張(100万トークン超)と長期記憶</h3>
+<h3>⑧	マルチエージェントオーケストレーション</h3>
+<h3>⑨	A2Aプロトコル:異なるベンダー間の標準通信</h3>
+<h3>⑩	エージェントのプランニングと実行の分離設計</h3>
+<h3>⑪	強化学習(RL)による生産プロセス最適化</h3>
+<h3>⑫	Sim-to-Real転移の工場適用</h3>
+<h3>⑬	小型・軽量LLM(蒸留・量子化)のエッジ展開</h3>
+<h3>⑭	Human-in-the-Loop(最終承認)設計</h3>
+<h3>⑮	役割・状況に応じたパーソナライズドガイダンス</h3>
+<h3>⑯	エージェントのメモリ管理(短期・長期・エピソード記憶)</h3>
+<h3>⑰	合成データによる製造AI学習データの拡充</h3>
+<h3>⑱	エージェントの評価・監視・ガバナンス(AgentOps)</h3>
+<h2>8 動く知性 ― フィジカルAIとロボティクスの融合</h2>
+<ul>
+<li>8.1 ロボット・AMR・ヒューマノイドとの統合</li>
+</ul>
+<h3>①	フィジカルAI:現実世界で行動するAIの総称</h3>
+<h3>②	「フィジカルAIのChatGPT的瞬間」(CES 2026)</h3>
+<h3>③	NVIDIA Omniverse:工場スケールのデジタルツイン基盤</h3>
+<h3>④	NVIDIA Mega Omniverse Blueprint</h3>
+<h3>⑤	NVIDIA Physical AI Data Factory Blueprint(2026年3月発表)</h3>
+<h3>⑥	NVIDIA Isaac:シミュレーション・学習・デプロイ統合基盤</h3>
+<h3>⑦	AMRのエージェント連携と動的ルーティング</h3>
+<h3>⑧	協働ロボットの最適制御とエージェントAIの融合</h3>
+<h3>⑨	ヒューマノイドの製造現場実装(Atlas・2028年計画)</h3>
+<h3>⑩	Agility Robotics・Amazon Robotics・Figure AIの動向</h3>
+<h3>⑪	Physical Intelligenceの汎用ロボット脳</h3>
+<h3>⑫	FANUCとFoxconn FiiのOmniverse連携</h3>
+<h3>⑬	Accenture Physical AI Orchestrator(Belden社の事例)</h3>
+<h3>⑭	自律型ロボットの安全認証・機能安全(IEC 62061・ISO 13849)</h3>
+<h3>⑮	ロボットによる3K作業の代替と作業者の役割転換</h3>
+<h3>⑯	ロボティクス市場の長期拡大予測</h3>
+<h3>⑰	ロボット導入ROIとエージェント統合の効果</h3>
+<h2>9 虚実一体 ― デジタルツインと工場シミュレーション</h2>
+<ul>
+<li>9.1 仮想空間モデルの構築・活用・進化</li>
+</ul>
+<h3>①	デジタルツインの工場全体への適用</h3>
+<h3>②	アセットツインからファクトリーツインへの進化</h3>
+<h3>③	Siemens Xcelerator × NVIDIA Omniverse</h3>
+<h3>④	Caterpillar・Toyota・TSMC・Foxconn・Lucid Motorsの活用事例</h3>
+<h3>⑤	ライブデジタルツイン(リアルタイム同期)</h3>
+<h3>⑥	工場レイアウト最適化と生産計画の事前検証</h3>
+<h3>⑦	仮想コミッショニング</h3>
+<h3>⑧	デジタルツインによる省エネ・カーボン排出最適化</h3>
+<h3>⑨	製品ライフサイクルツイン</h3>
+<h3>⑩	クラウドとエッジの協調ハイブリッドデジタルツイン</h3>
+<h3>⑪	合成データ生成とSim-to-Real</h3>
+<h3>⑫	3Dリアルタイム可視化(AR/MR統合)</h3>
+<h3>⑬	デジタルツイン成熟度評価とKPI</h3>
+<h3>⑭	デジタルツイン導入ROIの試算</h3>
+<h2>10 神経ネットワーク ― 工場通信インフラと接続性</h2>
+<ul>
+<li>10.1 通信・ネットワーク・プロトコル</li>
+</ul>
+<h3>①	ローカル5Gのエージェント型工場基盤への活用</h3>
+<h3>②	OPC UAによるデータ標準化</h3>
+<h3>③	TSNによる決定論的リアルタイム通信</h3>
+<h3>④	MQTT・AMQP・Sparkplug Bによるメッセージング</h3>
+<h3>⑤	工場内エッジコンピューティング基盤の設計</h3>
+<h3>⑥	クラウド・ハイブリッド環境の役割分担設計</h3>
+<h3>⑦	IT/OTコンバージェンスと統合アーキテクチャ</h3>
+<h3>⑧	Ethernetベース工場内フラットネットワーク化</h3>
+<h3>⑨	産業用無線通信(Wi-Fi 6E・プライベート5G)の選択と設計</h3>
+<h3>⑩	帯域幅管理とQoS設計</h3>
+<h3>⑪	通信方式選定の比較表</h3>
+<h2>11 守る知性 ― OTセキュリティと工場サイバー防衛</h2>
+<ul>
+<li>11.1 エージェント型工場のセキュリティ戦略</li>
+</ul>
+<h3>①	OTセキュリティの重要性</h3>
+<h3>②	製造業がサイバー攻撃の最大標的になっている現実(2026年)</h3>
+<h3>③	ゼロトラスト工場の設計原則</h3>
+<h3>④	IT/OTコンバージェンスによる攻撃面の拡大と対応</h3>
+<h3>⑤	産業用SOCとエージェントによる自動脅威対応</h3>
+<h3>⑥	AIによるゼロデイ脆弱性の自動発見とアラートトリアージ</h3>
+<h3>⑦	AIを悪用したフィッシング・ソーシャルエンジニアリング対策</h3>
+<h3>⑧	エージェントへのプロンプトインジェクション・マニピュレーション対策</h3>
+<h3>⑨	PLC・SCADAの脆弱性管理とパッチ適用の自動化</h3>
+<h3>⑩	データガバナンスとプライバシー保護</h3>
+<h3>⑪	ファームウェア改ざん検知(整合性監視)</h3>
+<h3>⑫	セキュアバイデザインの調達基準</h3>
+<h3>⑬	権限管理・エージェントのアイデンティティと監査</h3>
+<h3>⑭	サイバーインシデント時の事業継続計画(BCP)</h3>
+<h2>12 現場との対話 ― UX・人間協調設計と作業者体験</h2>
+<ul>
+<li>12.1 作業者とエージェントの協調</li>
+</ul>
+<h3>①	現場ファーストのUX/UIデザイン(会話型インターフェース)</h3>
+<h3>②	役割・状況適応型ガイダンス</h3>
+<h3>③	「戦略的オーケストレーター」への役割転換</h3>
+<h3>④	繰り返し作業のエージェント委譲と戦略業務への集中</h3>
+<h3>⑤	Human-in-the-Loopによる最終判断の人間保持</h3>
+<h3>⑥	作業員のAIリテラシー・アップスキリング戦略</h3>
+<h3>⑦	熟練技能者のナレッジ継承(暗黙知のデジタル化)</h3>
+<h3>⑧	ARグラス・スマートデバイスによる視覚的表示</h3>
+<h3>⑨	SOPの動的更新(ナレッジベースとの同期)</h3>
+<h3>⑩	多言語対応・グローバル拠点の多様な作業者への対応</h3>
+<h3>⑪	労働力不足(2030年問題)への対応</h3>
+<h3>⑫	ハックアソン・フィールドデーの実施効果</h3>
+<h3>⑬	「デジタルハブ」構築:AIアイデア交換・リーダーボードによる現場イノベーション</h3>
+<h3>⑭	労使関係・変革マネジメントの論点</h3>
+<h2>13 品質と生産性の両立 ― 製造プロセスの高度最適化</h2>
+<ul>
+<li>13.1 品質・計画・エネルギーの最適化</li>
+</ul>
+<h3>①	品質予測(Predictive Quality)</h3>
+<h3>②	歩留まり向上とスクラップ・手直しの削減</h3>
+<h3>③	リアルタイム品質制御(SPC×AI)</h3>
+<h3>④	非破壊検査(NDT)のAI画像解析</h3>
+<h3>⑤	AIによる生産計画の動的最適化</h3>
+<h3>⑥	在庫管理自動化と需要予測の統合</h3>
+<h3>⑦	段取り替え時間の最短化</h3>
+<h3>⑧	生産スケジューリング最適化</h3>
+<h3>⑨	エネルギー管理最適化(省エネ・カーボンニュートラル)</h3>
+<h3>⑩	メタライズドペーパー製造プロセス高度化(NMS)</h3>
+<h3>⑪	紙・板紙・ティッシュ製造ラインの最適化(Kruger)</h3>
+<h3>⑫	連続プロセス産業(化学・製薬・食品)へのエージェント適用</h3>
+<h3>⑬	半導体製造(TSMC・Belden等)への適用</h3>
+<h3>⑭	自動車産業(Toyota・Lucid Motors等)の事例</h3>
+<h3>⑮	業種別の導入効果・導入障壁の比較表</h3>
+<h2>14 バリューチェーン全体の知性化 ― サプライチェーンとエコシステム</h2>
+<ul>
+<li>14.1 工場の外側への拡張</li>
+</ul>
+<h3>①	サプライチェーン・インテリジェンス</h3>
+<h3>②	レジリエントなサプライチェーンの設計</h3>
+<h3>③	調達→製造→配送のマルチエージェント協調</h3>
+<h3>④	MRO調達の自動化と在庫最適化</h3>
+<h3>⑤	製品品質トレーサビリティ(ブロックチェーン×エージェント)</h3>
+<h3>⑥	カスタマーエクスペリエンス向上(リードタイム短縮・納期予測)</h3>
+<h3>⑦	サプライヤー品質管理(入荷検査の自動化)</h3>
+<h3>⑧	工場外エージェント(物流・倉庫・輸送)との協調</h3>
+<h3>⑨	アジャイル製造:需要変動への超高速対応</h3>
+<h3>⑩	契約製造(CM)・受託製造業者への水平展開</h3>
+<h3>⑪	サプライチェーン分断リスクと工場の立地戦略</h3>
+<h2>15 標準化・政策・競争地図 ― 制度と戦略の全体像</h2>
+<ul>
+<li>15.1 標準・規制・産業政策・地政学</li>
+</ul>
+<h3>①	インダストリー4.0推進ロードマップ(日本・EU・米国・中国)</h3>
+<h3>②	スマートマニュファクチャリングの国際標準化</h3>
+<h3>③	A2Aプロトコルのオープン標準化(Google Cloud主導・2026年)</h3>
+<h3>④	MCPの産業データ接続標準化</h3>
+<h3>⑤	OPC UA次世代拡張(OPC UA FX)</h3>
+<h3>⑥	ISO・IEC・IEEEの工場AI安全性・信頼性基準</h3>
+<h3>⑦	機能安全規格(IEC 61508・IEC 62061)のエージェント型AIへの適用</h3>
+<h3>⑧	経産省スマートファクトリー推進政策とロボット革命</h3>
+<h3>⑨	EU機械規則2023/1230のAIロボット安全基準</h3>
+<h3>⑩	米国先進製造パートナーシップ(AMP)とAIファクトリー政策</h3>
+<h3>⑪	中国「中国製造2025」から「新型工業化」へのシフト</h3>
+<h3>⑫	再工業化(米国の製造業回帰政策)とエージェント型工場の役割</h3>
+<h3>⑬	倫理的AI・説明可能AI(XAI)の実装基準</h3>
+<h3>⑭	カーボンフットプリント開示義務化と省エネ貢献</h3>
+<h3>⑮	規制・標準の国別比較表</h3>
+<h2>16 2027〜2030年フォーサイト ― 自律工場が切り拓く製造の未来</h2>
+<ul>
+<li>16.1 シナリオ・先行指標・ロードマップ</li>
+</ul>
+<h3>①	ベース・上振れ・下振れ3シナリオの全体図</h3>
+<h3>②	シナリオを分岐させる先行指標とトリガー</h3>
+<h3>③	2026年:先行導入から本格提供フェーズへ(ハノーバー・メッセ2026での正式発表)</h3>
+<h3>④	2027〜2028年:ヒューマノイドの製造現場への段階的実装</h3>
+<h3>⑤	2030年:「工場従業員の全員がエージェントの上司になる」シナリオ</h3>
+<h3>⑥	フィジカルAIとエージェント型工場の融合による「思考し動く工場」</h3>
+<h3>⑦	量子コンピューティングと製造AIの統合</h3>
+<h3>⑧	ニューロモルフィック・コンピューティングの工場センシング・制御への適用</h3>
+<h3>⑨	自己組織化工場(Self-Organizing Factory)</h3>
+<h3>⑩	製造業向け基盤モデル(Foundation Model for Manufacturing)の台頭</h3>
+<h3>⑪	デジタルスレッド:製品ライフサイクル全体のデータ連続性</h3>
+<h3>⑫	エージェント型工場×グリーンファクトリー:脱炭素製造の標準化</h3>
+<h3>⑬	ナノ製造・バイオ製造への応用</h3>
+<h3>⑭	新興国(東南アジア・インド・メキシコ)への水平展開</h3>
+<h3>⑮	SFaaSの普及とビジネスモデル変革</h3>
+<h3>⑯	導入障壁(レガシー統合・初期投資・組織変革抵抗)の克服策</h3>
+<h3>⑰	工場AI人材の育成(OTエンジニア×データサイエンティスト×AIエンジニア)</h3>
+<h3>⑱	日本の「2030年問題」と熟練技術者大量退職への解決シナリオ</h3>
+<h3>⑲	製造業のエージェントAI民主化(中小企業向け低コストSaaS)</h3>
+<h3>⑳	2027〜2030年の主要マイルストーンとKPIツリー</h3>
+<h2>21 リスクマトリクス(技術・セキュリティ・規制・人材・財務)</h2>
+<h2>22 参入・提携・投資・撤退の意思決定フレームワーク</h2>
+<h2>23 実装ロードマップ(短期・中期・長期)</h2>
+<h2>24 経営層向け示唆と現場部門向け実務含意</h2>
+<p>［以上］</p></main></body></html>

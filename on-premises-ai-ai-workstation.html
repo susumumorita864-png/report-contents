@@ -1,132 +1,356 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>on-premises-ai-ai-workstation</title>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: 'Meiryo', 'Yu Gothic', 'Hiragino Kaku Gothic ProN', sans-serif;
-      font-size: 13px;
-      line-height: 1.25;
-      color: #333;
-      background-color: #fcfcf9;
-      padding: 12px;
-    }
-    .container {
-      max-width: 880px;
-      margin: 0 auto;
-      background-color: white;
-      padding: 18px 20px;
-      border-radius: 10px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
-    }
-    h1 {
-      font-size: 17px;
-      color: #32808d;
-      border-bottom: 1px solid #32808d;
-      padding-bottom: 7px;
-      margin-bottom: 14px;
-      font-weight: bold;
-      line-height: 1.2;
-      letter-spacing: 0.01em;
-    }
-    h2 {
-      font-size: 13px;
-      color: #333;
-      margin-top: 14px;
-      margin-bottom: 8px;
-      padding-left: 0;
-      font-weight: bold;
-      line-height: 1.2;
-    }
-    h3 {
-      font-size: 13px;
-      color: #626c71;
-      margin-top: 14px;
-      margin-bottom: 8px;
-      padding-left: 20px;
-      font-weight: normal;
-      line-height: 1.2;
-    }
-    h4, h5, h6 {
-      font-size: 13px;
-      font-weight: bold;
-      margin-top: 14px;
-      margin-bottom: 4px;
-      line-height: 1.2;
-    }
-    p {
-      margin-bottom: 7px;
-      font-size: 1em;
-      line-height: 1.25;
-    }
-    ul {
-      list-style-type: none;
-      padding-left: 0;
-      margin-bottom: 10px;
-      font-size: 13px;
-      line-height: 1.25;
-    }
-    li {
-      padding: 4px 0;
-      padding-left: 13px;
-      border-bottom: 1px solid #eee;
-      position: relative;
-      font-size: 13px;
-      line-height: 1.25;
-    }
-    li:before {
-      content: "▸";
-      position: absolute;
-      left: 0;
-      color: #32808d;
-      font-weight: bold;
-      font-size: 12px;
-    }
-    .level-2 {
-      padding-left: 20px;
-      font-size: 12px;
-      line-height: 1.15;
-    }
-    .level-3 {
-      padding-left: 26px;
-      font-size: 11px;
-      color: #626c71;
-      line-height: 1.15;
-    }
-    .level-4 {
-      padding-left: 32px;
-      font-size: 11px;
-      color: #888;
-      line-height: 1.15;
-      margin-left: 0;
-    }
-    .h3-item {
-      padding: 0;
-      border-bottom: none;
-      padding-left: 0;
-      margin: 6px 0;
-      font-size: 13px;
-      line-height: 1.2;
-    }
-    .h3-item:before {
-      content: "";
-      display: none;
-    }
-    @media (max-width: 768px) {
-      body { padding: 7px; font-size: 12px; }
-      .container { padding: 6px 3px; }
-      h1 { font-size: 15px; }
-      h2 { font-size: 13px; }
-    }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <h1>on-premises-ai-ai-workstation</h1>
-
-  </div>
-</body>
-</html>
+<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>on-premises-ai-ai-workstation</title><style>
+* {box-sizing:border-box;margin:0;padding:0}
+body {font-family:Meiryo,'Yu Gothic',sans-serif;font-size:13px;line-height:1.4;color:#333;background:#fcfcf9;padding:12px}
+main {max-width:900px;margin:auto;padding:20px;background:white;border-radius:10px;box-shadow:0 2px 8px #0001;overflow-wrap:anywhere}
+.build {font-size:11px;font-weight:400;color:#666;background:#f0f7f8;padding:8px;margin-bottom:14px}
+h1 {font-size:20px;font-weight:700;color:#32808d;border-bottom:2px solid #32808d;padding-bottom:10px;margin:24px 0 18px}
+h1.title {margin-top:0;font-size:22px}
+h1.intro-heading {font-size:16px}
+h2 {font-size:16px;font-weight:700;color:#626c71;border-left:3px solid #32808d;padding-left:8px;margin:24px 0 10px}
+h3 {font-size:13px;font-weight:400;color:#333;margin:10px 0 6px 20px;white-space:pre-wrap}
+p {font-weight:400;margin-bottom:8px;white-space:pre-wrap}
+ul {list-style:none;margin-bottom:10px}
+li {font-weight:700;position:relative;padding:5px 0 5px 18px;border-bottom:1px solid #eee}
+li::before {content:'▸';position:absolute;left:0;color:#32808d}
+.level-2 {padding-left:32px}
+.level-3 {padding-left:46px;color:#626c71}
+@media(max-width:768px) {body{padding:7px} main{padding:14px} h1.title{font-size:19px} h2{font-size:15px}}
+</style></head><body><main><div class="build">書式改良版 v4.1 ／ 生成日時：2026-11-27 10:57:59</div><h1 class="title">on-premises-ai-ai-workstation</h1><h1 class="intro-heading">【　緒言　】</h1>
+<h2>1 市場の全体像と成長構造 ― 規模・収益モデル・成長セグメント</h2>
+<ul>
+<li>1.1 市場の現在地と成長ドライバー</li>
+</ul>
+<h3>①	市場の現在地と構造変化(クラウド一極から分散・ハイブリッドへ)</h3>
+<h3>②	市場範囲の定義と境界(AIワークステーション/AI PC/エッジAI機/オンプレAIサーバー)</h3>
+<h3>③	AIワークステーション世界市場の規模とCAGR(2026〜2034年)</h3>
+<h3>④	AI PC世界市場の規模とCAGR(2026〜2032年)</h3>
+<h3>⑤	AI PCが販売の過半を占める転換点</h3>
+<h3>⑥	AI PCプロセッサ収益の2030年予測</h3>
+<h3>⑦	調査機関間の予測差異と前提条件の読み解き</h3>
+<h3>⑧	三層構造(高性能R&amp;D用/広域展開AI PC/産業向けエッジAI機)</h3>
+<h3>⑨	収益ベースの構造(ハードウェア・ソフトウェア・保守・DaaS・モデル利用)</h3>
+<h3>⑩	企業の導入段階(実証→本番)と生産性改善の優先度</h3>
+<h3>⑪	ローカルAI対クラウドAIのコスト逆転点</h3>
+<h3>⑫	ゼロ推論コスト($0 Inference)がクラウド型ビジネスモデルに与える影響</h3>
+<h3>⑬	HEDT市場のAI専用化</h3>
+<h3>⑭	BTOメーカーとラックマウント型2U AIサーバーの拡充</h3>
+<h3>⑮	市場をリードするセグメントと成長機会</h3>
+<h3>⑯	成長領域と縮小領域の見極め</h3>
+<h3>⑰	技術・市場・政策上の転換点(年表)</h3>
+<h3>⑱	バリューチェーンと資金・データ・技術のフロー図</h3>
+<h3>⑲	経営層向け要点サマリー(市場機会と主要リスク)</h3>
+<h2>2 資本の流れと投資家マップ ― 投資・資金調達・設備投資</h2>
+<ul>
+<li>2.1 投資・資金調達動向と投資機関</li>
+</ul>
+<h3>①	半導体・AIハードウェア分野の投資動向</h3>
+<h3>②	ローカルAIソフトウェア(Ollama等)・OSSエコシステムの資金調達</h3>
+<h3>③	エッジAI・オンプレAIスタートアップのVC/CVC動向</h3>
+<h3>④	主要投資家・政府系ファンド・戦略投資(NVIDIA×Intel提携等)</h3>
+<h3>⑤	企業のAI設備投資(CAPEX)対クラウド利用料(OPEX)のシフト</h3>
+<h3>⑥	米国・中国・欧州・日本・台湾・韓国の投資環境比較</h3>
+<h3>⑦	M&amp;A・提携・IPO事例の分析</h3>
+<h3>⑧	撤退・失速事例の類型(価格競争・供給制約・エコシステム不在)</h3>
+<h3>⑨	公的資金・補助金(経産省・NEDO・JST)の配分</h3>
+<h3>⑩	Sovereign AI向け国家投資とオンプレミスAI</h3>
+<h3>⑪	投資優先領域のスコアリング(成長性×参入障壁×供給リスク)</h3>
+<h3>⑫	デューデリジェンスの観点(エコシステム成熟度・メモリ調達・ソフト互換性)</h3>
+<h3>⑬	投資判断のKPIと先行指標</h3>
+<h3>⑭	参入・提携・投資・撤退の戦略的選択肢</h3>
+<h2>3 競争地図とプレイヤー戦略 ― 半導体・OEM・ソフト・研究機関</h2>
+<ul>
+<li>3.1 主要企業・研究機関のポジション</li>
+</ul>
+<h3>①	競争ポジション・マップ(演算性能×エコシステム×価格)</h3>
+<h3>②	NVIDIA:DGX Spark・GB300・TRT-LLM・OpenShell・Isaacの全スタック戦略</h3>
+<h3>③	AMD:Ryzen AI・Threadripper・ROCm・Radeonによるコスパ戦略</h3>
+<h3>④	Intel:Xeon 600・Arc Pro・Panther Lake・NVIDIA提携</h3>
+<h3>⑤	Apple:M4 Ultra・MLXによる垂直統合</h3>
+<h3>⑥	Qualcomm:オンプレAIアプライアンスと中小企業向けエッジ展開</h3>
+<h3>⑦	Lenovo・Dell・HP・富士通:OEMのAIワークステーション戦略</h3>
+<h3>⑧	Dassault Systèmes・Autodesk:CAD/PLMのローカルAI統合</h3>
+<h3>⑨	Meta・Google・Alibaba・Mistral・OpenAI:オープンウェイトモデル供給元</h3>
+<h3>⑩	Hugging Face・Ollama Inc.:モデル配布と実行基盤の標準化</h3>
+<h3>⑪	国内BTOメーカー・SIerの役割</h3>
+<h3>⑫	国内研究機関(理研・産総研・NEDO・JST)の位置づけ</h3>
+<h3>⑬	主要企業の提携・M&amp;Aネットワーク図</h3>
+<h3>⑭	参入障壁と競争優位の源泉(CUDAエコシステム・メモリ帯域・ソフト互換性)</h3>
+<h3>⑮	プレイヤー別SWOT比較表</h3>
+<h3>⑯	日本企業の勝ち筋と空白領域</h3>
+<h3>⑰	新規参入者の類型と成功条件</h3>
+<h2>4 頭脳の競演 ― プロセッサ・チップアーキテクチャ</h2>
+<ul>
+<li>4.1 CPU・APU・SoCの進化</li>
+</ul>
+<h3>①	AMD Ryzen Threadripper 9000(Zen 5・最大64コア・PCIe 5.0)</h3>
+<h3>②	AMD Threadripper PRO 9000WX(最大96コア・8ch DDR5・ECC)</h3>
+<h3>③	AMD Ryzen AI 400シリーズ(最大60 NPU TOPS)</h3>
+<h3>④	AMD Ryzen AI Halo開発者プラットフォーム</h3>
+<h3>⑤	AMD Ryzen AI Max+(Strix Halo)と128GB統合メモリ</h3>
+<h3>⑥	Intel Xeon 600(Granite Rapids・MRDIMM・CXL 2.0)</h3>
+<h3>⑦	Intel AMXのFP16強化</h3>
+<h3>⑧	Intel Panther LakeとCPUのオーケストレーション役割</h3>
+<h3>⑨	NVIDIA×Intel提携(NVLink統合カスタムCPU)</h3>
+<h3>⑩	x86+RTX GPUチップレット統合SoC</h3>
+<h3>⑪	NVIDIA GB10 Grace Blackwell Superchip</h3>
+<h3>⑫	NVIDIA GB300とエージェント開発</h3>
+<h3>⑬	Apple M4 Ultraと統合メモリ戦略</h3>
+<h3>⑭	Apple Silicon・Blackwell・AMDの三つ巴競争</h3>
+<h3>⑮	ARMアーキテクチャのAI開発環境成熟</h3>
+<h3>⑯	AVX-512フル幅化の意義</h3>
+<h3>⑰	CPU・NPU・GPUの役割分担と協調設計</h3>
+<h3>⑱	アーキテクチャ比較表(性能・メモリ・消費電力・価格)</h3>
+<h2>5 旗艦プラットフォームの全容 ― AIワークステーション製品</h2>
+<ul>
+<li>5.1 製品カテゴリーと構成パターン</li>
+</ul>
+<h3>①	NVIDIA DGX Spark(FP4最大1PFLOP・128GB統合メモリ)</h3>
+<h3>②	Lenovo ThinkStation PGX(GB10・ConnectX-7)</h3>
+<h3>③	Lenovo ThinkStation P5 Gen 2とエージェント開発</h3>
+<h3>④	モバイルワークステーションとNPU搭載ノート</h3>
+<h3>⑤	NVIDIA RTX PRO 6000 Blackwell搭載構成</h3>
+<h3>⑥	マルチGPU構成(Threadripper PRO+最大4GPU)</h3>
+<h3>⑦	デュアルDGX Spark構成によるスケールアップ</h3>
+<h3>⑧	RTX 5090とNVFP4/FP8によるVRAM効率改善</h3>
+<h3>⑨	AMD ROCm 7.2とRadeon RX 7900 XTXのコスパモデル</h3>
+<h3>⑩	Intel Arc Pro B60と推論特化構成</h3>
+<h3>⑪	Qualcomm AI On-Premアプライアンス</h3>
+<h3>⑫	Dell Pro Max(GB300搭載)</h3>
+<h3>⑬	HP・Dell・富士通のポートフォリオ戦略</h3>
+<h3>⑭	x86からARMへの多極化</h3>
+<h3>⑮	用途別推奨構成(7B〜70B〜200B超)</h3>
+<h3>⑯	価格帯別ポジショニング表</h3>
+<h2>6 推論エンジンの解剖 ― ローカルAI推論ソフトウェアスタック</h2>
+<ul>
+<li>6.1 ランタイム・フロントエンド・サーバー基盤</li>
+</ul>
+<h3>①	Ollamaの普及とOpenAI互換API</h3>
+<h3>②	llama.cppとGGUFフォーマットの標準化</h3>
+<h3>③	LM Studioなどノーコード型フロントエンド</h3>
+<h3>④	AnythingLLMなどのアシスタント構築基盤</h3>
+<h3>⑤	vLLM・LocalAI・Aphrodite:高並行処理サーバー</h3>
+<h3>⑥	NVIDIA TRT-LLMとPyTorchネイティブ実行</h3>
+<h3>⑦	CUDA・ROCm・MLXバックエンドの競争</h3>
+<h3>⑧	OpenShellランタイムとエージェント保護基盤</h3>
+<h3>⑨	マルチモーダルローカルAI(ComfyUI等)</h3>
+<h3>⑩	ランタイム比較表(性能・互換性・運用性)</h3>
+<h3>⑪	モデル配布・管理(Hugging Face・ローカルHub)</h3>
+<h3>⑫	オーケストレーションとGPUスケジューリング</h3>
+<h3>⑬	企業向け推論ゲートウェイの設計</h3>
+<h3>⑭	OSS依存のリスク(ライセンス・保守・脆弱性)</h3>
+<h3>⑮	ベンチマークと性能評価の標準化</h3>
+<h2>7 量子化・最適化・ファインチューニング ― 小型化と高速化の技術革新</h2>
+<ul>
+<li>7.1 軽量化と適応学習</li>
+</ul>
+<h3>①	GGUF量子化技術の精度向上(Q4_K_M・i-quants等)</h3>
+<h3>②	AWQとGGUFのハイブリッド量子化</h3>
+<h3>③	1ビット量子化(BitNet)</h3>
+<h3>④	NVFP4・FP8・FP4精度推論の標準化</h3>
+<h3>⑤	Speculative Decodingによる高速化</h3>
+<h3>⑥	QLoRAによるローカルファインチューニング</h3>
+<h3>⑦	SLM(小型言語モデル)の高精度化</h3>
+<h3>⑧	MoEアーキテクチャの効率性</h3>
+<h3>⑨	蒸留・プルーニングの実務適用</h3>
+<h3>⑩	2ビット以下の極低ビット量子化</h3>
+<h3>⑪	連続学習(Continual Learning)対応</h3>
+<h3>⑫	量子化による品質劣化の評価手法</h3>
+<h3>⑬	ファインチューニングの運用設計(データ準備・再現性・評価)</h3>
+<h3>⑭	学習データの権利・ライセンス管理</h3>
+<h2>8 メモリとデータ経路の設計 ― 帯域幅・インターコネクト・ストレージ</h2>
+<ul>
+<li>8.1 ボトルネックの構造と設計指針</li>
+</ul>
+<h3>①	統合メモリアーキテクチャの意義</h3>
+<h3>②	LPDDR5x統合メモリと帯域幅</h3>
+<h3>③	MRDIMMの導入</h3>
+<h3>④	DDR5 RDIMM ECCと大容量構成</h3>
+<h3>⑤	PCIe 5.0×128レーン構成</h3>
+<h3>⑥	CXL 2.0によるメモリ拡張・プール化</h3>
+<h3>⑦	NVLinkのデスクトップ展開</h3>
+<h3>⑧	Blackwell第5世代テンソルコア</h3>
+<h3>⑨	ConnectX-7 200Gbps NICによる分散展開</h3>
+<h3>⑩	Wi-Fi 7対応とマルチデバイス連携</h3>
+<h3>⑪	NVMe Gen4/Gen5によるモデルロード高速化</h3>
+<h3>⑫	HBMのワークステーション搭載とコスト障壁</h3>
+<h3>⑬	メモリ価格・供給制約の影響</h3>
+<h3>⑭	メモリ帯域幅と演算性能のバランス設計指針</h3>
+<h3>⑮	ボトルネック分析図(モデルサイズ×メモリ×帯域)</h3>
+<h2>9 熱と電力の支配 ― 冷却・電力・省エネ設計</h2>
+<ul>
+<li>9.1 熱設計・電源・運用信頼性</li>
+</ul>
+<h3>①	直接液体冷却(DLC)の標準化</h3>
+<h3>②	単相・二相浸漬冷却とPUE</h3>
+<h3>③	液冷AIサーバー普及率の推移</h3>
+<h3>④	350W TDP CPUの冷却課題</h3>
+<h3>⑤	DGX Sparkの省電力設計(最大240W)</h3>
+<h3>⑥	マルチGPU構成の電源容量設計</h3>
+<h3>⑦	UPSと長時間稼働信頼性</h3>
+<h3>⑧	オフィス設置時の騒音・排熱・電力契約の制約</h3>
+<h3>⑨	TCO低減のためのグリーンAI設計</h3>
+<h3>⑩	電力コストと稼働率のシミュレーション</h3>
+<h3>⑪	冷却方式比較表</h3>
+<h3>⑫	設置環境要件チェックリスト</h3>
+<h2>10 オープンモデルの解放区 ― オープンウェイトモデルのエコシステム</h2>
+<ul>
+<li>10.1 モデル供給とライセンス</li>
+</ul>
+<h3>①	Llama 3.3・Llama 4のローカル展開</h3>
+<h3>②	Qwen3のローカル最適化</h3>
+<h3>③	DeepSeek系モデルのローカル展開</h3>
+<h3>④	OpenAI gpt-ossの公開とRTX最適化</h3>
+<h3>⑤	Gemma 3のエッジ特化</h3>
+<h3>⑥	Mistral・Mixtral系とMoE</h3>
+<h3>⑦	Microsoft Phi系SLM</h3>
+<h3>⑧	Nexa.aiなどマルチモーダルローカルAI</h3>
+<h3>⑨	Hugging Face上のGGUFモデルの急増</h3>
+<h3>⑩	モデル選定フレームワーク(用途×サイズ×ライセンス)</h3>
+<h3>⑪	商用ライセンスの多様化と法的考慮</h3>
+<h3>⑫	日本語性能と国産モデルの動向</h3>
+<h3>⑬	モデル更新・廃止のライフサイクル管理</h3>
+<h3>⑭	地政学リスク(出所・サプライチェーン)とモデル選定</h3>
+<h2>11 自律知性の実装場 ― エージェントとRAG</h2>
+<ul>
+<li>11.1 ローカルエージェントと知識基盤</li>
+</ul>
+<h3>①	ローカル自律エージェント(OpenShell等)の実行</h3>
+<h3>②	AIコーディングエージェントのオンプレ実行</h3>
+<h3>③	マルチエージェント協調のオンプレ実装(CrewAI・AutoGen・LangGraph)</h3>
+<h3>④	ローカルRAGパイプライン設計</h3>
+<h3>⑤	ローカルベクトルDB(ChromaDB・Qdrant・Milvus Lite)の比較</h3>
+<h3>⑥	埋め込みモデルのローカル実行</h3>
+<h3>⑦	社内ドキュメントRAGの構築</h3>
+<h3>⑧	マルチモーダルRAGとGraphRAG</h3>
+<h3>⑨	差分インデックス更新による知識鮮度の維持</h3>
+<h3>⑩	全文検索とベクトル検索のハイブリッド</h3>
+<h3>⑪	単一ワークステーションでの同時ユーザー数(10〜15名)</h3>
+<h3>⑫	RAG評価指標と品質管理</h3>
+<h3>⑬	エージェントの権限管理と監査ログ</h3>
+<h3>⑭	ナレッジベース運用体制(データオーナー・更新責任)</h3>
+<h2>12 秘密の守護者 ― セキュリティ・データ主権・ガバナンス</h2>
+<ul>
+<li>12.1 機密データを守るローカルAI運用</li>
+</ul>
+<h3>①	データ主権とクラウド送信ゼロ推論の訴求</h3>
+<h3>②	オンプレLLMとゼロトークン課金モデル</h3>
+<h3>③	自己暗号化ドライブ(SED)による物理セキュリティ</h3>
+<h3>④	ネットワーク隔離環境での産業応用</h3>
+<h3>⑤	ローカルファインチューニングによる知財保護</h3>
+<h3>⑥	AI Security Posture Management(AISPM)</h3>
+<h3>⑦	プロンプトインジェクション対策</h3>
+<h3>⑧	ゼロトラストとAIワークステーション</h3>
+<h3>⑨	医療・法務・防衛分野の完全オンプレ処理義務</h3>
+<h3>⑩	モデルウォーターマーキングによる出所追跡</h3>
+<h3>⑪	サプライチェーンリスク(モデル・ライブラリ・SBOM)</h3>
+<h3>⑫	AIガバナンス体制(社内規程・利用ポリシー・監査)</h3>
+<h3>⑬	ローカルAI環境のインシデント対応</h3>
+<h3>⑭	個人情報保護法・不正競争防止法との関係</h3>
+<h3>⑮	経営層向けリスクマトリクス</h3>
+<h2>13 産業横断の実装場 ― 業種別応用パターン</h2>
+<ul>
+<li>13.1 セクター別・タスク別の導入事例</li>
+</ul>
+<h3>①	建築・AEC:BIM×生成AI</h3>
+<h3>②	映像・メディア制作:4K AI動画生成</h3>
+<h3>③	医療画像診断のオンプレ化</h3>
+<h3>④	金融・クオンツ分析のプライベート推論</h3>
+<h3>⑤	航空宇宙・防衛のオフライン設計支援</h3>
+<h3>⑥	研究機関・大学のデスクサイド研究環境</h3>
+<h3>⑦	製造業の品質検査・予知保全</h3>
+<h3>⑧	データサイエンティストの開発・評価環境</h3>
+<h3>⑨	教育向け低コストAI環境</h3>
+<h3>⑩	ゲーム・XR制作基盤</h3>
+<h3>⑪	法律・契約レビューのオフラインNLP</h3>
+<h3>⑫	エネルギー分野の地下データ解析</h3>
+<h3>⑬	自動車:ADAS開発シミュレーション</h3>
+<h3>⑭	ゲノム解析・創薬のオンプレ実行</h3>
+<h3>⑮	日本の中堅・中小企業での導入パターン</h3>
+<h3>⑯	業種別ROIと導入優先度マップ</h3>
+<h2>14 知の工房 ― CAD・エンジニアリングAI・シミュレーション</h2>
+<ul>
+<li>14.1 設計・解析ツールとのAI統合</li>
+</ul>
+<h3>①	SolidWorksのAIアシスタント群</h3>
+<h3>②	3Dモデルからの2D図面自動生成</h3>
+<h3>③	CATIAのジェネレーティブデザインとトポロジー最適化</h3>
+<h3>④	3DEXPERIENCEプラットフォームのAI統合</h3>
+<h3>⑤	CATIA Visual Script Designer</h3>
+<h3>⑥	デジタルツイン×ローカルAI</h3>
+<h3>⑦	SIMULIA・DELMIA・Ansys・COMSOLのAI加速</h3>
+<h3>⑧	生成AIによる構造設計自動化</h3>
+<h3>⑨	CADの民主化(音声・チャット操作)</h3>
+<h3>⑩	Autodesk製品とハイブリッドAI構成</h3>
+<h3>⑪	設計データの機密保持とオンプレAI</h3>
+<h3>⑫	設計ワークフローのKPI(リードタイム・反復回数)</h3>
+<h3>⑬	設計者の役割変化とスキル要件</h3>
+<h2>15 フィジカルAIの揺籠 ― ロボティクス・シミュレーション</h2>
+<ul>
+<li>15.1 エンボディドAI開発基盤</li>
+</ul>
+<h3>①	フィジカルAI開発基盤としてのワークステーション</h3>
+<h3>②	NVIDIA Isaac Simのローカル実行</h3>
+<h3>③	ヒューマノイド制御AIの低レイテンシ要件</h3>
+<h3>④	Metropolisによるコンピュータビジョン開発</h3>
+<h3>⑤	自動運転シミュレーション(CARLA・SUMO)</h3>
+<h3>⑥	工場自動化ロボット制御のエッジ実行</h3>
+<h3>⑦	ドローン飛行制御AIの安全性要件</h3>
+<h3>⑧	世界モデル学習のローカル実行</h3>
+<h3>⑨	医療エッジAI(Holoscan)</h3>
+<h3>⑩	ローカルAIによるリアルタイム制御ループ</h3>
+<h3>⑪	Sim-to-Real検証の運用フロー</h3>
+<h3>⑫	フィジカルAI政策(JST等)との接続</h3>
+<h2>16 導入・運用・TCO ― 調達から運用までの実務設計</h2>
+<ul>
+<li>16.1 導入判断と運用モデル</li>
+</ul>
+<h3>①	ローカルAI導入の判断フレームワーク(クラウド/オンプレ/ハイブリッド)</h3>
+<h3>②	TCO・ROI比較モデル(3年・5年)</h3>
+<h3>③	調達方式(購入・リース・DaaS)の比較</h3>
+<h3>④	構成選定ガイド(モデルサイズ別VRAM・メモリ要件)</h3>
+<h3>⑤	ベンチマーク実測とPoC設計</h3>
+<h3>⑥	運用体制(MLOps・LLMOps・保守)</h3>
+<h3>⑦	社内ユーザー管理・クォータ設計</h3>
+<h3>⑧	ハイブリッド分業(クラウド訓練×ローカル推論)</h3>
+<h3>⑨	更新サイクルと資産償却</h3>
+<h3>⑩	人材要件とスキル育成</h3>
+<h3>⑪	導入失敗の典型パターンと回避策</h3>
+<h3>⑫	現場部門向け運用チェックリスト</h3>
+<h2>17 政策・標準化・サプライチェーン</h2>
+<ul>
+<li>17.1 規制・標準・供給リスク</li>
+</ul>
+<h3>①	日本政府・経産省のAI人材育成と普及政策</h3>
+<h3>②	Sovereign AI政策とオンプレミスAI</h3>
+<h3>③	輸出管理・半導体規制の影響</h3>
+<h3>④	台湾・TSMC依存と地政学リスク</h3>
+<h3>⑤	メモリ・GPU供給制約と価格変動</h3>
+<h3>⑥	AI関連標準(ISO/IEC 42001等)とローカルAI運用</h3>
+<h3>⑦	省エネ・環境規制とデータ処理の電力</h3>
+<h3>⑧	著作権・学習データ関連規制のローカルAIへの影響</h3>
+<h3>⑨	EU AI Act・各国規制への対応</h3>
+<h3>⑩	調達規格・セキュリティ認証(政府・防衛調達)</h3>
+<h3>⑪	国内サプライヤー・BTO事業者の育成</h3>
+<h3>⑫	標準化団体・業界コンソーシアムへの参画戦略</h3>
+<h2>18 2027〜2030年の展開シナリオ ― 先行指標・ロードマップ・行動計画</h2>
+<ul>
+<li>18.1 シナリオ・分岐トリガー・実装戦略</li>
+</ul>
+<h3>①	ベース・上振れ・下振れ3シナリオの全体図</h3>
+<h3>②	デスクトップ型AIスーパーコンピューターの小型化と性能向上</h3>
+<h3>③	2030年のAI PC普及率とプロセッサ収益</h3>
+<h3>④	1兆パラメータモデルのローカル実行の現実化</h3>
+<h3>⑤	シナリオA:ローカルAIファースト(クラウドは訓練中心)</h3>
+<h3>⑥	シナリオB:ARMの覇権確立とx86の置換</h3>
+<h3>⑦	シナリオC:AIワークステーションとエッジAIの境界消滅</h3>
+<h3>⑧	シナリオD:量子ハイブリッドワークステーション</h3>
+<h3>⑨	ニューロモルフィックチップの統合可能性</h3>
+<h3>⑩	ローカルAIとエッジクラウドのシームレス連携</h3>
+<h3>⑪	DaaS型調達への転換</h3>
+<h3>⑫	シナリオを分岐させる先行指標とトリガー</h3>
+<h3>⑬	2027〜2030年の主要マイルストーンとKPIツリー</h3>
+<h3>⑭	リスクマトリクス(供給・技術・規制・人材・財務)</h3>
+<h3>⑮	参入・提携・投資・撤退の意思決定フレームワーク</h3>
+<h3>⑯	経営層向け示唆(投資配分・ポートフォリオ設計)</h3>
+<h3>⑰	現場部門向け実務含意(PoC設計・構成選定・運用開始)</h3>
+<p>［以上］</p></main></body></html>

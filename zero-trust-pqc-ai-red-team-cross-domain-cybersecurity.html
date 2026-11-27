@@ -1,132 +1,448 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>zero-trust-pqc-ai-red-team-cross-domain-cybersecurity</title>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: 'Meiryo', 'Yu Gothic', 'Hiragino Kaku Gothic ProN', sans-serif;
-      font-size: 13px;
-      line-height: 1.25;
-      color: #333;
-      background-color: #fcfcf9;
-      padding: 12px;
-    }
-    .container {
-      max-width: 880px;
-      margin: 0 auto;
-      background-color: white;
-      padding: 18px 20px;
-      border-radius: 10px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
-    }
-    h1 {
-      font-size: 17px;
-      color: #32808d;
-      border-bottom: 1px solid #32808d;
-      padding-bottom: 7px;
-      margin-bottom: 14px;
-      font-weight: bold;
-      line-height: 1.2;
-      letter-spacing: 0.01em;
-    }
-    h2 {
-      font-size: 13px;
-      color: #333;
-      margin-top: 14px;
-      margin-bottom: 8px;
-      padding-left: 0;
-      font-weight: bold;
-      line-height: 1.2;
-    }
-    h3 {
-      font-size: 13px;
-      color: #626c71;
-      margin-top: 14px;
-      margin-bottom: 8px;
-      padding-left: 20px;
-      font-weight: normal;
-      line-height: 1.2;
-    }
-    h4, h5, h6 {
-      font-size: 13px;
-      font-weight: bold;
-      margin-top: 14px;
-      margin-bottom: 4px;
-      line-height: 1.2;
-    }
-    p {
-      margin-bottom: 7px;
-      font-size: 1em;
-      line-height: 1.25;
-    }
-    ul {
-      list-style-type: none;
-      padding-left: 0;
-      margin-bottom: 10px;
-      font-size: 13px;
-      line-height: 1.25;
-    }
-    li {
-      padding: 4px 0;
-      padding-left: 13px;
-      border-bottom: 1px solid #eee;
-      position: relative;
-      font-size: 13px;
-      line-height: 1.25;
-    }
-    li:before {
-      content: "▸";
-      position: absolute;
-      left: 0;
-      color: #32808d;
-      font-weight: bold;
-      font-size: 12px;
-    }
-    .level-2 {
-      padding-left: 20px;
-      font-size: 12px;
-      line-height: 1.15;
-    }
-    .level-3 {
-      padding-left: 26px;
-      font-size: 11px;
-      color: #626c71;
-      line-height: 1.15;
-    }
-    .level-4 {
-      padding-left: 32px;
-      font-size: 11px;
-      color: #888;
-      line-height: 1.15;
-      margin-left: 0;
-    }
-    .h3-item {
-      padding: 0;
-      border-bottom: none;
-      padding-left: 0;
-      margin: 6px 0;
-      font-size: 13px;
-      line-height: 1.2;
-    }
-    .h3-item:before {
-      content: "";
-      display: none;
-    }
-    @media (max-width: 768px) {
-      body { padding: 7px; font-size: 12px; }
-      .container { padding: 6px 3px; }
-      h1 { font-size: 15px; }
-      h2 { font-size: 13px; }
-    }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <h1>zero-trust-pqc-ai-red-team-cross-domain-cybersecurity</h1>
-
-  </div>
-</body>
-</html>
+<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>zero-trust-pqc-ai-red-team-cross-domain-cybersecurity</title><style>
+* {box-sizing:border-box;margin:0;padding:0}
+body {font-family:Meiryo,'Yu Gothic',sans-serif;font-size:13px;line-height:1.4;color:#333;background:#fcfcf9;padding:12px}
+main {max-width:900px;margin:auto;padding:20px;background:white;border-radius:10px;box-shadow:0 2px 8px #0001;overflow-wrap:anywhere}
+.build {font-size:11px;font-weight:400;color:#666;background:#f0f7f8;padding:8px;margin-bottom:14px}
+h1 {font-size:20px;font-weight:700;color:#32808d;border-bottom:2px solid #32808d;padding-bottom:10px;margin:24px 0 18px}
+h1.title {margin-top:0;font-size:22px}
+h1.intro-heading {font-size:16px}
+h2 {font-size:16px;font-weight:700;color:#626c71;border-left:3px solid #32808d;padding-left:8px;margin:24px 0 10px}
+h3 {font-size:13px;font-weight:400;color:#333;margin:10px 0 6px 20px;white-space:pre-wrap}
+p {font-weight:400;margin-bottom:8px;white-space:pre-wrap}
+ul {list-style:none;margin-bottom:10px}
+li {font-weight:700;position:relative;padding:5px 0 5px 18px;border-bottom:1px solid #eee}
+li::before {content:'▸';position:absolute;left:0;color:#32808d}
+.level-2 {padding-left:32px}
+.level-3 {padding-left:46px;color:#626c71}
+@media(max-width:768px) {body{padding:7px} main{padding:14px} h1.title{font-size:19px} h2{font-size:15px}}
+</style></head><body><main><div class="build">書式改良版 v4.1 ／ 生成日時：2026-11-27 10:57:59</div><h1 class="title">zero-trust-pqc-ai-red-team-cross-domain-cybersecurity</h1><h1 class="intro-heading">【　緒言　】</h1>
+<h2>1 市場の地殻変動:境界が消え、量子と機械速度が迫る防衛産業の全貌</h2>
+<ul>
+<li>1.1 市場の主要トレンドと市場範囲の定義</li>
+</ul>
+<h3>①	ゼロトラスト・PQC・AIレッドチーム・クロス領域セキュリティの定義と市場範囲</h3>
+<h3>②	境界防御から全ホロン常時検証モデルへの構造変化</h3>
+<h3>③	市場規模と収益ベースの分解(ライセンス、SaaS、マネージドサービス、コンサルティング、HSM等ハードウェア)</h3>
+<h3>④	CAGR予測の読み方:調査機関ごとの市場定義差と推計改定リスク</h3>
+<h3>⑤	推進要因:エージェント攻撃、量子脅威、規制義務化、OT/IT融合</h3>
+<h3>⑥	領域別の成長見通し(ゼロトラスト、PQC移行、AIセキュリティ、OTセキュリティ、自律SOC)</h3>
+<h3>⑦	地域別の成長格差(米国、EU、日本、ASEAN、中東)</h3>
+<h3>⑧	市場をリードするセグメントと機会領域(金融、政府、通信、製造、医療)</h3>
+<h3>⑨	成長領域と縮小領域:境界型製品・手動SOCから自律防御・暗号アジリティへ</h3>
+<h3>⑩	技術・市場・政策上の転換点(FIPS 203/204/205、EU AI Act、NIS2、DORA)</h3>
+<h3>⑪	市場構造と成長セグメントの可視化(領域別・地域別・産業別の構成図)</h3>
+<h2>2 未来航路の羅針盤:2027年~2035年シナリオと資金の行方</h2>
+<ul>
+<li>2.1 近未来シナリオと展開パス</li>
+</ul>
+<h3>①	ベースシナリオ:ゼロトラストが標準化し、PQC移行が段階的に進む市場</h3>
+<h3>②	上振れシナリオ:量子脅威の前倒しとエージェント攻撃元年が投資を加速する世界</h3>
+<h3>③	下振れシナリオ:予算不足・過剰自動化事故・規制断片化による停滞</h3>
+<h3>④	2026年フォーサイト:エージェント系AIがAIブリーチの1/8を超える分水嶺</h3>
+<h3>⑤	2027年シナリオ:PQCネイティブ移行の標準化と未移行企業のリスクプレミアム</h3>
+<h3>⑥	2028年シナリオ:月次自律ペネトレーションテストの業界標準化</h3>
+<h3>⑦	2029年シナリオ:自律SOCがインシデント対応の8割以上を完結</h3>
+<h3>⑧	2030年~2035年シナリオ:CRQC出現前の移行完了企業と未完了企業の格差</h3>
+<h3>⑨	シナリオを分岐させる先行指標とトリガー(量子ビット進展、ブリーチ件数、規制期限、自律解決率)</h3>
+<h3>⑩	シナリオ別の勝者・敗者マップとフォーサイト年表</h3>
+<ul>
+<li>2.2 投資・資金調達動向と関与する投資機関</li>
+</ul>
+<h3>①	2025年~2026年のAIセキュリティ・PQC領域のVC投資とユニコーン</h3>
+<h3>②	大手ベンダーによるM&amp;Aと戦略投資の流れ</h3>
+<h3>③	政府・防衛系ファンドと公的支援</h3>
+<h3>④	投資優先領域のマップ(レイヤー別・ステージ別の資金配分図)</h3>
+<h3>⑤	資金調達環境が悪化した際の耐久力比較</h3>
+<h2>3 業界の骨格:ビジネス特性とバリューチェーン</h2>
+<ul>
+<li>3.1 ビジネス特性と業界概況</li>
+</ul>
+<h3>①	セキュリティ産業の構造転換:製品販売から継続検証サービスへ</h3>
+<h3>②	AIセキュリティ予算配分の実態(91%が増額、40%超が10%未満)</h3>
+<h3>③	日本市場の特徴と人材不足・縦割り組織の課題</h3>
+<h3>④	中小企業・スタートアップのセキュリティ実装格差</h3>
+<ul>
+<li>3.2 バリューチェーンとフロー</li>
+</ul>
+<h3>①	脅威情報・ID・鍵・ログ・ポリシーが流れる価値連鎖</h3>
+<h3>②	資金・データ・技術のフロー図</h3>
+<h3>③	各レイヤーの利益プールと交渉力の変化</h3>
+<h3>④	防衛ホロン間の信号と制御の流れの構成図</h3>
+<h2>4 境界なき検証帝国:ゼロトラスト・アーキテクチャの設計論</h2>
+<ul>
+<li>4.1 設計原則とフレームワーク</li>
+</ul>
+<h3>①	ゼロトラスト概念の進化史</h3>
+<h3>②	Microsoftゼロトラスト AIフレームワーク(116グループ・700制御)</h3>
+<h3>③	アイデンティティ中心設計:人間・デバイス・エージェントの統一検証</h3>
+<h3>④	マイクロセグメンテーションと侵害前提設計</h3>
+<h3>⑤	継続的検証とリアルタイム・リスクスコアリング</h3>
+<h3>⑥	最小権限の動的・文脈依存型実装</h3>
+<h3>⑦	Human-in-the-Loopと権限分界設計</h3>
+<ul>
+<li>4.2 成熟度・効果・コスト</li>
+</ul>
+<h3>①	CISA成熟度モデルと実装ロードマップ</h3>
+<h3>②	業界別導入状況の比較(金融、医療、製造、政府、通信)</h3>
+<h3>③	導入効果の実績(侵害件数76%減、対応時間の短縮)</h3>
+<h3>④	実装コストとROI(TCO削減事例と中小企業の障壁)</h3>
+<h3>⑤	コンプライアンス対応(GDPR、HIPAA、PCI-DSS、SOC 2、連邦ZTA)</h3>
+<h3>⑥	ゼロトラスト成熟度の可視化(段階別レーダーチャート)</h3>
+<h2>5 エージェントを守る門番:AIアイデンティティとアクセス統制</h2>
+<ul>
+<li>5.1 エージェントIDと認可</li>
+</ul>
+<h3>①	AIエージェント・アイデンティティ管理と自動ローテーション</h3>
+<h3>②	エージェント認証・認可(AAA):MCP/A2A上の相互認証</h3>
+<h3>③	マルチエージェントとゼロトラスト:爆発半径の制御</h3>
+<h3>④	API ゲートウェイによる全APIコール認証・認可</h3>
+<h3>⑤	分散ID(DID)とVerifiable Credentialの活用</h3>
+<ul>
+<li>5.2 入口防御とガードレール</li>
+</ul>
+<h3>①	AIセキュリティゲートウェイ:プロンプト検査とデータマスキング</h3>
+<h3>②	LLMファイアウォール:多層防衛の設計</h3>
+<h3>③	エージェントメモリー・ポイズニング防衛</h3>
+<h3>④	自律度を規定するポリシーエンジン</h3>
+<h3>⑤	ポリシーアズコード(OPA)とGitOps</h3>
+<h2>6 量子の嵐に備える暗号転換:PQC標準と技術仕様</h2>
+<ul>
+<li>6.1 脅威の背景と標準化</li>
+</ul>
+<h3>①	RSA・ECC脆弱化シナリオと「今収穫・後復号」攻撃</h3>
+<h3>②	NIST三大標準(FIPS 203/204/205)の全体像</h3>
+<h3>③	ML-KEM:鍵交換のPQC化</h3>
+<h3>④	ML-DSA:署名・認証のPQC化</h3>
+<h3>⑤	SLH-DSA:ハッシュベース署名の保守的代替</h3>
+<h3>⑥	HQC標準化動向(第4標準候補)</h3>
+<h3>⑦	量子脅威タイムラインの不確実性と前倒しリスク</h3>
+<ul>
+<li>6.2 周辺技術</li>
+</ul>
+<h3>①	量子鍵配送(QKD)とPQCのハイブリッド量子安全ネットワーク</h3>
+<h3>②	量子乱数生成器(QRNG)による鍵品質強化</h3>
+<h3>③	PQCのパフォーマンスコスト(計算・帯域・レイテンシ)と最適化</h3>
+<h2>7 暗号移行の実装工程:ロードマップとクリプト・アジリティ</h2>
+<ul>
+<li>7.1 移行戦略とロードマップ</li>
+</ul>
+<h3>①	ハイブリッド暗号移行(古典アルゴリズムとPQCの並列運用)</h3>
+<h3>②	三段階移行(暗号インベントリ、ハイブリッド、PQCネイティブ)</h3>
+<h3>③	クリプト・アジリティ:暗号更新を容易にする設計</h3>
+<h3>④	暗号インベントリ(CBOM)の整備手法</h3>
+<h3>⑤	移行ロードマップのガントチャート</h3>
+<ul>
+<li>7.2 領域別実装</li>
+</ul>
+<h3>①	TLS証明書・鍵管理・コード署名・DB暗号化の横断移行</h3>
+<h3>②	HSMのPQC対応とハードウェア更新要件</h3>
+<h3>③	量子安全VPNと長期通信秘匿</h3>
+<h3>④	衛星通信への耐量子暗号適用</h3>
+<h3>⑤	レガシーPKIの非対応課題と移行コスト</h3>
+<h3>⑥	PQC対応ベンダーのポジションと市場動向</h3>
+<h2>8 攻防自律化の戦場:AIレッドチームと攻撃手法</h2>
+<ul>
+<li>8.1 AIレッドチームの体系</li>
+</ul>
+<h3>①	AIレッドチームの定義とライフサイクル全体の敵対的テスト</h3>
+<h3>②	OWASP生成AI・エージェントレッドチーミングの最新版</h3>
+<h3>③	AI攻撃シミュレーション・サービス(HiddenLayer、IBM、Microsoft)</h3>
+<h3>④	責任あるAIとレッドチーミングの統合開発プロセス</h3>
+<h3>⑤	組織化:CAIO・CISO・セキュリティチームの役割分担</h3>
+<h3>⑥	レッドチーム自動化と月次自律ペネトレーションテスト</h3>
+<ul>
+<li>8.2 主要攻撃ベクター</li>
+</ul>
+<h3>①	プロンプトインジェクション(直接・間接・環境型)</h3>
+<h3>②	エージェント権限昇格とアジェンティック・ブラストラジウス</h3>
+<h3>③	データポイズニングとハルシネーション注入</h3>
+<h3>④	フロンティアモデルの攻撃転用</h3>
+<h3>⑤	AI対AI:自律攻撃と自律防御の機械速度対決</h3>
+<h3>⑥	2026年AIブリーチ動向とシャドーAI問題</h3>
+<h3>⑦	攻撃チェーンの構成図(侵入から横展開まで)</h3>
+<h2>9 AIが守るAI:自律SOCと次世代検知・対応</h2>
+<ul>
+<li>9.1 自律防御の中核</li>
+</ul>
+<h3>①	アジェンティックAIセキュリティ:予測・ハント・無効化</h3>
+<h3>②	自律SOC:アナリスト支援から自律完結へ</h3>
+<h3>③	IBM Autonomous Securityのマルチエージェント型サービス</h3>
+<h3>④	自律的インシデント封じ込めとフォレンジック収集</h3>
+<h3>⑤	複合セキュリティAIのオーケストレーション</h3>
+<ul>
+<li>9.2 検知・インテリジェンス</li>
+</ul>
+<h3>①	リアルタイム脅威インテリジェンス</h3>
+<h3>②	振る舞い分析(UEBA)</h3>
+<h3>③	プロアクティブ脅威ハンティング</h3>
+<h3>④	ISACによる脅威情報共有</h3>
+<ul>
+<li>9.3 運用とROI</li>
+</ul>
+<h3>①	SOCのAI化ROI(年間320万ドルの侵害コスト削減事例)</h3>
+<h3>②	完全自律化の範囲と人間判断の保留域</h3>
+<h3>③	分散型SOC(エッジSOC・マイクロSOC)への再設計</h3>
+<h3>④	SOC成熟度と自動化率のKPI設計</h3>
+<h2>10 AIサプライチェーンの防衛線:モデル汚染とAI-BOM</h2>
+<ul>
+<li>10.1 サプライチェーンリスク</li>
+</ul>
+<h3>①	公開リポジトリのマルウェア埋め込み(AIブリーチの35%)</h3>
+<h3>②	Hugging Faceモデルの脆弱性とCVE事例</h3>
+<h3>③	シリアライズ重みファイル(pickle)のリスクと代替形式</h3>
+<h3>④	サプライチェーン依存の集中リスク</h3>
+<ul>
+<li>10.2 可視化と統制</li>
+</ul>
+<h3>①	AI-BOM:出自・学習データ・外部API・依存関係の3層追跡</h3>
+<h3>②	CycloneDX ML-BOMとSPDX 3.0 AIプロファイルの標準動向</h3>
+<h3>③	SBOMからAI-BOMへの移行</h3>
+<h3>④	モデルプロベナンス検証と暗号署名</h3>
+<h3>⑤	重み付きリスクスコア(WRS)による採用評価</h3>
+<h3>⑥	企業AI供給チェーンセキュリティアーキテクチャ(10層)</h3>
+<h3>⑦	ブロックチェーンによるモデルプロベナンスの永続記録</h3>
+<h3>⑧	DevSecOpsのAI統合とCI/CDでのAI-BOM自動生成</h3>
+<h3>⑨	AI-BOMとEU AI Act:オンデマンド提示義務</h3>
+<h2>11 物理空間を侵す脅威:フィジカルAIとサイバー物理攻撃</h2>
+<ul>
+<li>11.1 物理的被害への質的転換</li>
+</ul>
+<h3>①	デジタル損失から物理被害へのリスク構造変化</h3>
+<h3>②	自律車両の制御ロジック攻撃</h3>
+<h3>③	産業用ロボット乗っ取りと産業規模被害</h3>
+<h3>④	知覚システムへの敵対的サンプル攻撃</h3>
+<h3>⑤	ドローン・ロボットを踏み台とした連鎖被害</h3>
+<h3>⑥	医療AIデバイス・外科ロボットへの攻撃</h3>
+<h3>⑦	消費者向けロボットのハッキング(IOActive報告)</h3>
+<ul>
+<li>11.2 設計と標準</li>
+</ul>
+<h3>①	デジタルツイン改ざんとアクチュエーター直結リスク</h3>
+<h3>②	エッジAIチップへのハードウェアトロイ</h3>
+<h3>③	セキュア・バイ・デザインの原則</h3>
+<h3>④	世界モデルを歪める環境型攻撃と対策</h3>
+<h3>⑤	Physical AI標準化の交差点(EU機械規制、EU AI Act、ISO/IEC 42001)</h3>
+<h3>⑥	30超の安全基準の乱立と制度的空白</h3>
+<h3>⑦	物理AI採用と信頼基盤の相互依存</h3>
+<h2>12 IT/OT融合防衛:産業制御システムと重要インフラ</h2>
+<ul>
+<li>12.1 OTセキュリティの課題と対策</li>
+</ul>
+<h3>①	IT/OT融合が生む攻撃面の拡大</h3>
+<h3>②	古いプロトコル・パッチ不可・長期稼働の固有課題</h3>
+<h3>③	ICS/SCADA向けゼロトラストの段階適用</h3>
+<h3>④	OTネットワーク可視化とSIEM/SCADA監視の統合</h3>
+<h3>⑤	ISA/IEC 62443とゾーン・コンジット実装</h3>
+<h3>⑥	ソフトウェア定義製造のセキュリティ設計</h3>
+<h3>⑦	エッジコンピューティングとOTの両立</h3>
+<ul>
+<li>12.2 重要インフラと事例</li>
+</ul>
+<h3>①	クリティカルインフラの多段防護(電力・水・ガス・交通・通信)</h3>
+<h3>②	Colonial Pipeline・Triton型事例の分析</h3>
+<h3>③	スマート製造のNIST CSFマッピングと経営言語化</h3>
+<h3>④	日本の産業サイバーセキュリティ研究会と重要インフラ対応</h3>
+<h3>⑤	電力グリッドのSCADA保護とスマートグリッド防衛</h3>
+<h3>⑥	OTセキュリティベンダー比較(Claroty、Dragos、Nozomi、Microsoft)</h3>
+<h2>13 免疫系としての多層防衛:ホロニック・セキュリティ</h2>
+<ul>
+<li>13.1 設計原理</li>
+</ul>
+<h3>①	ホロニック・セキュリティシステム:免疫系型アーキテクチャ</h3>
+<h3>②	ADACOR型二層自己組織化(行動的・構造的)</h3>
+<h3>③	自己修復システム:検知・隔離・回路再構成</h3>
+<h3>④	アンチフラジリティ設計</h3>
+<h3>⑤	ホロン間信頼スコアリングと動的信頼</h3>
+<h3>⑥	ホロニック・リスク管理フレームワーク</h3>
+<ul>
+<li>13.2 分散防衛思想</li>
+</ul>
+<h3>①	重要インフラ保護としてのホロニック・コミュニティ</h3>
+<h3>②	メッシュ型分散防衛とJADC2型の民間転用</h3>
+<h3>③	キルチェーンからキルウェブへの転換</h3>
+<h3>④	自己修復コードと自動パッチ適用</h3>
+<h3>⑤	免疫系型防衛の構成図</h3>
+<h2>14 接続された世界の守護:クラウド・エッジ・5Gセキュリティ</h2>
+<ul>
+<li>14.1 クラウドとネットワーク</li>
+</ul>
+<h3>①	クラウドネイティブ・ゼロトラスト(Kubernetes、コンテナ)</h3>
+<h3>②	マルチクラウド・セキュリティとデータ主権</h3>
+<h3>③	SASEとSD-WANの統合</h3>
+<h3>④	サービスメッシュとmTLSによる相互認証</h3>
+<h3>⑤	コンテナ不変インフラ</h3>
+<h3>⑥	FinOpsによるセキュリティコスト最適化</h3>
+<ul>
+<li>14.2 エッジ・5G・IoT</li>
+</ul>
+<h3>①	5G/6Gセキュリティ(スライシング、O-RAN、ローミング)</h3>
+<h3>②	ローカル5GとゼロトラストおよびPQC</h3>
+<h3>③	In-Network Computingの盗聴・改ざん防止</h3>
+<h3>④	エッジAIの認証・整合性検証</h3>
+<h3>⑤	IoTデバイス認証とファームウェア更新</h3>
+<h3>⑥	SDxの一元的ポリシー適用</h3>
+<h2>15 可視化と説明責任:XAI・監査・リスク定量化</h2>
+<ul>
+<li>15.1 説明責任の設計</li>
+</ul>
+<h3>①	セキュリティXAI:判断根拠のリアルタイム説明</h3>
+<h3>②	自律エージェントの監査証跡設計</h3>
+<h3>③	フォレンジック・レディネス</h3>
+<h3>④	AI-BOMとXAIの統合</h3>
+<h3>⑤	XAIとセキュリティ監査の第三者設計</h3>
+<ul>
+<li>15.2 ガバナンスと経営報告</li>
+</ul>
+<h3>①	コンプライアンス自動化</h3>
+<h3>②	セキュリティダッシュボードの設計</h3>
+<h3>③	リスク定量化(FAIR/TARA)と取締役会説明</h3>
+<h3>④	ブリーチ開示義務と隠蔽の構造矛盾(強制開示支持85%、隠蔽53%)</h3>
+<h3>⑤	AI所有権の曖昧さと可視性ゼロの死角</h3>
+<h2>16 規制と制度:国際地政学と日本の対応</h2>
+<ul>
+<li>16.1 主要規制</li>
+</ul>
+<h3>①	EU AI Actのセキュリティ条項</h3>
+<h3>②	DORAとNIS2・EU CRA</h3>
+<h3>③	米国FY26 NDAAのAIセキュリティ条項</h3>
+<h3>④	NIST AI RMF 1.0とCSFの統合</h3>
+<h3>⑤	PQC規制マップ(NSA、ETSI、IETF、欧州委員会、NISC)</h3>
+<ul>
+<li>16.2 日本・国際連携</li>
+</ul>
+<h3>①	日本のAIセキュリティ政策とガイドライン体系</h3>
+<h3>②	広島AIプロセスとGPAIの作業部会</h3>
+<h3>③	ASEAN-Japan デジタル安全ネットワーク</h3>
+<h3>④	デジタル主権と越境データ流通の調和</h3>
+<h3>⑤	サイバー保険の進化とAI-BOM提出要件</h3>
+<h3>⑥	CAIO制度とCISOとの統合・協調</h3>
+<h3>⑦	主要国の規制比較表</h3>
+<h2>17 業界別免疫系設計:セクター固有の実装パターン</h2>
+<ul>
+<li>17.1 セクター別実装</li>
+</ul>
+<h3>①	金融:ゼロトラスト×PQC×エージェント不正検知</h3>
+<h3>②	医療:医療AIデバイスとEHRの統合防護</h3>
+<h3>③	製造:ゾーンセグメンテーションとOTゼロトラスト</h3>
+<h3>④	エネルギー:SCADA保護とグリッドIT融合防衛</h3>
+<h3>⑤	通信:5Gコア、O-RAN、SS7/Diameter対策</h3>
+<h3>⑥	物流:倉庫ロボット・自動運転・IoT追跡の防護</h3>
+<h3>⑦	政府・防衛:分散指揮網思想の転用</h3>
+<h3>⑧	クラウド事業者:マルチテナントとデータ主権</h3>
+<h3>⑨	スタートアップ・SMB:限られた資源での実装戦略</h3>
+<ul>
+<li>17.2 応用パターンの比較</li>
+</ul>
+<h3>①	セクター別の優先対策ヒートマップ</h3>
+<h3>②	財務系AIの不正送金防止とAML自動化</h3>
+<h2>18 先端研究とブレークスルー:次世代防衛を形作る技術</h2>
+<ul>
+<li>18.1 暗号・プライバシー技術</li>
+</ul>
+<h3>①	PQCハードウェア実装(チップレット統合アクセラレーター)</h3>
+<h3>②	準同型暗号とAI-as-a-Service</h3>
+<h3>③	マルチパーティ計算(MPC)</h3>
+<h3>④	ゼロ知識証明とアイデンティティ</h3>
+<h3>⑤	生体認証のプライバシー保護(ZKP活用)</h3>
+<ul>
+<li>18.2 先端デバイス・認知領域</li>
+</ul>
+<h3>①	暗号ニューロモルフィックとリアルタイム脅威検知</h3>
+<h3>②	フォトニクスセキュリティとQKD商用展開</h3>
+<h3>③	認知戦対抗:ディープフェイク検知と認証技術</h3>
+<h3>④	BCI・神経インターフェースの保護</h3>
+<h3>⑤	外骨格・ハプティクスの安全性</h3>
+<h3>⑥	デジタルクローン・ヒト型デジタルツインの保護</h3>
+<h3>⑦	量子インターネットと全国QKD網</h3>
+<h3>⑧	ゼロトラスト×Web3の信頼基盤</h3>
+<h2>19 防御の競争構造:企業・研究機関のポジションマップ</h2>
+<ul>
+<li>19.1 グローバル競争</li>
+</ul>
+<h3>①	ゼロトラスト市場(Microsoft、Palo Alto、CrowdStrike、Zscaler)</h3>
+<h3>②	PQCベンダー(IBM、Thales、Entrust、PQShield)</h3>
+<h3>③	AIセキュリティ専業(HiddenLayer、Protect AI、Robust Intelligence、CalypsoAI)</h3>
+<h3>④	自律SOC(Vectra AI、Stellar Cyber、Cyble、Seceon)</h3>
+<h3>⑤	競合ポジショニングマップ</h3>
+<ul>
+<li>19.2 日本・防衛・研究</li>
+</ul>
+<h3>①	日本ベンダーの戦略(NTT Security、富士通、LAC、FFRI)</h3>
+<h3>②	防衛産業の民間転用(Raytheon、BAE、Leidos)</h3>
+<h3>③	研究機関の動向(MIT CSAIL、CMU CyLab、産総研、NICT)</h3>
+<h3>④	学会・カンファレンスと標準化コミュニティ</h3>
+<h3>⑤	主要企業の戦略比較表</h3>
+<h2>20 防衛の試練:障壁・課題・逆説的リスク</h2>
+<ul>
+<li>20.1 組織・技術の障壁</li>
+</ul>
+<h3>①	ゼロトラストの文化的障壁</h3>
+<h3>②	PQC移行の多年度コストと人材確保</h3>
+<h3>③	AIセキュリティスキル不足</h3>
+<h3>④	過剰自動化による誤遮断</h3>
+<h3>⑤	攻撃速度と防御速度の非対称</h3>
+<h3>⑥	レガシー負債のリスク定量化</h3>
+<ul>
+<li>20.2 社会・環境リスク</li>
+</ul>
+<h3>①	物理AI規制の国際断片化</h3>
+<h3>②	クラウド・モデル提供者への過集中</h3>
+<h3>③	環境負荷とグリーンIT</h3>
+<h3>④	オペレーターのバーンアウトと認知負荷</h3>
+<ul>
+<li>20.3 リスク管理</li>
+</ul>
+<h3>①	リスク・ヒートマップ(発生確率×影響度)</h3>
+<h3>②	早期警戒指標ダッシュボード</h3>
+<h2>21 全層統括の変革OS:IHX-Shieldと戦略ロードマップ</h2>
+<ul>
+<li>21.1 IHX統括フレームワーク</li>
+</ul>
+<h3>①	Meta HolonによるShield Holonの自律評価・更新</h3>
+<h3>②	IHX-Shield成熟度指数</h3>
+<h3>③	IHX-BSCと層別ウェイト設計</h3>
+<h3>④	IHX-CIによるインシデント還流の改善ループ</h3>
+<h3>⑤	IHX-FRIとPQC準備度</h3>
+<h3>⑥	HL-ROIとセキュリティ投資の経済性</h3>
+<h3>⑦	トランスフォーメーション・ベロシティと防衛速度の同期</h3>
+<ul>
+<li>21.2 変革の実装</li>
+</ul>
+<h3>①	レガシーモダナイゼーションとゼロトラストの同時設計</h3>
+<h3>②	MLOps/LLMOpsの本番運用セキュリティ</h3>
+<h3>③	デジタルワーカーへのポリシー内在化</h3>
+<h3>④	ミッションコマンド型の権限委任</h3>
+<h3>⑤	セキュリティリテラシーとサイバーハイジーン文化</h3>
+<h2>22 勝ち筋の設計:戦略的選択肢と実装ロードマップ</h2>
+<ul>
+<li>22.1 戦略的選択肢</li>
+</ul>
+<h3>①	参入戦略:新規参入者の勝てる領域</h3>
+<h3>②	提携戦略:クラウド、通信、OT、PQCベンダーとの連携</h3>
+<h3>③	投資戦略:段階別・レイヤー別の優先領域</h3>
+<h3>④	M&amp;A・再編・撤退のタイミング</h3>
+<h3>⑤	戦略オプション比較マトリクス</h3>
+<ul>
+<li>22.2 実装ロードマップ</li>
+</ul>
+<h3>①	90日・1年・3年のマイルストーン</h3>
+<h3>②	ゼロトラスト、PQC、AIレッドチームの実装順序</h3>
+<h3>③	KPI体系(侵害件数、対応時間、移行率、自律解決率)</h3>
+<h3>④	ロードマップのガントチャート</h3>
+<h2>23 意思決定の指針:経営層と現場へのアクションプラン</h2>
+<ul>
+<li>23.1 経営層向け示唆</li>
+</ul>
+<h3>①	セキュリティ投資配分と取締役会への説明軸</h3>
+<h3>②	量子移行の意思決定期限</h3>
+<h3>③	CAIOとCISOの責任分界</h3>
+<h3>④	事業継続とサイバーレジリエンスの経営課題</h3>
+<ul>
+<li>23.2 現場部門向け実務含意</li>
+</ul>
+<h3>①	CISO・SOC部門の優先課題</h3>
+<h3>②	開発・MLOps部門のチェックリスト</h3>
+<h3>③	OT・工場・インフラ部門の対応</h3>
+<h3>④	法務・調達・監査部門の対応</h3>
+<h3>⑤	今後の注視ポイントと次の転換点候補</h3>
+<p>［以上］</p></main></body></html>

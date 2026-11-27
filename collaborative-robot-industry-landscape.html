@@ -1,132 +1,263 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Collaborative Robot Industry Landscape</title>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: 'Meiryo', 'Yu Gothic', 'Hiragino Kaku Gothic ProN', sans-serif;
-      font-size: 13px;
-      line-height: 1.25;
-      color: #333;
-      background-color: #fcfcf9;
-      padding: 12px;
-    }
-    .container {
-      max-width: 880px;
-      margin: 0 auto;
-      background-color: white;
-      padding: 18px 20px;
-      border-radius: 10px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
-    }
-    h1 {
-      font-size: 17px;
-      color: #32808d;
-      border-bottom: 1px solid #32808d;
-      padding-bottom: 7px;
-      margin-bottom: 14px;
-      font-weight: bold;
-      line-height: 1.2;
-      letter-spacing: 0.01em;
-    }
-    h2 {
-      font-size: 13px;
-      color: #333;
-      margin-top: 14px;
-      margin-bottom: 8px;
-      padding-left: 0;
-      font-weight: bold;
-      line-height: 1.2;
-    }
-    h3 {
-      font-size: 13px;
-      color: #626c71;
-      margin-top: 14px;
-      margin-bottom: 8px;
-      padding-left: 20px;
-      font-weight: normal;
-      line-height: 1.2;
-    }
-    h4, h5, h6 {
-      font-size: 13px;
-      font-weight: bold;
-      margin-top: 14px;
-      margin-bottom: 4px;
-      line-height: 1.2;
-    }
-    p {
-      margin-bottom: 7px;
-      font-size: 1em;
-      line-height: 1.25;
-    }
-    ul {
-      list-style-type: none;
-      padding-left: 0;
-      margin-bottom: 10px;
-      font-size: 13px;
-      line-height: 1.25;
-    }
-    li {
-      padding: 4px 0;
-      padding-left: 13px;
-      border-bottom: 1px solid #eee;
-      position: relative;
-      font-size: 13px;
-      line-height: 1.25;
-    }
-    li:before {
-      content: "▸";
-      position: absolute;
-      left: 0;
-      color: #32808d;
-      font-weight: bold;
-      font-size: 12px;
-    }
-    .level-2 {
-      padding-left: 20px;
-      font-size: 12px;
-      line-height: 1.15;
-    }
-    .level-3 {
-      padding-left: 26px;
-      font-size: 11px;
-      color: #626c71;
-      line-height: 1.15;
-    }
-    .level-4 {
-      padding-left: 32px;
-      font-size: 11px;
-      color: #888;
-      line-height: 1.15;
-      margin-left: 0;
-    }
-    .h3-item {
-      padding: 0;
-      border-bottom: none;
-      padding-left: 0;
-      margin: 6px 0;
-      font-size: 13px;
-      line-height: 1.2;
-    }
-    .h3-item:before {
-      content: "";
-      display: none;
-    }
-    @media (max-width: 768px) {
-      body { padding: 7px; font-size: 12px; }
-      .container { padding: 6px 3px; }
-      h1 { font-size: 15px; }
-      h2 { font-size: 13px; }
-    }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <h1>Collaborative Robot Industry Landscape</h1>
-
-  </div>
-</body>
-</html>
+<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>collaborative-robot-industry-landscape</title><style>
+* {box-sizing:border-box;margin:0;padding:0}
+body {font-family:Meiryo,'Yu Gothic',sans-serif;font-size:13px;line-height:1.4;color:#333;background:#fcfcf9;padding:12px}
+main {max-width:900px;margin:auto;padding:20px;background:white;border-radius:10px;box-shadow:0 2px 8px #0001;overflow-wrap:anywhere}
+.build {font-size:11px;font-weight:400;color:#666;background:#f0f7f8;padding:8px;margin-bottom:14px}
+h1 {font-size:20px;font-weight:700;color:#32808d;border-bottom:2px solid #32808d;padding-bottom:10px;margin:24px 0 18px}
+h1.title {margin-top:0;font-size:22px}
+h1.intro-heading {font-size:16px}
+h2 {font-size:16px;font-weight:700;color:#626c71;border-left:3px solid #32808d;padding-left:8px;margin:24px 0 10px}
+h3 {font-size:13px;font-weight:400;color:#333;margin:10px 0 6px 20px;white-space:pre-wrap}
+p {font-weight:400;margin-bottom:8px;white-space:pre-wrap}
+ul {list-style:none;margin-bottom:10px}
+li {font-weight:700;position:relative;padding:5px 0 5px 18px;border-bottom:1px solid #eee}
+li::before {content:'▸';position:absolute;left:0;color:#32808d}
+.level-2 {padding-left:32px}
+.level-3 {padding-left:46px;color:#626c71}
+@media(max-width:768px) {body{padding:7px} main{padding:14px} h1.title{font-size:19px} h2{font-size:15px}}
+</style></head><body><main><div class="build">書式改良版 v4.1 ／ 生成日時：2026-11-27 10:57:59</div><h1 class="title">collaborative-robot-industry-landscape</h1><h1 class="intro-heading">【　緒言　】</h1>
+<h2>1 市場の全体像と成長構造 ― 規模・収益モデル・成長セグメント</h2>
+<ul>
+<li>1.1 市場の現在地と成長ドライバー</li>
+</ul>
+<h3>①	市場の現在地と構造変化(労働力不足を起点とした協働ロボットの主流化)</h3>
+<h3>②	市場範囲の定義と境界(協働ロボット/産業用ロボット/AMR複合機/ヒューマノイド)</h3>
+<h3>③	協働ロボット市場の規模・CAGR・出荷台数の推移</h3>
+<h3>④	市場規模予測レンジの乖離(調査機関別シナリオ比較)</h3>
+<h3>⑤	前提条件の読み解き(定義・価格・対象範囲の差異)</h3>
+<h3>⑥	収益ベースの構造(本体・エンドエフェクター・ソフトウェア・SI・サービス・データ)</h3>
+<h3>⑦	ハードウェアからソフトウェア・サービスへの収益重心シフト</h3>
+<h3>⑧	市場をリードするセグメントと成長機会</h3>
+<h3>⑨	成長領域と縮小領域の見極め</h3>
+<h3>⑩	推進要因(労働力不足・SME自動化・リショアリング・補助金)</h3>
+<h3>⑪	阻害要因(ペイロード・速度制約、統合コスト、保険、社会的摩擦)</h3>
+<h3>⑫	産業用ロボット密度上位国における置き換え需要</h3>
+<h3>⑬	協働ロボット対産業用ロボット対ヒューマノイドの市場境界の溶解</h3>
+<h3>⑭	技術・市場・政策上の転換点(年表)</h3>
+<h3>⑮	事業機会マップ(用途×企業規模×導入難易度)</h3>
+<h3>⑯	Industrie 5.0における協働ロボットの位置づけ</h3>
+<h3>⑰	経営層向け要点サマリー(市場機会と主要リスク)</h3>
+<h2>2 資本の流れと投資家マップ ― 資金調達・M&amp;A・投資機関</h2>
+<ul>
+<li>2.1 投資・資金調達動向と投資機関</li>
+</ul>
+<h3>①	協働ロボット・フィジカルAI分野の資金調達ラウンド推移</h3>
+<h3>②	RaaS特化スタートアップの調達動向(Collaborative Robotics等)</h3>
+<h3>③	ヒューマノイド企業(Neura Robotics・Figure AI等)への資金流入と市場侵食リスク</h3>
+<h3>④	上場・資本力強化の事例(Doosan Robotics等)</h3>
+<h3>⑤	ABBロボティクス部門スピンオフ(2026年)と資本戦略</h3>
+<h3>⑥	主要VC・CVC・PE・政府系ファンド・戦略投資家のポートフォリオ</h3>
+<h3>⑦	コボットSIerの業界統合(M&amp;A)の加速</h3>
+<h3>⑧	日本・米国・欧州・中国・韓国の資金供給構造比較</h3>
+<h3>⑨	補助金・税制支援(ものづくり補助金・米ITC・EU Horizon)の需要創出効果</h3>
+<h3>⑩	投資優先領域のスコアリング(成熟度×市場性×知財優位)</h3>
+<h3>⑪	デューデリジェンスの観点(稼働データ・エコシステム・認証)</h3>
+<h3>⑫	投資判断のKPIと先行指標</h3>
+<h3>⑬	参入・提携・投資・撤退の戦略的選択肢</h3>
+<h3>⑭	資金調達環境の上振れ・下振れ要因</h3>
+<h2>3 産業レイヤー構造とバリューチェーン ― 5レイヤーの利益プール</h2>
+<ul>
+<li>3.1 レイヤー構造と価値フロー</li>
+</ul>
+<h3>①	5レイヤー構造マップ(部品→本体→ソフト→SIer→エンドユーザー)</h3>
+<h3>②	レイヤー別の利益プールとマージン構造</h3>
+<h3>③	資金・データ・技術のフロー図</h3>
+<h3>④	フィジカルAIプラットフォームへの協働ロボット統合</h3>
+<h3>⑤	上流:減速機(ハーモニックドライブ・RV)の寡占と中国代替品の台頭</h3>
+<h3>⑥	上流:モーター・アクチュエーターのトルク密度競争</h3>
+<h3>⑦	上流:力覚・トルク・LiDARセンサーのコモディティ化と高精度品の付加価値</h3>
+<h3>⑧	上流:半導体・NPUのコボット内蔵化</h3>
+<h3>⑨	上流:安全素子(ライトカーテン・レーザースキャナー)の本体統合</h3>
+<h3>⑩	上流:サプライチェーンの地政学的再編(中国依存低減)</h3>
+<h3>⑪	中流:ソフトウェア・プラットフォーム層の位置づけ</h3>
+<h3>⑫	下流:SIer・インテグレーター・サービス層の位置づけ</h3>
+<h3>⑬	垂直統合型と水平分業型の比較</h3>
+<h3>⑭	価値が集積するレイヤーの読み方</h3>
+<h2>4 産業特性とマクロ環境 ― 需要を左右する構造要因</h2>
+<ul>
+<li>4.1 労働・政策・規制・地政学</li>
+</ul>
+<h3>①	労働力不足を構造エンジンとした需要の持続性</h3>
+<h3>②	中小企業(SME)の牽引セグメント化とプラグ&amp;プレイ化</h3>
+<h3>③	リショアリング・ニアショアリングと自動化投資の連動</h3>
+<h3>④	米中対立・関税・地政学リスクによる調達コスト上昇</h3>
+<h3>⑤	省エネ・脱炭素規制とサステナブル自動化</h3>
+<h3>⑥	ISO/TS 15066改訂など安全規制アップデートと認証期間短縮</h3>
+<h3>⑦	自動化格差(Automation Divide)と後発中小企業のキャッチアップ</h3>
+<h3>⑧	雇用・労働組合との摩擦と「労働者拡張」フレーム</h3>
+<h3>⑨	人間−ロボット協働ワークセルの保険引受ギャップ</h3>
+<h3>⑩	政策・補助金の国別比較表</h3>
+<h3>⑪	規制・標準化の転換点と企業の対応</h3>
+<h2>5 ペイロード・機構別セグメント ― 製品クラスの競争構造</h2>
+<ul>
+<li>5.1 ペイロード軸と機構形態</li>
+</ul>
+<h3>①	軽量級(5kg未満)の成熟化と価格競争激化</h3>
+<h3>②	中量級(5〜20kg)の最急成長とパレタイジング特需</h3>
+<h3>③	重量級(20kg超)の防爆・特殊環境ニッチ</h3>
+<h3>④	7軸・冗長軸アームの狭小スペース作業への浸透</h3>
+<h3>⑤	デュアルアーム協働ロボットの半導体・精密組立展開</h3>
+<h3>⑥	モバイルコボット(AMR+アーム複合機)の一体型進化</h3>
+<h3>⑦	防爆・クリーンルーム・衛生特殊環境認証コボットのニッチ</h3>
+<h3>⑧	ペイロード別の価格帯・出荷比率・CAGR比較表</h3>
+<h3>⑨	ペイロード・速度トレードオフと高スループット現場への限界</h3>
+<h3>⑩	製品選定フレームワーク(タスク×環境×コスト)</h3>
+<h2>6 アプリケーション別の適用パターン ― タスク・用途の最前線</h2>
+<ul>
+<li>6.1 用途別セグメントと導入事例</li>
+</ul>
+<h3>①	マテリアルハンドリング(AGV/AMR協調)の最大セグメント維持</h3>
+<h3>②	パレタイジング・デパレタイジングとEコマース物流特需</h3>
+<h3>③	精密組立(PCB・自動車内装)の収益構造</h3>
+<h3>④	AIカメラによるインライン品質検査・欠陥検出</h3>
+<h3>⑤	機械加工補助(マシンテンディング)・仮付け溶接</h3>
+<h3>⑥	力覚センサー搭載による研磨・バリ取り・表面仕上げ</h3>
+<h3>⑦	医療・ライフサイエンス(検体処理・調剤・手術補助)</h3>
+<h3>⑧	食品加工向けIP69K衛生設計コボット</h3>
+<h3>⑨	農業・植物工場(収穫・移植)</h3>
+<h3>⑩	建設・インフラ点検</h3>
+<h3>⑪	小売・飲食サービスのフロントエンドロボット</h3>
+<h3>⑫	半導体ファブ向けクリーンルーム認証デュアルアーム</h3>
+<h3>⑬	用途別の導入ROI・回収期間・成功要因</h3>
+<h3>⑭	「特定業務×用途特化」による短期ROIと横展開</h3>
+<h3>⑮	用途別市場規模・成長率の比較表</h3>
+<h2>7 技術ブレークスルー ― AI・センシング・アクチュエーション</h2>
+<ul>
+<li>7.1 次世代協働ロボットを支える技術</li>
+</ul>
+<h3>①	Vision-Language-Action(VLA)モデルの実装</h3>
+<h3>②	ロボット基盤モデル(Foundation Model for Robotics)の勃興</h3>
+<h3>③	エッジAI・オンボードNPUによるクラウド非依存化</h3>
+<h3>④	生成AI/LLM統合による自律ティーチングと動作最適化</h3>
+<h3>⑤	AR/音声ガイドなど教示方法の進化</h3>
+<h3>⑥	力覚・触覚センサーの高度化(硬物〜卵まで対応する把持制御)</h3>
+<h3>⑦	3Dビジョン・点群処理の標準搭載化</h3>
+<h3>⑧	適応型AIグリッパー・エンドエフェクターの市場成長</h3>
+<h3>⑨	ソフトロボティクス・柔軟グリッパー(生鮮食品・医療)</h3>
+<h3>⑩	可変剛性・自己修復素材の実装</h3>
+<h3>⑪	高トルク密度アクチュエーター・ハーモニックドライブの技術競争</h3>
+<h3>⑫	シミュレーション→現実間のリアリティギャップ(Physical AIの最大課題)</h3>
+<h3>⑬	技術成熟度(TRL)と商用化時期の比較表</h3>
+<h3>⑭	技術ハイプと実用ラインの見極め</h3>
+<h2>8 ソフトウェア・プラットフォーム層 ― OS・基盤モデル・エコシステム</h2>
+<ul>
+<li>8.1 ロボットOS・フリート管理・データ基盤</li>
+</ul>
+<h3>①	ロボットOS(ROS 2対独自OS)の覇権争いと標準化</h3>
+<h3>②	フリートオーケストレーションのSaaS化・継続課金化</h3>
+<h3>③	デジタルツイン(NVIDIA Omniverse等)による仮想工場ティーチング</h3>
+<h3>④	シミュレーション環境によるオフライン検証の標準化</h3>
+<h3>⑤	エコシステム・マーケットプレイス(UR+等)による囲い込み</h3>
+<h3>⑥	AIによる予知保全・ライフサイクル管理のサービス化</h3>
+<h3>⑦	開放型API・相互運用性標準化(OPC UA・ROS-Industrial等)</h3>
+<h3>⑧	サイバーセキュリティ対策の製造現場への組み込み義務化</h3>
+<h3>⑨	NVIDIA・Microsoft等AIプラットフォーマーの共通基盤化</h3>
+<h3>⑩	稼働データの蓄積と模倣困難な競争優位</h3>
+<h3>⑪	プラットフォーム別の開放度・ロックイン度比較</h3>
+<h2>9 SIer・インテグレーション・サービス層 ― 導入を担う現場</h2>
+<ul>
+<li>9.1 SIerの役割変容と導入プロセス</li>
+</ul>
+<h3>①	SIerの業種垂直特化戦略</h3>
+<h3>②	コンサルティング・ライフサイクルサービスのサブスクリプション化</h3>
+<h3>③	バーチャルコミッショニング(遠隔試運転)の普及</h3>
+<h3>④	ITシステムインテグレーターの参入と既存SIerとの競合</h3>
+<h3>⑤	レガシーPLC・既存インフラとの統合ボトルネック</h3>
+<h3>⑥	PoC→パイロット→量産横展開のライフサイクルフレームワーク</h3>
+<h3>⑦	プラグ&amp;プレイ化とSIer不要モデルの登場</h3>
+<h3>⑧	導入失敗の典型パターンと対策</h3>
+<h3>⑨	SIer評価チェックリストと内製・外注の判断マトリクス</h3>
+<h3>⑩	現場部門向け導入ステップとKPI</h3>
+<h2>10 プレーヤー配置と競争構造 ― 主要企業の戦略</h2>
+<ul>
+<li>10.1 主要企業のポジションと提携関係</li>
+</ul>
+<h3>①	競争ポジション・マップ(ブランド力×エコシステム×価格)</h3>
+<h3>②	Universal Robots:UR+エコシステム・生成AI統合・SME向け刷新</h3>
+<h3>③	FANUC:防爆・特殊環境パッケージとコボット事業拡大</h3>
+<h3>④	ABBロボティクス部門スピンオフ(2026年)の戦略的意図</h3>
+<h3>⑤	KUKA(美的グループ傘下):中国深耕と欧州防衛の二方面戦略</h3>
+<h3>⑥	安川電機:半導体市況依存からの脱却と物流・非自動車分野転換</h3>
+<h3>⑦	Doosan Robotics:中量級の国際展開と資本力強化</h3>
+<h3>⑧	Techman Robot:ビジョン内蔵コボットのパイオニア戦略</h3>
+<h3>⑨	AUBO・Elite等中国勢のグローバル攻勢</h3>
+<h3>⑩	OnRobot・Schunk等エンドエフェクター専業の市場拡大</h3>
+<h3>⑪	Collaborative Robotics等RaaS特化スタートアップ</h3>
+<h3>⑫	Neura Robotics・Figure AIなどヒューマノイドの侵食リスク</h3>
+<h3>⑬	主要企業の提携・M&amp;Aネットワーク図</h3>
+<h3>⑭	プレイヤー別SWOT比較表</h3>
+<h3>⑮	参入障壁と競争優位の源泉</h3>
+<h2>11 地域別市場マップ ― 三極と新興市場</h2>
+<ul>
+<li>11.1 地域別の需要構造と政策環境</li>
+</ul>
+<h3>①	アジア太平洋の市場覇権(シェア40〜45%)と中・日・韓の三極構造</h3>
+<h3>②	中国:最大単一市場の深化と国産コボットの輸出攻勢</h3>
+<h3>③	日本:人手不足特需と慎重導入文化の摩擦</h3>
+<h3>④	北米:リショアリング×CHIPS法による半導体ファブ需要</h3>
+<h3>⑤	欧州:Industrie 4.0連携・環境規制・Horizon補助金とスタートアップ育成</h3>
+<h3>⑥	インド・東南アジア:PLI政策・低価格帯需要の新興市場</h3>
+<h3>⑦	中東・アフリカ:製造業投資に連動した段階的自動化需要</h3>
+<h3>⑧	地域別市場規模・CAGR・主要プレイヤー比較表</h3>
+<h3>⑨	地域別の規制・認証・補助金の相違</h3>
+<h3>⑩	地域別参入戦略の選択肢</h3>
+<h2>12 ビジネスモデルの転換 ― RaaS・サブスク・データ収益</h2>
+<ul>
+<li>12.1 商流・課金・ファイナンス</li>
+</ul>
+<h3>①	RaaS市場の急拡大と主流化</h3>
+<h3>②	Pay-per-Use(使用量課金)の中小企業・季節業種への適合</h3>
+<h3>③	ソフトウェアライセンス・サポートバンドルによるハードコモディティ化への対抗</h3>
+<h3>④	エコシステム・マーケットプレイスを通じた間接チャネル拡大</h3>
+<h3>⑤	プラグ&amp;プレイ化による直販・EC化</h3>
+<h3>⑥	稼働データの二次利用・AI訓練データとしてのマネタイズ</h3>
+<h3>⑦	補助金・リース・ファイナンシングによる初期コスト障壁の低下</h3>
+<h3>⑧	RaaSユニットエコノミクスと損益分岐</h3>
+<h3>⑨	契約・SLA設計と保険・責任分界</h3>
+<h3>⑩	RaaSとデータエコノミーの融合(稼働保証×継続改善)</h3>
+<h3>⑪	ビジネスモデル別P/L・B/S影響</h3>
+<h2>13 安全・規格・社会受容 ― 協働の前提条件</h2>
+<ul>
+<li>13.1 安全規格・認証・労働社会</li>
+</ul>
+<h3>①	ISO 10218・ISO/TS 15066と協働ワークセルの安全設計</h3>
+<h3>②	力・速度・圧力の許容値とリスクアセスメント</h3>
+<h3>③	認証取得プロセスと期間短縮の動き</h3>
+<h3>④	AI搭載コボットの安全検証の課題</h3>
+<h3>⑤	サイバーセキュリティ規格(IEC 62443等)</h3>
+<h3>⑥	EU AI Actの影響</h3>
+<h3>⑦	保険設計と事故時の責任分界</h3>
+<h3>⑧	労働者拡張(Augmentation)フレームと労使対話</h3>
+<h3>⑨	安全規格・認証の地域比較表</h3>
+<h3>⑩	現場部門向け安全運用チェックリスト</h3>
+<h2>14 日本企業の勝ち筋と戦略オプション</h2>
+<ul>
+<li>14.1 日本の強みと打ち手</li>
+</ul>
+<h3>①	日本メーカーの強み(部品・品質・現場力)</h3>
+<h3>②	部品強みを導入・運用・継続課金まで束ねる垂直統合戦略</h3>
+<h3>③	ソフトウェア・プラットフォームによるロックイン×エコシステム戦略</h3>
+<h3>④	日本の人手不足×慎重導入文化の突破策</h3>
+<h3>⑤	中小製造業向け導入モデル(補助金×RaaS×SIer連携)</h3>
+<h3>⑥	海外スタートアップとの連携・投資・買収</h3>
+<h3>⑦	産学連携・業界団体・標準化への関与</h3>
+<h3>⑧	戦略オプション・マトリクス(攻め×守り)</h3>
+<h3>⑨	日本企業のSWOTと空白領域</h3>
+<h3>⑩	経営層向け示唆と現場部門向け実務含意</h3>
+<h2>15 2027〜2030年の展開シナリオ ― 先行指標・ロードマップ</h2>
+<ul>
+<li>15.1 シナリオ・分岐トリガー・実装戦略</li>
+</ul>
+<h3>①	ベース・上振れ・下振れ3シナリオの全体図</h3>
+<h3>②	シナリオを分岐させる先行指標とトリガー</h3>
+<h3>③	ヒューマノイド・汎用ロボットによる侵食シナリオ</h3>
+<h3>④	コボットの価格・性能曲線と2030年の姿</h3>
+<h3>⑤	協働ロボットが「標準設備」となる臨界点</h3>
+<h3>⑥	地政学・関税・供給網リスクの顕在化シナリオ</h3>
+<h3>⑦	技術ブレークスルー(VLA・基盤モデル)の普及時期</h3>
+<h3>⑧	2027〜2030年の主要マイルストーンとKPIツリー</h3>
+<h3>⑨	リスクマトリクス(技術・規制・供給・人材・財務)</h3>
+<h3>⑩	参入・提携・投資・撤退の意思決定フレームワーク</h3>
+<h3>⑪	実装ロードマップ(短期・中期・長期)</h3>
+<h3>⑫	事業責任者向けアクションチェックリスト</h3>
+<p>［以上］</p></main></body></html>

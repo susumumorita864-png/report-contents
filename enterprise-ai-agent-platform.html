@@ -1,132 +1,264 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Enterprise AI Agent Platform</title>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: 'Meiryo', 'Yu Gothic', 'Hiragino Kaku Gothic ProN', sans-serif;
-      font-size: 13px;
-      line-height: 1.25;
-      color: #333;
-      background-color: #fcfcf9;
-      padding: 12px;
-    }
-    .container {
-      max-width: 880px;
-      margin: 0 auto;
-      background-color: white;
-      padding: 18px 20px;
-      border-radius: 10px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
-    }
-    h1 {
-      font-size: 17px;
-      color: #32808d;
-      border-bottom: 1px solid #32808d;
-      padding-bottom: 7px;
-      margin-bottom: 14px;
-      font-weight: bold;
-      line-height: 1.2;
-      letter-spacing: 0.01em;
-    }
-    h2 {
-      font-size: 13px;
-      color: #333;
-      margin-top: 14px;
-      margin-bottom: 8px;
-      padding-left: 0;
-      font-weight: bold;
-      line-height: 1.2;
-    }
-    h3 {
-      font-size: 13px;
-      color: #626c71;
-      margin-top: 14px;
-      margin-bottom: 8px;
-      padding-left: 20px;
-      font-weight: normal;
-      line-height: 1.2;
-    }
-    h4, h5, h6 {
-      font-size: 13px;
-      font-weight: bold;
-      margin-top: 14px;
-      margin-bottom: 4px;
-      line-height: 1.2;
-    }
-    p {
-      margin-bottom: 7px;
-      font-size: 1em;
-      line-height: 1.25;
-    }
-    ul {
-      list-style-type: none;
-      padding-left: 0;
-      margin-bottom: 10px;
-      font-size: 13px;
-      line-height: 1.25;
-    }
-    li {
-      padding: 4px 0;
-      padding-left: 13px;
-      border-bottom: 1px solid #eee;
-      position: relative;
-      font-size: 13px;
-      line-height: 1.25;
-    }
-    li:before {
-      content: "▸";
-      position: absolute;
-      left: 0;
-      color: #32808d;
-      font-weight: bold;
-      font-size: 12px;
-    }
-    .level-2 {
-      padding-left: 20px;
-      font-size: 12px;
-      line-height: 1.15;
-    }
-    .level-3 {
-      padding-left: 26px;
-      font-size: 11px;
-      color: #626c71;
-      line-height: 1.15;
-    }
-    .level-4 {
-      padding-left: 32px;
-      font-size: 11px;
-      color: #888;
-      line-height: 1.15;
-      margin-left: 0;
-    }
-    .h3-item {
-      padding: 0;
-      border-bottom: none;
-      padding-left: 0;
-      margin: 6px 0;
-      font-size: 13px;
-      line-height: 1.2;
-    }
-    .h3-item:before {
-      content: "";
-      display: none;
-    }
-    @media (max-width: 768px) {
-      body { padding: 7px; font-size: 12px; }
-      .container { padding: 6px 3px; }
-      h1 { font-size: 15px; }
-      h2 { font-size: 13px; }
-    }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <h1>Enterprise AI Agent Platform</h1>
-
-  </div>
-</body>
-</html>
+<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>enterprise-ai-agent-platform</title><style>
+* {box-sizing:border-box;margin:0;padding:0}
+body {font-family:Meiryo,'Yu Gothic',sans-serif;font-size:13px;line-height:1.4;color:#333;background:#fcfcf9;padding:12px}
+main {max-width:900px;margin:auto;padding:20px;background:white;border-radius:10px;box-shadow:0 2px 8px #0001;overflow-wrap:anywhere}
+.build {font-size:11px;font-weight:400;color:#666;background:#f0f7f8;padding:8px;margin-bottom:14px}
+h1 {font-size:20px;font-weight:700;color:#32808d;border-bottom:2px solid #32808d;padding-bottom:10px;margin:24px 0 18px}
+h1.title {margin-top:0;font-size:22px}
+h1.intro-heading {font-size:16px}
+h2 {font-size:16px;font-weight:700;color:#626c71;border-left:3px solid #32808d;padding-left:8px;margin:24px 0 10px}
+h3 {font-size:13px;font-weight:400;color:#333;margin:10px 0 6px 20px;white-space:pre-wrap}
+p {font-weight:400;margin-bottom:8px;white-space:pre-wrap}
+ul {list-style:none;margin-bottom:10px}
+li {font-weight:700;position:relative;padding:5px 0 5px 18px;border-bottom:1px solid #eee}
+li::before {content:'▸';position:absolute;left:0;color:#32808d}
+.level-2 {padding-left:32px}
+.level-3 {padding-left:46px;color:#626c71}
+@media(max-width:768px) {body{padding:7px} main{padding:14px} h1.title{font-size:19px} h2{font-size:15px}}
+</style></head><body><main><div class="build">書式改良版 v4.1 ／ 生成日時：2026-11-27 10:57:59</div><h1 class="title">enterprise-ai-agent-platform</h1><h1 class="intro-heading">【　緒言　】</h1>
+<h2>1 市場の現在地と成長軌道:AIが「答える」から「任される」へ</h2>
+<ul>
+<li>1.1 市場の主要トレンドと市場範囲</li>
+</ul>
+<h3>①	質問型アシスタントから委任・自律実行型AIへのパラダイムシフト</h3>
+<h3>②	市場範囲の定義:基盤モデル・エージェント基盤・ミドルウェア・業界特化型・導入支援の階層</h3>
+<h3>③	生成AI・RPAとの境界線と「デジタル労働力」の拡張性</h3>
+<h3>④	価値の移行:個別タスク・部門最適からバリュー・ストリーム全体の自律化へ</h3>
+<h3>⑤	基盤モデルのコモディティ化と価値の中間層(エージェントソフトウェア)へのシフト</h3>
+<h3>⑥	アシスタント型の比率低下とビジネス特化型・独自構築プラットフォーム型への需要シフト</h3>
+<h3>⑦	成長領域と縮小領域:マルチエージェント・業界特化型と単機能チャットボット・旧式RPA</h3>
+<h3>⑧	市場の現在地と構造変化を示す全体マップ</h3>
+<h3>⑨	バリューチェーンとデータ・資金・技術のフロー図</h3>
+<ul>
+<li>1.2 市場規模・収益ベース・CAGR</li>
+</ul>
+<h3>①	2026年のAIエージェント市場:前年比約50%増の拡大と2030年代に向けたCAGR推移</h3>
+<h3>②	市場規模予測値の定義差と予測レンジの読み方</h3>
+<h3>③	収益プールの分布:プラットフォーム利用料・API・計算資源・SIer・保守</h3>
+<h3>④	市場をリードするセグメント:カスタマーサポート・IT運用・経理・製造・金融</h3>
+<h3>⑤	地域別市場構造:北米主導とアジア太平洋(日本)の猛追</h3>
+<h3>⑥	日本市場の構造的差異:商習慣・日本語環境・労働力不足</h3>
+<h3>⑦	中小企業(SMB)市場への浸透:サブスクリプション型と事前設定済みエージェント</h3>
+<h3>⑧	推進要因:労働力不足・IT投資拡大・推論コスト低下・先行者利益</h3>
+<h3>⑨	成長抑制要因:技術的負債・データ品質・ガバナンス・人材・ROI未達</h3>
+<h2>2 近未来シナリオと資金の流れ:2027〜2030年の分岐点</h2>
+<ul>
+<li>2.1 将来シナリオと分岐点</li>
+</ul>
+<h3>①	ベースシナリオ:本番実装の拡大とヒューマン・イン・ザ・ループ前提の定着</h3>
+<h3>②	上振れシナリオ:マルチエージェントの企業間取引とAGI的進化の急速な浸透</h3>
+<h3>③	下振れシナリオ:暴走事故・規制強化・ROI未達による調整局面</h3>
+<h3>④	2026年の転換点:実験的利用から自律型ワークフローの本番実装へ</h3>
+<h3>⑤	完全自律型エージェント間のネゴシエーションと企業間取引の自動実行</h3>
+<h3>⑥	人間とAIエージェントが混在するハイブリッド組織とマネジメントの変化</h3>
+<h3>⑦	インテント駆動型UIの浸透とSaaS画面・ダッシュボードの後景化</h3>
+<h3>⑧	エージェント間プロトコルの標準化と新たなAPIエコノミー</h3>
+<h3>⑨	メタAI:自己評価で不足機能のサブエージェントを自動生成する最適化サイクル</h3>
+<h3>⑩	AGIの進化が企業のエージェント基盤に与える破壊的影響</h3>
+<h3>⑪	労働集約型から知識集約・AI主導型ビジネスモデルへの変容</h3>
+<h3>⑫	法人格・契約主体性を持つAIエージェントと責任所在の再定義</h3>
+<h3>⑬	シナリオを分岐させる先行指標:推論単価・本番稼働率・規制施行・導入ROI</h3>
+<h3>⑭	技術・市場・政策上の転換点カレンダー(2026〜2030年)</h3>
+<ul>
+<li>2.2 投資・資金調達動向と投資機関</li>
+</ul>
+<h3>①	エージェント基盤・AIスタートアップの資金調達動向と評価額の構造</h3>
+<h3>②	主要投資機関:VC・ハイパースケーラー・事業会社・ソブリンファンド</h3>
+<h3>③	基盤モデル企業とエンタープライズ・プラットフォーマーの戦略的提携</h3>
+<h3>④	M&amp;Aと再編:RPA・ワークフロー・データ基盤企業の統合</h3>
+<h3>⑤	AIインフラ投資と計算資源提携が生む相互依存リスク</h3>
+<h3>⑥	投資優先領域のスコアリングと資金の流れ(Sankey図想定)</h3>
+<h3>⑦	参入・提携・投資・撤退の戦略的選択肢マトリクス</h3>
+<h3>⑧	投資家向けKPI・デューデリジェンス観点とバブル兆候の監視指標</h3>
+<h2>3 エージェント技術:推論・記憶・行動の三位一体</h2>
+<ul>
+<li>3.1 推論・計画・記憶</li>
+</ul>
+<h3>①	タスク分解・自律計画を担う推論アルゴリズムの進化</h3>
+<h3>②	長期記憶とベクトルDB:会議議事録・文書からのコンテキスト維持</h3>
+<h3>③	Agentic RAG:仮説を立てて能動的に情報を取得・分析する進化</h3>
+<h3>④	推論時計算の拡大と実務タスクでの効果範囲</h3>
+<h3>⑤	自己修正・多重検証によるハルシネーション誤実行の抑制</h3>
+<h3>⑥	エージェント評価:LLM-as-a-Judgeと実務適合型ベンチマーク</h3>
+<ul>
+<li>3.2 ツール実行とオーケストレーション</li>
+</ul>
+<h3>①	ツール呼び出しと動的ワークフロー生成</h3>
+<h3>②	マルチエージェント・オーケストレーション:専門エージェントの統制と部門間調整</h3>
+<h3>③	ERP・CRM・MESと双方向に連携するエンタープライズ・インターフェース</h3>
+<h3>④	MCP等のツール接続標準とエージェント間プロトコル</h3>
+<h3>⑤	GUI・ブラウザ操作エージェントとComputer Use</h3>
+<h3>⑥	フィジカルAI・ロボティクスとの連動</h3>
+<h3>⑦	アーキテクチャ別の精度・コスト・信頼性の比較図</h3>
+<h2>4 プラットフォーム設計:既存エコシステムへの深い統合</h2>
+<ul>
+<li>4.1 アーキテクチャと統合パターン</li>
+</ul>
+<h3>①	既存エコシステム(ERP・CRM・社内DB)への統合を前提とした設計</h3>
+<h3>②	エージェント・プラットフォームの参照アーキテクチャ</h3>
+<h3>③	ローコード/ノーコード開発環境と現場主導の内製化</h3>
+<h3>④	マルチモデル選択・AIルーターとロックイン回避</h3>
+<h3>⑤	事前設定済み業界別エージェントとテンプレート市場</h3>
+<h3>⑥	LLMOps・AgentOpsと運用コスト管理(FinOps)</h3>
+<ul>
+<li>4.2 データ基盤と技術的負債</li>
+</ul>
+<h3>①	分断されたデータ・レガシーシステムという技術的負債の解消</h3>
+<h3>②	データスチュワードシップと企業内データ品質の継続的担保</h3>
+<h3>③	データカタログ・メタデータ・アクセス制御の整備</h3>
+<h3>④	エッジ・オンプレミスのセキュアなエージェント基盤</h3>
+<h3>⑤	国産AIプラットフォーム:アクセス権限制御・RAG構築機能と日本の監査要件</h3>
+<h2>5 主要プレイヤーの戦略(1):グローバル・プラットフォーマー</h2>
+<ul>
+<li>5.1 クラウド・エンタープライズソフト企業</li>
+</ul>
+<h3>①	Microsoft:Copilot StudioとM365・Azure統合による業務自律化</h3>
+<h3>②	Salesforce:AgentforceによるCRMネイティブな自律エージェント</h3>
+<h3>③	Google Cloud:Vertex AI Agent BuilderとWorkspace・データ分析基盤</h3>
+<h3>④	AWS:Bedrockを活用したエージェント機能の拡充</h3>
+<h3>⑤	IBM:技術的負債の解消とバリューストリーム再設計を軸とした戦略</h3>
+<h3>⑥	各社の戦略比較ポジショニングマップ</h3>
+<ul>
+<li>5.2 基盤モデル・自動化ベンダー</li>
+</ul>
+<h3>①	基盤モデル開発企業とエンタープライズ向けプラットフォーマーのエコシステム形成</h3>
+<h3>②	UiPath等のRPAベンダー:生成AIの取り込みと自動化プラットフォームへの再定義</h3>
+<h3>③	提携ネットワーク図:モデル・クラウド・SaaS・SIerの相互依存関係</h3>
+<h2>6 主要プレイヤーの戦略(2):日本・新興・インテグレーター</h2>
+<ul>
+<li>6.1 日本企業と通信プラットフォーマー</li>
+</ul>
+<h3>①	ドコモビジネス等:通信網・モバイル環境と統合した大規模エージェント基盤</h3>
+<h3>②	国内ベンダーのAIソブリンティ対応とデータローカライゼーション</h3>
+<h3>③	日本企業の勝ち筋:業務知識・現場データ・商習慣への最適化</h3>
+<h3>④	国産と海外プラットフォームの使い分け:企業の選定基準</h3>
+<ul>
+<li>6.2 スタートアップとSIer・コンサル</li>
+</ul>
+<h3>①	AIスタートアップ・ユニコーンのエンタープライズ市場参入</h3>
+<h3>②	汎用プラットフォームとバーティカルAIの棲み分けと統合</h3>
+<h3>③	コンサル・SIerのAIネイティブ運用設計とモダナイゼーション支援</h3>
+<h3>④	AIネイティブ新興企業とレガシー企業の変革スピード格差</h3>
+<h3>⑤	自前開発・API利用・特化型調達の選択フレーム</h3>
+<h2>7 産業別ユースケース(1):製造・金融・ITインフラ</h2>
+<ul>
+<li>7.1 製造・サプライチェーン</li>
+</ul>
+<h3>①	製造:生産レポート自動生成と動的サプライチェーン調整</h3>
+<h3>②	製造:IoTデータに基づく自律的な予知保全エージェント</h3>
+<h3>③	物流・調達:需給変動に応じた自律的な手配</h3>
+<h3>④	産業用エージェントとフィジカルAIの接続</h3>
+<ul>
+<li>7.2 金融・IT運用</li>
+</ul>
+<h3>①	金融:与信審査リードタイム短縮とコンプライアンス監査対応</h3>
+<h3>②	金融:リアルタイム不正検知と規制対応アーキテクチャ</h3>
+<h3>③	情報通信・IT:インフラ監視の自動化とインシデントの一次対応・復旧</h3>
+<h3>④	ソフトウェア開発・テストのエージェント化</h3>
+<h2>8 産業別ユースケース(2):顧客接点・バックオフィス・医療</h2>
+<ul>
+<li>8.1 顧客接点・小売</li>
+</ul>
+<h3>①	カスタマーサポート:感情分析・履歴統合から決済処理までの完結</h3>
+<h3>②	小売・流通:需要予測に基づく動的プライシングと購買支援</h3>
+<h3>③	マーケティング・営業:商談創出とパーソナライズ提案の自律化</h3>
+<ul>
+<li>8.2 バックオフィス・医療</li>
+</ul>
+<h3>①	経理・財務:請求書処理・売掛買掛照合・予実管理の自動化</h3>
+<h3>②	人事・HR:採用・面接調整・オンボーディングのパーソナライズ</h3>
+<h3>③	医療:電子カルテ要約・臨床データ分析・医療事務の高度化</h3>
+<h3>④	法務・調達・総務への展開と部門横断ワークフロー</h3>
+<h2>9 規制業界の要件:オンプレミス・監査性・主権</h2>
+<ul>
+<li>9.1 規制業界への適合</li>
+</ul>
+<h3>①	金融・医療・製造が求めるオンプレミス・セキュリティ・監査性</h3>
+<h3>②	AI主権とデータローカライゼーション:国内データセンターの活用</h3>
+<h3>③	説明可能性(XAI)とコンプライアンス準拠アーキテクチャ</h3>
+<h3>④	公共・重要インフラ向けの閉域網・ソブリン環境</h3>
+<h2>10 AIセキュリティと統制:止める設計と守る設計</h2>
+<ul>
+<li>10.1 安全設計と脅威対策</li>
+</ul>
+<h3>①	暴走リスクへの対策と「止める設計(Kill Switch)」の必須化</h3>
+<h3>②	自律実行前のリスク評価と多重検証メカニズム</h3>
+<h3>③	エージェント専用の脅威検知・監視システム</h3>
+<h3>④	プロンプトインジェクション・データ汚染・エージェント乗っ取り対策</h3>
+<h3>⑤	モデル・ツール・サプライチェーンのセキュリティ</h3>
+<ul>
+<li>10.2 アクセス制御とデータ保護</li>
+</ul>
+<h3>①	厳格なアクセス権限制御(RBAC)と監査ログのトラッキング</h3>
+<h3>②	エージェントのID・権限・決済基盤</h3>
+<h3>③	個人情報保護法・GDPR準拠のデータプライバシー保護</h3>
+<h3>④	学習・参照する企業内データのガバナンス</h3>
+<h3>⑤	AIインシデント対応と責任体制</h3>
+<h2>11 AIガバナンスと規制・標準化</h2>
+<ul>
+<li>11.1 社内ガバナンス体制</li>
+</ul>
+<h3>①	中央集約型AIガバナンス組織(AI倫理委員会等)の設置</h3>
+<h3>②	安全運用のための社内ルール策定とリスク分類</h3>
+<h3>③	シャドーAI・シャドーエージェントの管理</h3>
+<h3>④	ヒューマン・イン・ザ・ループの前提化と承認ポイント設計</h3>
+<ul>
+<li>11.2 各国規制と標準</li>
+</ul>
+<h3>①	EU AI法の高リスク要件と適合性評価</h3>
+<h3>②	日本のAI関連法制・ガイドラインとソフトロー型アプローチ</h3>
+<h3>③	米国・中国・英国等の規制動向と国際比較</h3>
+<h3>④	ISO/IEC 42001等のAIマネジメントシステム標準</h3>
+<h3>⑤	自律型取引における契約・責任・法人格の議論</h3>
+<h3>⑥	規制施行タイムラインと企業対応の期限管理(ガント図想定)</h3>
+<h2>12 ROIと投資戦略:PoCの罠を越える</h2>
+<ul>
+<li>12.1 価値測定とコスト構造</li>
+</ul>
+<h3>①	バリューストリーム全体の処理時間・スループットによる新たなKPI設計</h3>
+<h3>②	TCOの可視化モデル:利用料・API・計算資源・保守体制</h3>
+<h3>③	トップライン成長への寄与度:顧客満足度・新規商談創出</h3>
+<h3>④	技術的負債への投資とAI導入ROIの相関</h3>
+<ul>
+<li>12.2 段階的投資と移行</li>
+</ul>
+<h3>①	PoCの罠を抜け出す段階的投資フェーズ設計</h3>
+<h3>②	収益創出型プロセスへのリソース集中投資戦略</h3>
+<h3>③	既存RPAライセンス・旧式チャットボットからのマイグレーション・コスト</h3>
+<h3>④	GPU・クラウド・高速ネットワーク等のITインフラへの資本投下計画</h3>
+<h3>⑤	先行者利益:データ蓄積と運用ノウハウの確立</h3>
+<h2>13 組織変革と人材:ハイブリッド組織の設計図</h2>
+<ul>
+<li>13.1 オペレーションモデルと新職種</li>
+</ul>
+<h3>①	組織・システム間の摩擦を解消するオペレーションモデルの刷新</h3>
+<h3>②	データ管理と意思決定の責任者の明確化</h3>
+<h3>③	AIプロセス・オーナー、Chief AI Officerなど新専門職の設置</h3>
+<h3>④	CoE(Center of Excellence)の立ち上げと運用体制</h3>
+<h3>⑤	人間とエージェントの責任分界と評価制度</h3>
+<ul>
+<li>13.2 人材育成とチェンジマネジメント</li>
+</ul>
+<h3>①	AIリテラシー教育・プロンプト設計・リスキリングの推進</h3>
+<h3>②	業務自律化に伴う不安・抵抗感(ハレーション)を緩和するチェンジマネジメント</h3>
+<h3>③	外部パートナーを活用したAI人材不足の補完</h3>
+<h3>④	余剰時間をクリエイティブ業務・高度な意思決定へ振り向ける企業文化の醸成</h3>
+<h3>⑤	労働市場・雇用・スキル構造への社会的影響</h3>
+<h2>14 実装ロードマップと経営アクション:2027〜2030年</h2>
+<ul>
+<li>14.1 導入計画と戦略的選択</li>
+</ul>
+<h3>①	業界別・業務別の導入順序とマイルストーン</h3>
+<h3>②	自前開発・提携・API利用・投資・撤退の意思決定フレームワーク</h3>
+<h3>③	90日・1年・3年のロードマップと主要マイルストーン</h3>
+<h3>④	ベンダー選定・マルチエージェント戦略とロックイン回避</h3>
+<h3>⑤	主要リスクと対応策:技術・規制・セキュリティ・組織</h3>
+<ul>
+<li>14.2 KPIと先行指標</li>
+</ul>
+<h3>①	KPI体系:処理時間短縮率・自動化率・精度・承認率・ROI・定着率</h3>
+<h3>②	経営層向け示唆:投資配分・ポートフォリオ再編・M&amp;A方針</h3>
+<h3>③	現場部門向け実務:データ整備・運用体制・教育・ガバナンス</h3>
+<h3>④	先行指標ダッシュボード:監視すべき10指標</h3>
+<h3>⑤	2030年に向けた統合戦略の総括シナリオ</h3>
+<p>［以上］</p></main></body></html>

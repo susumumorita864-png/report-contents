@@ -1,132 +1,341 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>confidential-computing-highly-confidential-ai</title>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: 'Meiryo', 'Yu Gothic', 'Hiragino Kaku Gothic ProN', sans-serif;
-      font-size: 13px;
-      line-height: 1.25;
-      color: #333;
-      background-color: #fcfcf9;
-      padding: 12px;
-    }
-    .container {
-      max-width: 880px;
-      margin: 0 auto;
-      background-color: white;
-      padding: 18px 20px;
-      border-radius: 10px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
-    }
-    h1 {
-      font-size: 17px;
-      color: #32808d;
-      border-bottom: 1px solid #32808d;
-      padding-bottom: 7px;
-      margin-bottom: 14px;
-      font-weight: bold;
-      line-height: 1.2;
-      letter-spacing: 0.01em;
-    }
-    h2 {
-      font-size: 13px;
-      color: #333;
-      margin-top: 14px;
-      margin-bottom: 8px;
-      padding-left: 0;
-      font-weight: bold;
-      line-height: 1.2;
-    }
-    h3 {
-      font-size: 13px;
-      color: #626c71;
-      margin-top: 14px;
-      margin-bottom: 8px;
-      padding-left: 20px;
-      font-weight: normal;
-      line-height: 1.2;
-    }
-    h4, h5, h6 {
-      font-size: 13px;
-      font-weight: bold;
-      margin-top: 14px;
-      margin-bottom: 4px;
-      line-height: 1.2;
-    }
-    p {
-      margin-bottom: 7px;
-      font-size: 1em;
-      line-height: 1.25;
-    }
-    ul {
-      list-style-type: none;
-      padding-left: 0;
-      margin-bottom: 10px;
-      font-size: 13px;
-      line-height: 1.25;
-    }
-    li {
-      padding: 4px 0;
-      padding-left: 13px;
-      border-bottom: 1px solid #eee;
-      position: relative;
-      font-size: 13px;
-      line-height: 1.25;
-    }
-    li:before {
-      content: "▸";
-      position: absolute;
-      left: 0;
-      color: #32808d;
-      font-weight: bold;
-      font-size: 12px;
-    }
-    .level-2 {
-      padding-left: 20px;
-      font-size: 12px;
-      line-height: 1.15;
-    }
-    .level-3 {
-      padding-left: 26px;
-      font-size: 11px;
-      color: #626c71;
-      line-height: 1.15;
-    }
-    .level-4 {
-      padding-left: 32px;
-      font-size: 11px;
-      color: #888;
-      line-height: 1.15;
-      margin-left: 0;
-    }
-    .h3-item {
-      padding: 0;
-      border-bottom: none;
-      padding-left: 0;
-      margin: 6px 0;
-      font-size: 13px;
-      line-height: 1.2;
-    }
-    .h3-item:before {
-      content: "";
-      display: none;
-    }
-    @media (max-width: 768px) {
-      body { padding: 7px; font-size: 12px; }
-      .container { padding: 6px 3px; }
-      h1 { font-size: 15px; }
-      h2 { font-size: 13px; }
-    }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <h1>confidential-computing-highly-confidential-ai</h1>
-
-  </div>
-</body>
-</html>
+<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>confidential-computing-highly-confidential-ai</title><style>
+* {box-sizing:border-box;margin:0;padding:0}
+body {font-family:Meiryo,'Yu Gothic',sans-serif;font-size:13px;line-height:1.4;color:#333;background:#fcfcf9;padding:12px}
+main {max-width:900px;margin:auto;padding:20px;background:white;border-radius:10px;box-shadow:0 2px 8px #0001;overflow-wrap:anywhere}
+.build {font-size:11px;font-weight:400;color:#666;background:#f0f7f8;padding:8px;margin-bottom:14px}
+h1 {font-size:20px;font-weight:700;color:#32808d;border-bottom:2px solid #32808d;padding-bottom:10px;margin:24px 0 18px}
+h1.title {margin-top:0;font-size:22px}
+h1.intro-heading {font-size:16px}
+h2 {font-size:16px;font-weight:700;color:#626c71;border-left:3px solid #32808d;padding-left:8px;margin:24px 0 10px}
+h3 {font-size:13px;font-weight:400;color:#333;margin:10px 0 6px 20px;white-space:pre-wrap}
+p {font-weight:400;margin-bottom:8px;white-space:pre-wrap}
+ul {list-style:none;margin-bottom:10px}
+li {font-weight:700;position:relative;padding:5px 0 5px 18px;border-bottom:1px solid #eee}
+li::before {content:'▸';position:absolute;left:0;color:#32808d}
+.level-2 {padding-left:32px}
+.level-3 {padding-left:46px;color:#626c71}
+@media(max-width:768px) {body{padding:7px} main{padding:14px} h1.title{font-size:19px} h2{font-size:15px}}
+</style></head><body><main><div class="build">書式改良版 v4.1 ／ 生成日時：2026-11-27 10:57:59</div><h1 class="title">confidential-computing-highly-confidential-ai</h1><h1 class="intro-heading">【　緒言　】</h1>
+<h2>1 市場の全体像と成長構造 ― 規模・収益モデル・成長セグメント</h2>
+<ul>
+<li>1.1 市場の現在地と成長ドライバー</li>
+</ul>
+<h3>①	市場の現在地と構造変化(オプション機能から標準の信頼基盤へ)</h3>
+<h3>②	市場範囲の定義と階層(TEE/秘密計算全般/機密AI/関連PETs)</h3>
+<h3>③	世界の機密コンピューティング市場規模(2025年約140億〜230億ドル)</h3>
+<h3>④	市場成長予測(2026〜2033年のCAGR 35〜62%)と予測レンジの読み解き</h3>
+<h3>⑤	2030年目標値(540億〜550億ドル規模)の前提条件</h3>
+<h3>⑥	日本市場(2025年約136億ドル、CAGR 6%)と暗号化ソフトウェア市場(約10.5億ドル、CAGR 14.6%)</h3>
+<h3>⑦	調査機関間の予測差異と定義の違い</h3>
+<h3>⑧	収益ベースの構造(ハードウェア・ソフトウェア・サービスの比率とシフト)</h3>
+<h3>⑨	マネージドサービス化・SaaS型ソリューションの台頭</h3>
+<h3>⑩	市場をリードするセグメントと成長機会</h3>
+<h3>⑪	成長領域と縮小領域の見極め</h3>
+<h3>⑫	推進要因(AI統合ニーズ・サイバー攻撃増・規制・ソブリン要件)</h3>
+<h3>⑬	北米の支配(2025年世界シェア51%)と地域別成長比較</h3>
+<h3>⑭	ガートナーの2026年戦略テクノロジートレンド選定と採用予測(2029年に75%以上の大企業)</h3>
+<h3>⑮	阻害要因(性能オーバーヘッド・実装難易度・人材・相互運用性)</h3>
+<h3>⑯	技術・市場・政策上の転換点(年表)</h3>
+<h3>⑰	事業機会マップ(用途×技術方式×導入難易度)</h3>
+<h3>⑱	経営層向け要点サマリー(市場機会と主要リスク)</h3>
+<h2>2 資本の流れと投資家マップ ― VC・戦略投資・調達動向</h2>
+<ul>
+<li>2.1 投資・資金調達動向と投資機関</li>
+</ul>
+<h3>①	機密コンピューティング・スタートアップへのVC投資拡大</h3>
+<h3>②	Fortanix・Anjuna・Opaque Systems・Mithril Security・Phalaなどの資金調達動向</h3>
+<h3>③	半導体大手・クラウド大手の戦略投資とM&amp;A</h3>
+<h3>④	国産半導体(富士通MONAKA・ラピダス)への政府支援と民間投資</h3>
+<h3>⑤	経済安全保障推進法に基づく機密AI半導体開発支援</h3>
+<h3>⑥	SIP第3期など公的研究資金の配分</h3>
+<h3>⑦	主要VC・CVC・政府系ファンドのポートフォリオ</h3>
+<h3>⑧	米国・欧州・日本・中国の資金供給構造比較</h3>
+<h3>⑨	評価額・IPO・撤退事例の分析</h3>
+<h3>⑩	投資優先領域のスコアリング(技術成熟度×市場性×規制追い風)</h3>
+<h3>⑪	デューデリジェンスの観点(アテステーション設計・脆弱性対応・ベンダーロックイン)</h3>
+<h3>⑫	投資判断のKPIと先行指標</h3>
+<h3>⑬	参入・提携・投資・撤退の戦略的選択肢</h3>
+<h3>⑭	資金・データ・技術のフロー図</h3>
+<h2>3 競争地図と信頼のエコシステム ― プレーヤー群像とパートナーシップ</h2>
+<ul>
+<li>3.1 主要企業・研究機関のポジション</li>
+</ul>
+<h3>①	競争ポジション・マップ(ハード×クラウド×ソフト×サービス)</h3>
+<h3>②	Intel:SGX・TDX</h3>
+<h3>③	AMD:SEV・SEV-SNP</h3>
+<h3>④	NVIDIA:H100・H200・Blackwellの機密AI GPU</h3>
+<h3>⑤	ARM:TrustZone・CCA</h3>
+<h3>⑥	富士通:MONAKA/MONAKA-Xとソブリン・AIプラットフォーム</h3>
+<h3>⑦	Microsoft・Google・AWS・IBM:クラウド各社の戦略</h3>
+<h3>⑧	Fortanix・Anjuna・Mithril Security・Opaque Systems・Phala</h3>
+<h3>⑨	NTTグループ・産総研・NRI・NRIセキュア・GMOコネクト・ラピダス</h3>
+<h3>⑩	Confidential Computing Consortium(CCC)の位置づけ</h3>
+<h3>⑪	主要企業の提携・M&amp;Aネットワーク図</h3>
+<h3>⑫	プレイヤー別SWOT比較表</h3>
+<h3>⑬	参入障壁と競争優位の源泉</h3>
+<h3>⑭	日本勢の勝ち筋と空白領域</h3>
+<h3>⑮	新規参入者の類型と成功条件</h3>
+<h2>4 処理中の守り手 ― 機密コンピューティングの核心概念</h2>
+<ul>
+<li>4.1 定義・3状態モデル・信頼の起点</li>
+</ul>
+<h3>①	機密コンピューティング(Confidential Computing)の定義と概要</h3>
+<h3>②	機密AI(Confidential AI):AIライフサイクル全体の保護</h3>
+<h3>③	データの3状態(保存中・転送中・処理中)と「使用中の保護」の意義</h3>
+<h3>④	TEE(信頼実行環境)の仕組みと役割</h3>
+<h3>⑤	Secure Enclave(セキュアエンクレーブ)の隔離実行原理</h3>
+<h3>⑥	ハードウェア対ソフトウェアベースのセキュリティの違い</h3>
+<h3>⑦	ルートオブトラスト(信頼の起点)の設計原則</h3>
+<h3>⑧	リモートアテステーション(遠隔検証)</h3>
+<h3>⑨	暗号化メモリとメモリ空間の隔離</h3>
+<h3>⑩	vTPM(仮想TPM)の役割</h3>
+<h3>⑪	秘密計算技術の全体像(TEE・MPC・同型暗号の棲み分け)</h3>
+<h3>⑫	高度なAIモデルの登場による意識喚起</h3>
+<h3>⑬	クラウド事業者への「盲目的信頼」からの脱却という価値命題</h3>
+<h3>⑭	インサイダー脅威の緩和と特権アクセスの排除</h3>
+<h3>⑮	ゼロトラストアーキテクチャ(ZTA)との関係</h3>
+<h3>⑯	技術方式別の保護範囲・性能・成熟度比較表</h3>
+<h2>5 シリコンの砦 ― ハードウェア・プラットフォーム競争</h2>
+<ul>
+<li>5.1 CPU・GPU・専用チップ</li>
+</ul>
+<h3>①	Intel SGX:エンクレーブ技術の先駆</h3>
+<h3>②	Intel TDX:VM単位の信頼ドメイン</h3>
+<h3>③	AMD SEV:仮想マシン全体の暗号化</h3>
+<h3>④	AMD SEV-SNP:整合性保護の強化</h3>
+<h3>⑤	ARM TrustZone:モバイル・組込み向けTEE</h3>
+<h3>⑥	ARM CCA:次世代機密計算基盤</h3>
+<h3>⑦	NVIDIA H100/H200:GPU機密計算対応</h3>
+<h3>⑧	NVIDIA Blackwell:機密AI対応強化</h3>
+<h3>⑨	GPU TEEの性能オーバーヘッド(LLM推論で5%以下の実測)</h3>
+<h3>⑩	CPU-GPU間PCIe転送のボトルネックと最適化</h3>
+<h3>⑪	富士通MONAKA(2027年予定)・MONAKA-X(ラピダス製造・1.4nm・2029年予定)</h3>
+<h3>⑫	HSMとの連携</h3>
+<h3>⑬	次世代半導体ロードマップ(2nm→1.4nm)と機密AI</h3>
+<h3>⑭	サイドチャネル攻撃の防御</h3>
+<h3>⑮	Spectre・Meltdownへの根本的対策</h3>
+<h3>⑯	ハードウェアルートオブトラスト(HRoT)とセキュアブート</h3>
+<h3>⑰	機密計算向けカスタムASICの動向</h3>
+<h3>⑱	ハードウェア方式別の仕様比較表</h3>
+<h2>6 クラウドの安全保障 ― 主要クラウドプロバイダーの戦略</h2>
+<ul>
+<li>6.1 ハイパースケーラーのサービスと競争</li>
+</ul>
+<h3>①	AWS Nitro Enclaves</h3>
+<h3>②	AWS Sovereign Cloud(2026年後半に完全提供予定)</h3>
+<h3>③	Microsoft Azure Confidential Computing:最広範な製品ライン</h3>
+<h3>④	Azure Confidential VMs(DCsv3・DCsv2等)</h3>
+<h3>⑤	Google Cloud Confidential VMs(AMD SEV-SNPベース)</h3>
+<h3>⑥	Google Cloud Confidential Space:マルチパーティ計算</h3>
+<h3>⑦	IBMの機密コンピューティング製品群</h3>
+<h3>⑧	マルチクラウドにおける相互運用性</h3>
+<h3>⑨	ソブリンクラウドと機密コンピューティングの融合</h3>
+<h3>⑩	オンプレミス機密AIプラットフォーム(Fortanix×NVIDIA)</h3>
+<h3>⑪	富士通クラウドサービス Generative AI Platform</h3>
+<h3>⑫	マネージド機密計算サービスの成熟度評価</h3>
+<h3>⑬	機密コンテナ(Confidential Containers)のマネージド化</h3>
+<h3>⑭	クラウド選定の比較表(機能・認証・地域・価格)</h3>
+<h2>7 暗号の多様体 ― プライバシー強化技術の全体地図</h2>
+<ul>
+<li>7.1 TEEと補完・連携する技術</li>
+</ul>
+<h3>①	マルチパーティ計算(MPC)の原理と応用</h3>
+<h3>②	同型暗号(HE):暗号化したまま演算</h3>
+<h3>③	完全同型暗号(FHE)と部分同型暗号(PHE)の実用化段階</h3>
+<h3>④	格子暗号:耐量子計算機暗号の主力</h3>
+<h3>⑤	耐量子計算機暗号(PQC)への移行</h3>
+<h3>⑥	NISTのPQC標準化(CRYSTALS-Kyber・CRYSTALS-Dilithium等)</h3>
+<h3>⑦	ゼロ知識証明(ZKP)と機密計算の組合せ</h3>
+<h3>⑧	差分プライバシー(Differential Privacy)</h3>
+<h3>⑨	連邦学習(Federated Learning)</h3>
+<h3>⑩	PPML(プライバシー保護機械学習)</h3>
+<h3>⑪	秘密分散技術</h3>
+<h3>⑫	機密コンピューティングと同型暗号のハイブリッド活用</h3>
+<h3>⑬	NTTグループの秘密計算規格のISO採用と日本の技術優位</h3>
+<h3>⑭	内閣府SIP第3期における秘密計算の社会実装研究</h3>
+<h3>⑮	方式選定フレームワーク(性能×保護強度×運用性)</h3>
+<h2>8 機密AIの進化系 ― LLM・生成AI・エージェントの保護</h2>
+<ul>
+<li>8.1 大規模AIモデルへの機密計算適用</li>
+</ul>
+<h3>①	LLMの機密推論(Confidential Inference)</h3>
+<h3>②	CMIF(Confidential and efficient Model Inference Framework)</h3>
+<h3>③	vLLMとRayクラスターによる分散機密推論</h3>
+<h3>④	TEE内LLM推論のスケールアップとスケジューリング課題</h3>
+<h3>⑤	DeepSeekなど蒸留モデルのTEE適合性</h3>
+<h3>⑥	4ビット・8ビット量子化モデルのTEE内高速化</h3>
+<h3>⑦	RAGと機密データの安全な結合</h3>
+<h3>⑧	機密ファインチューニング</h3>
+<h3>⑨	機密マルチパーティトレーニング</h3>
+<h3>⑩	AIモデル(知的財産)の盗難防止とウォーターマーキング</h3>
+<h3>⑪	プロンプトインジェクション対策と機密実行環境</h3>
+<h3>⑫	データポイズニング対策</h3>
+<h3>⑬	エージェント型AIの信頼層としての機密計算</h3>
+<h3>⑭	マルチエージェントシステムにおける機密データ共有・検証</h3>
+<h3>⑮	ポスト量子マルチエージェントAIガバナンス(MAGIQ)の研究</h3>
+<h3>⑯	Phala CloudによるTEE保護GPU上の機密LLMサービス</h3>
+<h3>⑰	機密AI導入の性能・コスト・セキュリティのトレードオフ表</h3>
+<h2>9 ソフトウェアの要塞 ― 開発基盤・コンテナ・OSS</h2>
+<ul>
+<li>9.1 ソフトウェアスタックと開発者体験</li>
+</ul>
+<h3>①	Confidential Containers(CoCo):Kubernetesでの機密計算</h3>
+<h3>②	Kata Containers:軽量VM内のコンテナ分離</h3>
+<h3>③	Service Meshと機密通信(Envoy・Istio)</h3>
+<h3>④	Gramine(LibOS・SGX対応)</h3>
+<h3>⑤	Occlum:高性能マルチスレッド対応LibOS</h3>
+<h3>⑥	Anjuna:エンタープライズエンクレーブ実行基盤</h3>
+<h3>⑦	Fortanix:機密AIとデータセキュリティ</h3>
+<h3>⑧	Mithril Security(BlindBox):機密SaaS</h3>
+<h3>⑨	Opaque Systems:機密データ・AI統合分析</h3>
+<h3>⑩	レガシーアプリのノーコード移行</h3>
+<h3>⑪	デベロッパーエクスペリエンス(DX)向上</h3>
+<h3>⑫	OSSエコシステムの形成</h3>
+<h3>⑬	CCCの成果物・ガバナンス・ロードマップ</h3>
+<h3>⑭	TEEアテステーション標準化(CCA・DICE・RATS)</h3>
+<h3>⑮	富士通の1ビット量子化技術のOSS公開(推論速度3倍・GPU費98%削減)</h3>
+<h3>⑯	Confidential DevSecOpsの標準化</h3>
+<h2>10 業界別の防壁 ― 金融・医療・公共・製造の機密AI応用</h2>
+<ul>
+<li>10.1 セクター別の応用パターン</li>
+</ul>
+<h3>①	金融:FSI要件と機密計算の整合</h3>
+<h3>②	不正検知・AMLへの機密AI活用</h3>
+<h3>③	PCI DSS対応と機密計算</h3>
+<h3>④	証券・デリバティブ取引の機密演算</h3>
+<h3>⑤	フィンテック決済の安全なAI処理</h3>
+<h3>⑥	アドテックにおける機密データクリーンルーム</h3>
+<h3>⑦	医療:電子カルテの安全共有と機密AI診断支援</h3>
+<h3>⑧	ゲノム解析とプライバシー保護(TEE内処理)</h3>
+<h3>⑨	創薬における機密MPC(複数製薬企業のデータ共有)</h3>
+<h3>⑩	病院間連携・臨床試験データの安全な分析</h3>
+<h3>⑪	医療画像(MRI・CT)のTEE内AI診断</h3>
+<h3>⑫	政府・防衛:機密データ処理とソブリンクラウド要件</h3>
+<h3>⑬	電子政府・マイナンバー活用における機密計算</h3>
+<h3>⑭	情報機関への適用</h3>
+<h3>⑮	選挙・政府調達システムの機密保護</h3>
+<h3>⑯	2026年までに70%以上の政府がソブリンクラウドを義務化(ガートナー予測)</h3>
+<h3>⑰	製造:設計データ・CADの機密共有(サプライチェーン間)</h3>
+<h3>⑱	自動車・航空宇宙の知的財産保護</h3>
+<h3>⑲	産業用IoTのエッジデータ保護</h3>
+<h3>⑳	サプライチェーン・リスクマネジメントと機密データ共有</h3>
+<h2>21 セクター別の導入ROI・障壁・優先度の比較表</h2>
+<h2>11 エッジ・IoT・モバイル ― 至るところに広がる機密計算</h2>
+<ul>
+<li>11.1 クラウド外の機密計算</li>
+</ul>
+<h3>①	エッジコンピューティングにおける分散TEE</h3>
+<h3>②	自動運転車と車載データの機密保護</h3>
+<h3>③	スマートシティ・IoTデバイスのセキュリティ</h3>
+<h3>④	医療用ウェアラブル・IoMTのデータ保護</h3>
+<h3>⑤	エッジAI推論(スマートスピーカー・スマートカメラ)の機密化</h3>
+<h3>⑥	ARM TrustZoneによるモバイル・組込み向け機密環境</h3>
+<h3>⑦	TEEのオフロード(CPUからエッジデバイスへ)に伴う設計変化</h3>
+<h3>⑧	ドローン・ロボティクスの機密AI制御データ保護</h3>
+<h3>⑨	スマートグリッドのエネルギーデータ機密管理</h3>
+<h3>⑩	衛星通信・宇宙インフラへの展開可能性</h3>
+<h3>⑪	エッジ機密計算の性能・消費電力・コスト比較表</h3>
+<h2>12 データ主権と信頼の国際政治学</h2>
+<ul>
+<li>12.1 ソブリンAI・規制・地政学</li>
+</ul>
+<h3>①	データ主権と国家管轄権の技術的実装</h3>
+<h3>②	ソブリンAIプラットフォームの定義と要件(富士通の例)</h3>
+<h3>③	EUのソブリンクラウド規制(EUCS・SecNumCloud)</h3>
+<h3>④	インドDPDP法のデータローカライゼーション</h3>
+<h3>⑤	日本の経済安全保障推進法と機密AI半導体支援</h3>
+<h3>⑥	GDPRと機密コンピューティングの適合性</h3>
+<h3>⑦	EU AI Actにおける高リスクAIと機密計算要件の可能性</h3>
+<h3>⑧	米国AIガバナンス政策(NIST AI RMF・大統領令)</h3>
+<h3>⑨	中国・ロシアのデータローカライゼーション法制</h3>
+<h3>⑩	地政学的デカップリングと機密AI半導体の輸出規制</h3>
+<h3>⑪	日米欧の協調・標準化外交</h3>
+<h3>⑫	ソブリンクラウドの規制インフラ化論</h3>
+<h3>⑬	地政学リスクのシナリオ別影響</h3>
+<h2>13 標準化・規制・コンプライアンスの整備</h2>
+<ul>
+<li>13.1 国際標準・ガイドライン</li>
+</ul>
+<h3>①	CCCのLinux Foundation傘下での標準活動</h3>
+<h3>②	CCCによる米国・EU AIセキュリティ政策協議への提言(2025年)</h3>
+<h3>③	NIST機密コンピューティングガイドライン</h3>
+<h3>④	NIST PQC標準化(2024年8月最終版)と機密計算への組込み</h3>
+<h3>⑤	ISO/IEC 27001との整合</h3>
+<h3>⑥	NTT秘密計算規格のISO採用</h3>
+<h3>⑦	PCI DSS v4.0と機密コンピューティング</h3>
+<h3>⑧	コンプライアンス監査の自動化(アテステーション証跡)</h3>
+<h3>⑨	サイバー保険と機密コンピューティングのリスク低減効果</h3>
+<h3>⑩	秘密計算活用事例集(NTTドコモビジネス・産総研・NRI等、2025年)</h3>
+<h3>⑪	「秘密計算を用いたデータ利活用実践のためのガイドライン」(中間報告)</h3>
+<h3>⑫	EUCSの策定</h3>
+<h3>⑬	会計・監査基準への組込みの議論</h3>
+<h3>⑭	規制・標準の国別比較表</h3>
+<h2>14 敵を知る ― サイバー脅威と攻撃ベクターの全体像</h2>
+<ul>
+<li>14.1 脅威モデルと防御対象</li>
+</ul>
+<h3>①	脅威モデルの定義(TEEが防護する攻撃者モデルの範囲)</h3>
+<h3>②	特権アクセス攻撃(OS・ハイパーバイザー・クラウド管理者)</h3>
+<h3>③	インサイダー攻撃</h3>
+<h3>④	サイドチャネル攻撃(キャッシュ・電力・電磁波)</h3>
+<h3>⑤	Spectre・Meltdown型の投機的実行脆弱性</h3>
+<h3>⑥	Rowhammer攻撃とメモリ完全性保護</h3>
+<h3>⑦	メンバーシップ推論攻撃</h3>
+<h3>⑧	モデル逆転攻撃</h3>
+<h3>⑨	データポイズニング攻撃</h3>
+<h3>⑩	プロンプトインジェクション攻撃</h3>
+<h3>⑪	サプライチェーン攻撃</h3>
+<h3>⑫	ダークウェブへのデータ流出経路と機密計算による封鎖</h3>
+<h3>⑬	OT環境へのサイバー攻撃とクリティカルインフラ防護</h3>
+<h3>⑭	生成AIを悪用したフィッシング・ソーシャルエンジニアリング</h3>
+<h3>⑮	ランサムウェア侵入起点となるメモリ脆弱性</h3>
+<h3>⑯	サイバー攻撃件数の増加(2024年Q2:週間攻撃件数前年比30%増)</h3>
+<h3>⑰	TEE自体の既知の脆弱性と緩和策の動向</h3>
+<h3>⑱	脅威×防御技術のマッピング表</h3>
+<h2>15 信頼の拡張 ― ブロックチェーン・分散IDと機密計算の融合</h2>
+<ul>
+<li>15.1 Web3・分散型台帳との交差領域</li>
+</ul>
+<h3>①	ブロックチェーン(Web3)と機密計算の融合(オンチェーン秘匿処理)</h3>
+<h3>②	分散型アイデンティティ(DID)とTEEの組合せ</h3>
+<h3>③	スマートコントラクトの機密実行(Secret Smart Contract)</h3>
+<h3>④	データクリーンルーム:競合他社間の安全なデータ共有</h3>
+<h3>⑤	アドテックでのプライバシー保護</h3>
+<h3>⑥	機密コンピューティングを活用した公正なML監査</h3>
+<h3>⑦	ZKP×機密計算によるコンプライアンス検証</h3>
+<h3>⑧	CBDCと機密計算による取引プライバシー保護</h3>
+<h3>⑨	機密DAOガバナンス</h3>
+<h3>⑩	TEEを活用したオラクル</h3>
+<h3>⑪	事業化可能性と規制論点の整理</h3>
+<h2>16 2027〜2030年フォーサイト ― 機密コンピューティングが描く信頼の未来</h2>
+<ul>
+<li>16.1 シナリオ・先行指標・ロードマップ</li>
+</ul>
+<h3>①	ベース・上振れ・下振れ3シナリオの全体図</h3>
+<h3>②	シナリオを分岐させる先行指標とトリガー</h3>
+<h3>③	機密コンピューティングのコモディティ化(標準機能としての組込み)</h3>
+<h3>④	エージェント型AIのトラストレイヤーとしての普及</h3>
+<h3>⑤	2029年:75%超の大企業が採用する世界</h3>
+<h3>⑥	量子コンピューター時代に備えたPQC完全移行</h3>
+<h3>⑦	量子暗号(QKD)との融合</h3>
+<h3>⑧	MONAKA-Xによる国産機密AI半導体の世界展開</h3>
+<h3>⑨	ラピダス1.4nmプロセスの立ち上げと国産エコシステム</h3>
+<h3>⑩	機密フェデレーテッドラーニングのグローバル医療AI連合への応用</h3>
+<h3>⑪	機密AIとフィジカルAI:工場・物流データ保護</h3>
+<h3>⑫	宇宙・衛星インフラへの展開</h3>
+<h3>⑬	機密AIエコシステムの分断(米中欧の「信頼圏」)</h3>
+<h3>⑭	機密コンピューティングのカーボン効率化</h3>
+<h3>⑮	自動化コンプライアンス証明(アテステーション×スマートコントラクト)</h3>
+<h3>⑯	機密AIガバナンスの制度化(監査・認証・説明責任)</h3>
+<h3>⑰	医療AI・ゲノム解析・個別化医療の機密計算基盤</h3>
+<h3>⑱	デジタルツイン×機密コンピューティング</h3>
+<h3>⑲	次世代CXL・PCIeによるCPU-GPU機密転送の高速化</h3>
+<h3>⑳	FHEの実用化:TEEなしの機密計算が商用に達するシナリオ</h3>
+<h2>21 AIネイティブSOCと機密コンピューティングの融合</h2>
+<h2>22 機密計算の普及による「AIの民主化」(中小企業・途上国)</h2>
+<h2>23 2027〜2030年の主要マイルストーンとKPIツリー</h2>
+<h2>24 リスクマトリクス(技術・規制・サプライチェーン・人材・財務)</h2>
+<h2>25 参入・提携・投資・撤退の意思決定フレームワーク</h2>
+<h2>26 実装ロードマップ(短期・中期・長期)</h2>
+<h2>27 経営層向け示唆と現場部門向け実務含意</h2>
+<p>［以上］</p></main></body></html>

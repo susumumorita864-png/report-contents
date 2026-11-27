@@ -1,132 +1,250 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>3D Streaming</title>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: 'Meiryo', 'Yu Gothic', 'Hiragino Kaku Gothic ProN', sans-serif;
-      font-size: 13px;
-      line-height: 1.25;
-      color: #333;
-      background-color: #fcfcf9;
-      padding: 12px;
-    }
-    .container {
-      max-width: 880px;
-      margin: 0 auto;
-      background-color: white;
-      padding: 18px 20px;
-      border-radius: 10px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
-    }
-    h1 {
-      font-size: 17px;
-      color: #32808d;
-      border-bottom: 1px solid #32808d;
-      padding-bottom: 7px;
-      margin-bottom: 14px;
-      font-weight: bold;
-      line-height: 1.2;
-      letter-spacing: 0.01em;
-    }
-    h2 {
-      font-size: 13px;
-      color: #333;
-      margin-top: 14px;
-      margin-bottom: 8px;
-      padding-left: 0;
-      font-weight: bold;
-      line-height: 1.2;
-    }
-    h3 {
-      font-size: 13px;
-      color: #626c71;
-      margin-top: 14px;
-      margin-bottom: 8px;
-      padding-left: 20px;
-      font-weight: normal;
-      line-height: 1.2;
-    }
-    h4, h5, h6 {
-      font-size: 13px;
-      font-weight: bold;
-      margin-top: 14px;
-      margin-bottom: 4px;
-      line-height: 1.2;
-    }
-    p {
-      margin-bottom: 7px;
-      font-size: 1em;
-      line-height: 1.25;
-    }
-    ul {
-      list-style-type: none;
-      padding-left: 0;
-      margin-bottom: 10px;
-      font-size: 13px;
-      line-height: 1.25;
-    }
-    li {
-      padding: 4px 0;
-      padding-left: 13px;
-      border-bottom: 1px solid #eee;
-      position: relative;
-      font-size: 13px;
-      line-height: 1.25;
-    }
-    li:before {
-      content: "▸";
-      position: absolute;
-      left: 0;
-      color: #32808d;
-      font-weight: bold;
-      font-size: 12px;
-    }
-    .level-2 {
-      padding-left: 20px;
-      font-size: 12px;
-      line-height: 1.15;
-    }
-    .level-3 {
-      padding-left: 26px;
-      font-size: 11px;
-      color: #626c71;
-      line-height: 1.15;
-    }
-    .level-4 {
-      padding-left: 32px;
-      font-size: 11px;
-      color: #888;
-      line-height: 1.15;
-      margin-left: 0;
-    }
-    .h3-item {
-      padding: 0;
-      border-bottom: none;
-      padding-left: 0;
-      margin: 6px 0;
-      font-size: 13px;
-      line-height: 1.2;
-    }
-    .h3-item:before {
-      content: "";
-      display: none;
-    }
-    @media (max-width: 768px) {
-      body { padding: 7px; font-size: 12px; }
-      .container { padding: 6px 3px; }
-      h1 { font-size: 15px; }
-      h2 { font-size: 13px; }
-    }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <h1>3D Streaming</h1>
-
-  </div>
-</body>
-</html>
+<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>3d-streaming</title><style>
+* {box-sizing:border-box;margin:0;padding:0}
+body {font-family:Meiryo,'Yu Gothic',sans-serif;font-size:13px;line-height:1.4;color:#333;background:#fcfcf9;padding:12px}
+main {max-width:900px;margin:auto;padding:20px;background:white;border-radius:10px;box-shadow:0 2px 8px #0001;overflow-wrap:anywhere}
+.build {font-size:11px;font-weight:400;color:#666;background:#f0f7f8;padding:8px;margin-bottom:14px}
+h1 {font-size:20px;font-weight:700;color:#32808d;border-bottom:2px solid #32808d;padding-bottom:10px;margin:24px 0 18px}
+h1.title {margin-top:0;font-size:22px}
+h1.intro-heading {font-size:16px}
+h2 {font-size:16px;font-weight:700;color:#626c71;border-left:3px solid #32808d;padding-left:8px;margin:24px 0 10px}
+h3 {font-size:13px;font-weight:400;color:#333;margin:10px 0 6px 20px;white-space:pre-wrap}
+p {font-weight:400;margin-bottom:8px;white-space:pre-wrap}
+ul {list-style:none;margin-bottom:10px}
+li {font-weight:700;position:relative;padding:5px 0 5px 18px;border-bottom:1px solid #eee}
+li::before {content:'▸';position:absolute;left:0;color:#32808d}
+.level-2 {padding-left:32px}
+.level-3 {padding-left:46px;color:#626c71}
+@media(max-width:768px) {body{padding:7px} main{padding:14px} h1.title{font-size:19px} h2{font-size:15px}}
+</style></head><body><main><div class="build">書式改良版 v4.1 ／ 生成日時：2026-11-27 10:57:59</div><h1 class="title">3d-streaming</h1><h1 class="intro-heading">【　緒言　】</h1>
+<h2>1 市場の現在地と成長エンジン:3Dストリーミング市場の全貌</h2>
+<ul>
+<li>1.1 市場の主要トレンドと構造変化</li>
+</ul>
+<h3>①	2D映像配信から3D空間データ・ボリュメトリック映像配信へのメディアパラダイムシフト</h3>
+<h3>②	受動的視聴から空間体験のリアルタイム共有への移行</h3>
+<h3>③	クラウドへのグラフィックス処理オフロードと軽量端末での3D体験</h3>
+<h3>④	「所有」から「アクセス」へ:必要部分のみを動的に配信するオンデマンド消費モデル</h3>
+<h3>⑤	エンタメから産業領域(デジタルツイン・遠隔医療・BIM)への適用拡大</h3>
+<h3>⑥	エッジ・5G/6G・次世代CDNの融合進化</h3>
+<h3>⑦	OpenUSD・glTF等のアセット標準とリアルタイム配信プロトコルの連携</h3>
+<h3>⑧	市場の現在地を示す成熟度マップ(実験・限定商用・本格普及)</h3>
+<h3>⑨	成長領域と停滞領域の見取り図(クラウドゲーミング・3Dコマース・メタバース等)</h3>
+<ul>
+<li>1.2 市場規模・CAGR・収益ベース</li>
+</ul>
+<h3>①	3Dレンダリング市場の規模と成長(2025年約43億ドルから2031年139.2億ドル、CAGR約21.6%)</h3>
+<h3>②	3Dストリーミング関連市場の範囲定義とセグメント構造</h3>
+<h3>③	調査機関別の市場規模・CAGR推計の比較と乖離要因</h3>
+<h3>④	収益モデルの内訳(従量課金GPU、PaaS、ライセンス、広告、サブスクリプション、コンテンツ販売)</h3>
+<h3>⑤	市場をリードするセグメント(コンポーネント別・用途別・デバイス別・地域別)</h3>
+<h3>⑥	日本・北米・欧州・アジア太平洋の市場規模と成長率の比較</h3>
+<ul>
+<li>1.3 成長要因と市場機会</li>
+</ul>
+<h3>①	空間コンピューティングデバイス(Vision Pro・Quest等)の普及</h3>
+<h3>②	XRグラスの軽量化・低価格化とBtoC市場への浸透</h3>
+<h3>③	クラウドGPUレンダリングの普及とPaaS化</h3>
+<h3>④	裸眼3Dディスプレイ向けサービスの立ち上がり</h3>
+<h3>⑤	ライブコマースにおける3D製品表示の標準化とコンバージョン向上</h3>
+<h3>⑥	自由視点映像(フリービューポイント)の商用化</h3>
+<h3>⑦	事業機会と投資優先領域のヒートマップ(用途×成熟度×収益性)</h3>
+<h3>⑧	技術・市場・政策の転換点と商用化の臨界点</h3>
+<h2>2 資本は何に賭けているか:投資・資金調達と未来の分岐点</h2>
+<ul>
+<li>2.1 投資・資金調達動向と関与機関</li>
+</ul>
+<h3>①	3D配信・ボリュメトリック系スタートアップの資金調達額・ラウンド別推移</h3>
+<h3>②	主要VC・コーポレートVC・政府系ファンドの投資ポートフォリオ</h3>
+<h3>③	大手クラウド・ゲームエンジン・XR企業による買収・出資・提携</h3>
+<h3>④	通信キャリアによる5G SA・MECインフラ投資</h3>
+<h3>⑤	GPU-as-a-Serviceへの設備投資と資金調達構造</h3>
+<h3>⑥	投資テーマの変遷(レンダリング基盤、圧縮、3DGS、生成AI、XRデバイス)</h3>
+<h3>⑦	資金・データ・技術のフロー図(投資家→基盤事業者→コンテンツ事業者→ユーザー)</h3>
+<h3>⑧	評価額の妥当性とバブル懸念を判断する指標</h3>
+<ul>
+<li>2.2 近未来シナリオ:ベース・上振れ・下振れ</li>
+</ul>
+<h3>①	ベースシナリオ:2027〜2030年の産業用途先行と段階的なBtoC浸透</h3>
+<h3>②	上振れシナリオ:Web完全3D化とXRグラスのマスアダプション</h3>
+<h3>③	下振れシナリオ:インフラコスト・通信格差・デバイス普及遅れによる停滞</h3>
+<h3>④	シナリオを分岐させる先行指標とトリガー(XR出荷台数、GPU単価、MEC整備率、標準の収斂)</h3>
+<h3>⑤	WebXRの成熟とOSレベルでの3Dストリーミングエンジン統合</h3>
+<h3>⑥	視線推測型プログレッシブ配信の実装</h3>
+<h3>⑦	都市全体のリアルタイム3Dストリーミングとデジタルツイン社会インフラ</h3>
+<h3>⑧	ホログラフィック通信とテレプレゼンス会議の日常化</h3>
+<h3>⑨	専用機が姿を消すクラウドゲーミングの支配的地位</h3>
+<h3>⑩	生成AIによる動的3D空間生成ストリーミング</h3>
+<h3>⑪	自動運転車内の没入型ディスプレイとコンテンツ配信</h3>
+<h3>⑫	空間的著作権・3Dオブジェクト利用権のスマートコントラクト管理</h3>
+<h2>3 配信を支える頭脳:レンダリング・圧縮・ネットワーク技術</h2>
+<ul>
+<li>3.1 レンダリングと空間表現の技術潮流</li>
+</ul>
+<h3>①	Pixel Streamingの高度化</h3>
+<h3>②	3D Gaussian Splatting(3DGS)の空間ストリーミング応用</h3>
+<h3>③	NeRF・ニューラルレンダリングと生成AIによる空間表現</h3>
+<h3>④	リアルタイム・ボリュメトリック・キャプチャ</h3>
+<h3>⑤	WebGPUの標準化と実装</h3>
+<h3>⑥	LODストリーミングによる動的品質調整</h3>
+<h3>⑦	フォービエイテッド・レンダリングによる帯域節約</h3>
+<h3>⑧	MaterialX・OpenPBRの統合と質感の統一</h3>
+<ul>
+<li>3.2 圧縮・転送・遅延制御技術</li>
+</ul>
+<h3>①	MPEG-I(ISO/IEC 23090)と没入型メディア配信プロトコル</h3>
+<h3>②	点群・メッシュ・3DGSの圧縮方式の比較(V-PCC・G-PCC等)</h3>
+<h3>③	HTTP/3・QUICによる超低遅延配信</h3>
+<h3>④	AI超解像とエッジ側アップスケーリング</h3>
+<h3>⑤	MEC・エッジAIと近接レンダリング</h3>
+<h3>⑥	Motion-to-Photon遅延20ms基準への対応設計</h3>
+<h3>⑦	適応ビットレート制御とネットワーク変動耐性</h3>
+<h3>⑧	空間オーディオ・触覚データの同期配信</h3>
+<h2>4 つながる力:標準・エコシステム・バリューチェーン</h2>
+<ul>
+<li>4.1 標準化とデータ相互運用</li>
+</ul>
+<h3>①	OpenUSD・glTF・3D Tilesの役割分担と普及状況</h3>
+<h3>②	OpenUSDを軸としたAOUSD等の業界連合の動き</h3>
+<h3>③	Cesium・3D Tilesによる地理空間データ配信の民主化</h3>
+<h3>④	Apple空間ビデオ・HLSベース配信の位置づけ</h3>
+<h3>⑤	WebXR推進派とプラットフォーマー囲い込みの力学</h3>
+<ul>
+<li>4.2 統合レイヤーとバリューチェーン</li>
+</ul>
+<h3>①	ゲームエンジン・クラウド・CDN・端末の分業構造</h3>
+<h3>②	コンテンツ制作パイプラインの最適化(LOD設定・ポリゴン削減・USD変換)</h3>
+<h3>③	メタバース間の相互接続と分散型3Dストリーミングサーバー</h3>
+<h3>④	デジタルアセットの権利管理・決済基盤</h3>
+<h3>⑤	技術・データ・資金・価値のフロー構造図</h3>
+<h2>5 勢力図を読む:競争環境と主要プレーヤー</h2>
+<ul>
+<li>5.1 クラウド・エンジン・XRプラットフォーマーの戦略</li>
+</ul>
+<h3>①	Epic Games:Unreal EnginePixel Streamingの強化</h3>
+<h3>②	Unity:Render StreamingとWebGPU対応</h3>
+<h3>③	NVIDIA:OmniverseとCloudXR</h3>
+<h3>④	AWS:GPUインスタンスと低遅延クラウドレンダリング</h3>
+<h3>⑤	Google Cloud:Immersive Stream for XR</h3>
+<h3>⑥	Microsoft:Azure Remote Rendering</h3>
+<h3>⑦	Apple:Vision Proと空間ビデオのエコシステム</h3>
+<h3>⑧	Meta:Quest向けクラウド基盤とメタバースインフラ</h3>
+<h3>⑨	ソニー:Spatial Reality Displayとクラウドゲーミング連携</h3>
+<ul>
+<li>5.2 CDN・通信・新興勢力の戦略</li>
+</ul>
+<h3>①	CDNetworks・Akamai・Cloudflare:没入型メディア向け次世代CDN</h3>
+<h3>②	通信キャリアの5G SA・MEC戦略</h3>
+<h3>③	Tetavi・Arcturus等のボリュメトリック系スタートアップ</h3>
+<h3>④	3DGS・生成3D系スタートアップの台頭</h3>
+<h3>⑤	Cesiumなどオープンソースコミュニティの役割</h3>
+<h3>⑥	競争ポジションマップ(プラットフォーム型/配信基盤型/コンテンツ・ツール型)</h3>
+<h3>⑦	価格モデル競争(従量課金・サブスクリプション・PaaS)</h3>
+<ul>
+<li>5.3 日本企業・研究機関の動向</li>
+</ul>
+<h3>①	日本の通信キャリア・ゲーム・エンタメ企業の取り組み</h3>
+<h3>②	日本の建設・不動産・自動車分野での3D配信活用</h3>
+<h3>③	国内XR・ボリュメトリックスタジオ・スタートアップ</h3>
+<h3>④	PLATEAU等の政府主導3D都市モデルとの連動</h3>
+<h3>⑤	大学・公的研究機関と産学連携</h3>
+<h3>⑥	日本の競争優位・劣位の整理と提携余地</h3>
+<ul>
+<li>5.4 競争力の源泉と戦略的選択肢</li>
+</ul>
+<h3>①	競争優位の源泉(GPU資源、エッジ網、エンジン、コンテンツ、標準)</h3>
+<h3>②	参入戦略の類型(基盤提供、配信プラットフォーム、垂直特化、制作支援)</h3>
+<h3>③	パートナーシップ・M&amp;A・オープンソース公開の判断基準</h3>
+<h3>④	撤退・縮小すべき領域の見極めシグナル</h3>
+<h3>⑤	勢力図を動かす先行指標(開発者数、GPU調達、デバイス出荷、買収発表)</h3>
+<h2>6 業界が変わる:業種別インサイトと実装の最前線</h2>
+<ul>
+<li>6.1 メディア・ゲーム・ライブエンタメ</li>
+</ul>
+<h3>①	ボリュメトリックライブ配信とアーティストコンテンツ</h3>
+<h3>②	自由視点映像によるeスポーツ・スポーツ観戦</h3>
+<h3>③	バーチャルプロダクションとLEDウォールへの低遅延配信</h3>
+<h3>④	大規模バーチャルイベントと同時接続数万人の空間配信</h3>
+<h3>⑤	クラウドゲーミングの事業モデルと課題</h3>
+<h3>⑥	ライブイベントの3DGSによる空間ごと配信</h3>
+<ul>
+<li>6.2 EC・広告・不動産・自動車</li>
+</ul>
+<h3>①	3D/ARコマースとインテリア配置体験</h3>
+<h3>②	自動車コンフィギュレーターの高精細オンライン購買</h3>
+<h3>③	Playable Adsと視線・操作データ分析</h3>
+<h3>④	不動産・建築:BIMデータのクラウドレンダリングと内見</h3>
+<h3>⑤	大規模BIMモデルの現場ストリーミングとAR重畳</h3>
+<h3>⑥	自動車・製造:デジタルツインの遠隔共同レビュー</h3>
+<ul>
+<li>6.3 医療・教育・公共・インフラ</li>
+</ul>
+<h3>①	遠隔医療・手術支援と3D医用画像のリアルタイム共有</h3>
+<h3>②	VR訓練シミュレーションのスタンドアロンHMD配信</h3>
+<h3>③	スマートシティ・都市デジタルツインの公開配信</h3>
+<h3>④	災害対策・防災シミュレーションの意思決定支援</h3>
+<h3>⑤	美術館・博物館の文化財アーカイブ配信</h3>
+<h3>⑥	産業メタバース・遠隔保守・工場デジタルツイン</h3>
+<h3>⑦	業種別の成長領域・停滞領域と投資優先度ヒートマップ</h3>
+<ul>
+<li>6.4 業務別応用パターンとROI</li>
+</ul>
+<h3>①	重量級3Dデータの「ダウンロード不要」共有パターン</h3>
+<h3>②	遠隔・複数拠点の共同レビューパターン</h3>
+<h3>③	顧客向けリッチ体験のコンバージョン改善パターン</h3>
+<h3>④	ハイブリッド(ローカル+クラウド)レンダリングの使い分け</h3>
+<h3>⑤	業務別ROIと導入効果の定量指標比較</h3>
+<h2>7 信頼性という最大の壁:課題・障壁と対処</h2>
+<ul>
+<li>7.1 技術・事業上の課題</li>
+</ul>
+<h3>①	Motion-to-Photon遅延とVR酔い</h3>
+<h3>②	帯域幅とクラウドGPUコストのトレードオフ</h3>
+<h3>③	ネットワーク依存とオフライン時の脆弱性</h3>
+<h3>④	圧縮に伴う品質劣化(反射・屈折・テクスチャ)</h3>
+<h3>⑤	エッジインフラの地域的未整備</h3>
+<h3>⑥	コンテンツパイプラインの複雑化</h3>
+<h3>⑦	障壁の優先度と解消難易度のマトリクス</h3>
+<ul>
+<li>7.2 運用・品質・持続可能性</li>
+</ul>
+<h3>①	品質評価指標(QoE)・監視・オブザーバビリティ</h3>
+<h3>②	同時接続のスケーリングと障害時フォールバック設計</h3>
+<h3>③	GPU稼働の電力消費とカーボンニュートラル対応</h3>
+<h3>④	配信コスト最適化(FinOps)とキャパシティ計画</h3>
+<h3>⑤	人材・スキル不足と制作現場の受容性</h3>
+<h2>8 ルールが変わる:法規制・標準化・社会制度</h2>
+<ul>
+<li>8.1 標準化・権利・プライバシー</li>
+</ul>
+<h3>①	MPEG-I等の国際標準化の策定動向</h3>
+<h3>②	視線・頭部動作データの生体情報としてのプライバシー規制(GDPR等)</h3>
+<h3>③	デジタルツイン・都市データの肖像権・著作権・セキュリティ</h3>
+<h3>④	3Dアセットの所有権・利用権とAI生成コンテンツの権利</h3>
+<h3>⑤	プラットフォームのオープン化要求と競争政策</h3>
+<ul>
+<li>8.2 社会・環境・地域格差</li>
+</ul>
+<h3>①	ESG・環境規制とデータセンター電力対応</h3>
+<h3>②	3Dデジタルディバイドと5G/MEC整備の政策議論</h3>
+<h3>③	米国・欧州・中国・日本の政策アプローチ比較</h3>
+<h3>④	規制施行時期と企業対応のタイムライン</h3>
+<h3>⑤	未成年者保護・没入型体験の安全ガイドライン</h3>
+<h2>9 2030年への航路:ロードマップ・KPI・アクションプラン</h2>
+<ul>
+<li>9.1 実装ロードマップとKPI</li>
+</ul>
+<h3>①	2027〜2030年の段階別展開ロードマップ(技術・市場・政策の転換点)</h3>
+<h3>②	導入フェーズ別マイルストーンと成功条件</h3>
+<h3>③	経営層のKPI(ROI、同時接続数、配信コスト/視聴時間、継続率)</h3>
+<h3>④	現場部門のKPI(遅延、フレームレート、品質スコア、障害率)</h3>
+<h3>⑤	パイロットから全社展開へのスケール戦略</h3>
+<h3>⑥	組織・人材・制作プロセスの再設計</h3>
+<ul>
+<li>9.2 経営層・現場への示唆</li>
+</ul>
+<h3>①	経営層が今期決めるべき投資・提携・撤退判断</h3>
+<h3>②	事業責任者向けの優先ユースケース選定基準</h3>
+<h3>③	実務部門向けの導入チェックリストと運用ルール</h3>
+<h3>④	注視すべき先行指標ダッシュボード</h3>
+<h3>⑤	ユーザー企業・プラットフォーマー・投資家別の推奨アクション</h3>
+<p>［以上］</p></main></body></html>

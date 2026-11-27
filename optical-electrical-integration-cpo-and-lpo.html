@@ -1,132 +1,546 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>optical-electrical-integration-cpo-and-lpo</title>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: 'Meiryo', 'Yu Gothic', 'Hiragino Kaku Gothic ProN', sans-serif;
-      font-size: 13px;
-      line-height: 1.25;
-      color: #333;
-      background-color: #fcfcf9;
-      padding: 12px;
-    }
-    .container {
-      max-width: 880px;
-      margin: 0 auto;
-      background-color: white;
-      padding: 18px 20px;
-      border-radius: 10px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
-    }
-    h1 {
-      font-size: 17px;
-      color: #32808d;
-      border-bottom: 1px solid #32808d;
-      padding-bottom: 7px;
-      margin-bottom: 14px;
-      font-weight: bold;
-      line-height: 1.2;
-      letter-spacing: 0.01em;
-    }
-    h2 {
-      font-size: 13px;
-      color: #333;
-      margin-top: 14px;
-      margin-bottom: 8px;
-      padding-left: 0;
-      font-weight: bold;
-      line-height: 1.2;
-    }
-    h3 {
-      font-size: 13px;
-      color: #626c71;
-      margin-top: 14px;
-      margin-bottom: 8px;
-      padding-left: 20px;
-      font-weight: normal;
-      line-height: 1.2;
-    }
-    h4, h5, h6 {
-      font-size: 13px;
-      font-weight: bold;
-      margin-top: 14px;
-      margin-bottom: 4px;
-      line-height: 1.2;
-    }
-    p {
-      margin-bottom: 7px;
-      font-size: 1em;
-      line-height: 1.25;
-    }
-    ul {
-      list-style-type: none;
-      padding-left: 0;
-      margin-bottom: 10px;
-      font-size: 13px;
-      line-height: 1.25;
-    }
-    li {
-      padding: 4px 0;
-      padding-left: 13px;
-      border-bottom: 1px solid #eee;
-      position: relative;
-      font-size: 13px;
-      line-height: 1.25;
-    }
-    li:before {
-      content: "▸";
-      position: absolute;
-      left: 0;
-      color: #32808d;
-      font-weight: bold;
-      font-size: 12px;
-    }
-    .level-2 {
-      padding-left: 20px;
-      font-size: 12px;
-      line-height: 1.15;
-    }
-    .level-3 {
-      padding-left: 26px;
-      font-size: 11px;
-      color: #626c71;
-      line-height: 1.15;
-    }
-    .level-4 {
-      padding-left: 32px;
-      font-size: 11px;
-      color: #888;
-      line-height: 1.15;
-      margin-left: 0;
-    }
-    .h3-item {
-      padding: 0;
-      border-bottom: none;
-      padding-left: 0;
-      margin: 6px 0;
-      font-size: 13px;
-      line-height: 1.2;
-    }
-    .h3-item:before {
-      content: "";
-      display: none;
-    }
-    @media (max-width: 768px) {
-      body { padding: 7px; font-size: 12px; }
-      .container { padding: 6px 3px; }
-      h1 { font-size: 15px; }
-      h2 { font-size: 13px; }
-    }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <h1>optical-electrical-integration-cpo-and-lpo</h1>
-
-  </div>
-</body>
-</html>
+<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>optical-electrical-integration-cpo-and-lpo</title><style>
+* {box-sizing:border-box;margin:0;padding:0}
+body {font-family:Meiryo,'Yu Gothic',sans-serif;font-size:13px;line-height:1.4;color:#333;background:#fcfcf9;padding:12px}
+main {max-width:900px;margin:auto;padding:20px;background:white;border-radius:10px;box-shadow:0 2px 8px #0001;overflow-wrap:anywhere}
+.build {font-size:11px;font-weight:400;color:#666;background:#f0f7f8;padding:8px;margin-bottom:14px}
+h1 {font-size:20px;font-weight:700;color:#32808d;border-bottom:2px solid #32808d;padding-bottom:10px;margin:24px 0 18px}
+h1.title {margin-top:0;font-size:22px}
+h1.intro-heading {font-size:16px}
+h2 {font-size:16px;font-weight:700;color:#626c71;border-left:3px solid #32808d;padding-left:8px;margin:24px 0 10px}
+h3 {font-size:13px;font-weight:400;color:#333;margin:10px 0 6px 20px;white-space:pre-wrap}
+p {font-weight:400;margin-bottom:8px;white-space:pre-wrap}
+ul {list-style:none;margin-bottom:10px}
+li {font-weight:700;position:relative;padding:5px 0 5px 18px;border-bottom:1px solid #eee}
+li::before {content:'▸';position:absolute;left:0;color:#32808d}
+.level-2 {padding-left:32px}
+.level-3 {padding-left:46px;color:#626c71}
+@media(max-width:768px) {body{padding:7px} main{padding:14px} h1.title{font-size:19px} h2{font-size:15px}}
+</style></head><body><main><div class="build">書式改良版 v4.1 ／ 生成日時：2026-11-27 10:57:59</div><h1 class="title">optical-electrical-integration-cpo-and-lpo</h1><h1 class="intro-heading">【　緒言　】</h1>
+<h2>1 市場・投資・M&amp;A・ファイナンシャルインサイト</h2>
+<ul>
+<li>1.1 CPO・LPO・PIC市場の爆発的成長予測：数字が示す「光の経済学」</li>
+</ul>
+<h3>①	CPO市場：小さく産まれ、急速に育つ</h3>
+<h3>②	LPO市場：5年間に5倍の高成長</h3>
+<h3>③	PIC市場：光電融合の「共通インフラ」の急成長</h3>
+<ul>
+<li>1.2 OCS・TFLN変調器市場とJPMorganの2030年$600億光学市場構想</li>
+</ul>
+<h3>①	OCS市場：AI投資加速が予測を40%上方修正</h3>
+<h3>②	TFLN変調器市場：最高CAGR 44%の超高成長セグメント</h3>
+<h3>③	JPMorganの2030年$600億光学市場構想</h3>
+<ul>
+<li>1.3 光電融合産業の主要M&amp;Aと投資エコシステムの再編</li>
+</ul>
+<h3>①	M&amp;A・大型投資の総覧とその戦略的意義</h3>
+<h3>②	ハイパースケーラーのカスタムシリコン戦略と光モジュール市場への影響</h3>
+<h3>③	光電融合企業の株式市場パフォーマンスとシリコンフォトニクスセクター</h3>
+<h2>2 光インターコネクト市場の投資地図と競争構造</h2>
+<ul>
+<li>2.1 市場規模推移と成長ドライバーの定量分析</li>
+</ul>
+<h3>①	2026年〜2030年の市場成長シナリオ</h3>
+<h3>②	投資地図：NVIDIAを中心とした「光子エコシステム」の形成</h3>
+<ul>
+<li>2.2 競争構造の分析：Scale-Up vs Scale-Out・標準化争・地政学的競争</li>
+</ul>
+<h3>①	インターコネクトエコシステムの構造的二分化</h3>
+<h3>②	競争優位の源泉：外部レーザー源・波長多重・3D実装の技術的高地</h3>
+<ul>
+<li>2.3 データセンター設計者・AI基盤事業者への戦略的提言</li>
+</ul>
+<h3>①	今すぐ取るべき五つのアクション</h3>
+<h3>②	2030年に向けた技術ロードマップの総括</h3>
+<h2>3 光子半導体産業の勃興と国際競争</h2>
+<ul>
+<li>3.1 InPウェーハ供給の寡占構造：CoherentとLumentumによる米国独占的支配とその脆弱性</li>
+<li>3.2 日本の光電融合対抗戦略：NTT IOWN・住友電工・富士通の三角形</li>
+</ul>
+<h3>①	NTT IOWNの段階的光化ロードマップ</h3>
+<h3>②	住友電工：非中国InP供給の要として</h3>
+<h3>③	富士通の光電融合研究開発ポジション</h3>
+<ul>
+<li>3.3 欧州の対抗戦略：IMEC・フラウンホーファー・PIXEuropeとEUチップス法</li>
+</ul>
+<h3>①	EUチップス法と5大パイロットライン</h3>
+<h3>②	IMECのSiPh・ヘテロ統合研究</h3>
+<h3>③	Fraunhofer APECS：欧州版CPOパッケージング基盤</h3>
+<ul>
+<li>3.4 CHIPS Act・EUチップス法・日本半導体産業政策の光電融合連動</li>
+</ul>
+<h3>①	三極政策の相互補完構造</h3>
+<h2>4 産業実装・競争戦略・投資地図・政策的含意</h2>
+<ul>
+<li>4.1 DSP vs LPO：市場における「二大陣営」の競争力学</li>
+</ul>
+<h3>①	「DSP陣営」と「LPO/アナログ陣営」のエコシステム競争</h3>
+<h3>②	2026〜2030年のシェア推移シナリオ：共存か代替か</h3>
+<ul>
+<li>4.2 標準化争と産業エコシステムのガバナンス</li>
+</ul>
+<h3>①	MSA・IEEE・OIF・OCP：標準化機関の役割と相互関係</h3>
+<h3>②	日本企業の競争ポジション：NTT・住友電工・富士通・古河電工</h3>
+<ul>
+<li>4.3 地政学・サプライチェーン・政策の三角形：AI光インフラの構造的脆弱性と対策</li>
+</ul>
+<h3>①	「シリコンに次ぐ材料制約」としてのInP・インジウム資源をめぐる争奪戦</h3>
+<h3>②	CWレーザー（連続波レーザー）供給能力のボトルネックとCPO移行への影響</h3>
+<h3>③	データセンターTCO（総所有コスト）への光電融合の影響分析</h3>
+<ul>
+<li>4.4 2027年以降の光電融合ロードマップ：技術・市場・産業の総合的展望</li>
+</ul>
+<h3>①	材料プラットフォームの「2段階収束」予測</h3>
+<h3>②	日本の産業・政策アクターへの提言</h3>
+<h2>5 セクター別成長機会・バリューチェーン分析・リスクファクターと評価モデル</h2>
+<ul>
+<li>5.1 光電融合産業のバリューチェーン全体像と付加価値分布</li>
+<li>5.2 主要上場企業の財務KPI比較：Lumentum・Coherentが示す「光の経済学」</li>
+</ul>
+<h3>①	Lumentum：光電融合の「最初の純粋受益者」としての財務革命</h3>
+<h3>②	Coherentとの差別化：「成長速度×マージン改善速度」の乖離</h3>
+<ul>
+<li>5.3 スタートアップのバリュエーションと資金調達の現在地</li>
+<li>5.4 ハイパースケーラーの内製化が光コンポーネントTAMに与える影響モデル</li>
+</ul>
+<h3>①	Google・Metaの「光源内製化」の進行</h3>
+<h3>②	2027〜2031年の「勝者・敗者・変革者」シナリオ</h3>
+<h2>6 光電融合サプライチェーン：グローバル産業構造と調達・製造リスク分析</h2>
+<ul>
+<li>6.1 光電融合バリューチェーンの「地理的地図」：どの工程がどの国で行われているか</li>
+<li>6.2 台湾サプライチェーンの43社マトリクスと依存リスクの構造分析</li>
+</ul>
+<h3>①	CPO/LPO全バリューチェーンにわたる台湾企業の役割</h3>
+<h3>②	台湾集中への代替戦略：米国・日本・欧州の受け皿整備状況</h3>
+<ul>
+<li>6.3 主要材料の上位サプライヤーと地政学的ショック別シナリオ分析</li>
+</ul>
+<h3>①	光電融合の「五大危機材料」とサプライ構造</h3>
+<h3>②	地政学的ショック別の代替シナリオ</h3>
+<ul>
+<li>6.4 デジタルサプライチェーンツイン：ボトルネック予測モデルの設計論</li>
+</ul>
+<h3>①	デジタルサプライチェーンツインの構造</h3>
+<h3>②	投資家・経営者向けのDSCT活用事例</h3>
+<ul>
+<li>6.5 2025〜2030年「最大リスク材料・工程」ランキングと軽減策・新規参入機会</li>
+</ul>
+<h3>①	リスクランキングと軽減策の整理</h3>
+<h3>②	新規参入（新興国・中小企業）のサプライチェーン参入機会マッピング</h3>
+<h2>7 主要企業の競争戦略と産業構造</h2>
+<ul>
+<li>7.1 光電融合産業の競争地図：垂直統合対オープンエコシステムの戦略的分岐</li>
+</ul>
+<h3>①	NVIDIAの垂直統合CPO戦略：Spectrum-X・Quantum-X Photonicsとサプライチェーン掌握</h3>
+<h3>②	NVIDIAの$40億光源投資の戦略的含意</h3>
+<ul>
+<li>7.2 Broadcomの「オープンCPO」戦略とTomahawk 6/7ロードマップ</li>
+</ul>
+<h3>①	Tomahawk 6の現状とオープン戦略の徹底</h3>
+<h3>②	Broadcom Tomahawk 7（204.8Tbps、2027年目標）の戦略的位置づけ</h3>
+<ul>
+<li>7.3 MarvellのCelestial AI買収（$32.5億）：フォトニックファブリックの賭け</li>
+</ul>
+<h3>①	買収の背景と戦略的意図</h3>
+<h3>②	Celestial AI Photonic Fabricのアーキテクチャ解剖</h3>
+<ul>
+<li>7.4 CoherentのOFC 2026デモと6.4Tソケット型CPO</li>
+<li>7.5 Ayar Labs Series E $5億調達（2026年3月）：CPO量産化加速のための資本集結</li>
+<li>7.6 LightmatterのPassage M1000・Passage L200とQualcomm連携</li>
+</ul>
+<h3>①	Passage M1000：業界最高水準114Tbpsの3Dフォトニックスーパーチップ</h3>
+<h3>②	Qualcoma連携とLightmatterのバリュエーション推移</h3>
+<ul>
+<li>7.7 Ciena・NLM Photonics・Astera Labs・AMDが描く多極CPO生態系</li>
+</ul>
+<h3>①	CienaのNubis買収（$2.7億）によるオープンCPO/NPO展開戦略</h3>
+<h3>②	NLM Photonicsのシリコン有機ハイブリッドPIC：40%小型化の威力</h3>
+<h3>③	Astera Labs NPO・AMD 2027年CPO目標・Samsung参入宣言</h3>
+<ul>
+<li>7.8 光電融合スタートアップの資金調達動向とCPO競争の本質</li>
+</ul>
+<h3>①	2025〜2026年の主要ファイナンスイベント総覧</h3>
+<h3>②	CPO競争の本質：パッケージング戦略とエコシステムコントロール</h3>
+<h2>8 光電融合投資・ビジネスエコシステム：CPO・LPO産業の市場構造・主要プレーヤー・投資機会</h2>
+<ul>
+<li>8.1 CPO・LPO市場のセグメント定義と成長フロンティア</li>
+</ul>
+<h3>①	スケールアウト vs. スケールアップ：市場の「二重構造」</h3>
+<h3>②	セグメント別市場規模と成長の時系列</h3>
+<ul>
+<li>8.2 主要16社の事業戦略比較：NVIDIAからAyar Labsまで</li>
+<li>8.3 CPOバリューチェーンの付加価値分布と「誰が利益を取るか」</li>
+<li>8.4 光電融合商用化を妨げる技術・コスト・認証・規格化ボトルネック</li>
+<li>8.5 2027-2035年の光電融合産業の長期ロードマップと「勝者の条件」</li>
+</ul>
+<h2>9 AI光インターコネクト標準化政策：OCI MSA・UCIe・IEEE 802.3・OIF・UALinkが作る業界秩序とパワーゲーム</h2>
+<ul>
+<li>9.1 5大標準化機関の役割分担と「標準の政治学」</li>
+</ul>
+<h3>①	OCI MSA：ハイパースケーラー主導の「事実上の標準」</h3>
+<h3>②	UALink 2.0：スケールアップ電気インターコネクトの標準</h3>
+<h3>③	IEEE 802.3・OIFの役割：法的拘束力ある「真の国際標準」</h3>
+<ul>
+<li>9.2 「標準戦争」が生む市場リスクとNVIDIA対抗軸の攻防</li>
+</ul>
+<h3>①	NVIDIAの「垂直統合による標準先取り」戦略</h3>
+<h3>②	2028〜2030年の「標準統合・淘汰」シナリオ</h3>
+<h2>10 先端パッケージング・3D統合技術の現在地</h2>
+<ul>
+<li>10.1 AIファクトリー時代の到来と光電融合の必然性</li>
+<li>10.2 3Dハイブリッドボンディング（Cu-Cu無バンプ接合）技術：インターコネクトの物理限界を破る</li>
+</ul>
+<h3>①	パラシティクス低減と熱抵抗改善の物理的意義</h3>
+<h3>②	TSMCのSoIC-X技術とCOUPEへの実装</h3>
+<h3>③	Besi・Applied Materialsによる製造装置エコシステムの整備</h3>
+<ul>
+<li>10.3 NVIDIASpectrum-XPhotonicsへの世界初3Dスタックシリコンフォトニクス採用</li>
+</ul>
+<h3>①	Spectrum-Xの技術構成と性能仕様</h3>
+<h3>②	3Dスタック構造の物理的メカニズム</h3>
+<h3>③	製品ロードマップと量産展開</h3>
+<ul>
+<li>10.4 TSMCCOUPEプラットフォーム：光電融合の産業化エンジン</li>
+</ul>
+<h3>①	三世代ロードマップの構造</h3>
+<h3>②	技術要素：内蔵マイクロレンズ・金属リフレクター・TDV</h3>
+<h3>③	COUPE量産体制の立ち上がりと市場へのインパクト</h3>
+<ul>
+<li>10.5 TSMCCoPoS（次世代Co-Package on Substrate）開発計画と嘉義AP7工場</li>
+</ul>
+<h3>①	CoWoSからCoPoSへ：「丸から四角へ」のパラダイム転換</h3>
+<h3>②	実験線・量産スケジュールと嘉義AP7工場の位置づけ</h3>
+<h3>③	CoPoSが実現する光電融合スケールの拡張</h3>
+<ul>
+<li>10.6 フォトニックワイヤボンディング（光硬化樹脂三次元光接続）：パッケージングの次の次元</li>
+</ul>
+<h3>①	技術原理：2光子重合による三次元フリーフォーム導波路</h3>
+<h3>②	技術特性と応用範囲</h3>
+<h3>③	CPO・異種集積における戦略的役割</h3>
+<ul>
+<li>10.7 2.5Dインターポーザー（CoWoS）による光電統合の現状</li>
+</ul>
+<h3>①	CoWoSの基本構造と光電融合における役割</h3>
+<h3>②	TSMCのCOUPE Gen-2とCoWoSの統合</h3>
+<h3>③	MarvellおよびBroadcomのCoWoS-CPO実装事例</h3>
+<ul>
+<li>10.8 UCIe準拠光チップレットと標準化によるマルチベンダー相互運用性</li>
+</ul>
+<h3>①	UCIeとは何か：オープンチップレットエコシステムの基盤</h3>
+<h3>②	Ayar Labs TeraPHY：世界初のUCIe光チップレット</h3>
+<h3>③	TeraPHYのアーキテクチャ詳解：16波長×32Gbpsの構造</h3>
+<ul>
+<li>10.9 TSVとファンアウトウェーハレベルパッケージング：光電融合のインフラ層</li>
+<li>10.10 PIC-ASIC間のフリップチップ接合技術：パラシティクスとの闘い</li>
+</ul>
+<h3>①	フリップチップ接合の進化：C4バンプからCu-Cuへ</h3>
+<h3>②	高速光変調器ドライバーへの要求仕様</h3>
+<ul>
+<li>10.11 チップレットエコシステムにおける光I/Oの標準化課題</li>
+<li>10.12 異種集積（Heterogeneous Integration）の設計方法論：光電融合を可能にする「設計の哲学」</li>
+</ul>
+<h3>①	異種集積の定義と分類</h3>
+<h3>②	設計方法論の核心：コデザインとシミュレーション統合</h3>
+<h3>③	設計ルールの階層化とPDKの整備</h3>
+<h2>11 光AIチップレット・アーキテクチャ革命 — 3D異種統合パッケージングが再編するファブレス・OSAT・ファウンドリー競争</h2>
+<ul>
+<li>11.1 チップ内部の3D異種統合という「パッケージング革命」：EIC+PIC+HBM+電源の一体化</li>
+<li>11.2 OIO（Optical I/O）チップレットの先端実装とTSMC N3/N2のSiPh統合ロードマップ</li>
+</ul>
+<h3>①	Ayar Labs TeraPHYとLightmatter PassageにおけるOIOの実装技術</h3>
+<h3>②	TSMCのN3/N2プロセスSiPh統合ロードマップ</h3>
+<ul>
+<li>11.3 日本のOSAT企業の競争ポジション：Shinko・Kyocera・Ibiden</li>
+<li>11.4 3D CPO実現に必要な検査・テスト技術の産業課題：KGD問題の核心</li>
+</ul>
+<h2>12 DWDM・光回路スイッチング（OCS）技術とAIネットワーキングの変革</h2>
+<ul>
+<li>12.1 DWDMによる帯域密度革命：光の並列化がボトルネックを打ち破る</li>
+<li>12.2 OCI MSA：NVIDIAが主導するDWDM光コンピュートインターコネクト標準</li>
+<li>12.3 光回路スイッチング（OCS）の基本原理とO/E/O変換最小化</li>
+</ul>
+<h3>①	OCSとは何か：光路直結スイッチングの本質</h3>
+<h3>②	OCSのエネルギー効率とスイッチング性能</h3>
+<h3>③	MEMS方式・LCoS方式・シリコンフォトニクス方式の技術比較</h3>
+<ul>
+<li>12.4 Google TPUクラスターにおけるOCS活用戦略：先行事例から学ぶ</li>
+</ul>
+<h3>①	TPU v4からIronwoodまで：OCS活用の深化</h3>
+<h3>②	AIクラスタートラフィックパターンとOCSの親和性：AllReduce最適化</h3>
+<ul>
+<li>12.5 ハイブリッドOCS-EPSアーキテクチャとAI学習スループット向上</li>
+</ul>
+<h3>①	「脳と筋肉」の分業：EPSとOCSの役割分担</h3>
+<h3>②	Cignal AIのOCS市場予測と更新</h3>
+<ul>
+<li>12.6 OpenConfig・OpenROADMによるOCSネットワーク管理標準化</li>
+</ul>
+<h3>①	光ネットワークの標準化フレームワーク</h3>
+<h3>②	OCS制御へのOpenConfig適用とSDN統合</h3>
+<ul>
+<li>12.7 ネットワークデジタルツインによる光回路スイッチ制御最適化</li>
+</ul>
+<h3>①	ネットワークデジタルツインとは</h3>
+<h3>②	NDTによるOCS最適化の具体的メカニズム</h3>
+<h3>③	OPS（光パケットスイッチング）との比較と将来展望</h3>
+<h2>13 DWDM・OCS・光回路スイッチング技術とAIネットワーキングの変革（続き）</h2>
+<ul>
+<li>13.1 標準化エコシステム形成の号砲：OCI MSA設立の歴史的意義</li>
+<li>13.2 OCI MSA技術仕様の詳細：GEN1からGEN2、そして3.2Tbpsへのロードマップ</li>
+</ul>
+<h3>①	XPUとスイッチを共通光PHYで分離・組み合わせ可能な設計の意義</h3>
+<h3>②	NRZ×WDM選択の技術的合理性</h3>
+<ul>
+<li>13.3 OIFによるELSFP標準化：外部レーザー標準がCPOを完成させる</li>
+<li>13.4 IEEE 802.3標準化の進展：400G/800G/1.6T光インターコネクト規格群</li>
+</ul>
+<h3>①	IEEE 802.3が光インターコネクト産業を「駆動」するメカニズム</h3>
+<h3>②	IEEE 802.3djと200G/レーン技術の実装課題</h3>
+<ul>
+<li>13.5 MSAの歴史と光モジュール標準化の進化：規格のない時代から共通PHY時代へ</li>
+</ul>
+<h3>①	MSA誕生の経緯：GBIC・SFPの時代から</h3>
+<h3>②	QSFP-DDからOSFP・OSFP-XDへ：モジュール形状の世代交代</h3>
+<ul>
+<li>13.6 OBO・CMIS・UCIe光I/O拡張：CPOエコシステムの制御・管理基盤</li>
+</ul>
+<h3>①	OBO（On-Board Optics）の定義と役割</h3>
+<h3>②	CMIS 5.3の強化内容とCPO対応</h3>
+<h3>③	UCIe標準における光I/Oインターフェース拡張</h3>
+<ul>
+<li>13.7 マルチベンダーCPOエコシステムとコンプライアンステスト：相互運用性の確立</li>
+</ul>
+<h3>①	相互運用性テストが普及の前提条件である理由</h3>
+<h3>②	OCI MSA標準化がCPO採用加速に与える影響分析</h3>
+<h2>14 帯域ロードマップと次世代光インターコネクト</h2>
+<ul>
+<li>14.1 光インターコネクト帯域ロードマップ：800Gから6.4Tへの技術移行シナリオ</li>
+<li>14.2 800G（8×100G PAM4）：AI時代のデファクト標準として確立した現行世代</li>
+</ul>
+<h3>①	800G光モジュール市場の現状と規模</h3>
+<h3>②	CPO視点からの800G評価</h3>
+<ul>
+<li>14.3 1.6T（8×200Gまたは16×100G）：2026年の主戦場</li>
+</ul>
+<h3>①	1.6Tの技術的背景と商業展開状況</h3>
+<h3>②	NVIDIAのBlackwell後継「Rubin」プラットフォームとの1.6T統合</h3>
+<ul>
+<li>14.4 3.2T・6.4T：AI加速が先行し規格化が追いかける未来世代</li>
+</ul>
+<h3>①	3.2T（16×200G または 8×400G）：2027〜2028年展開</h3>
+<h3>②	6.4T（32×200G）：2029〜2030年以降の技術地平</h3>
+<ul>
+<li>14.5 NVIDIAのRubin/Rubin Ultraとシリコンフォトニクス統合</li>
+</ul>
+<h3>①	Rubin/Rubin Ultraアーキテクチャの概要</h3>
+<h3>②	シリコンフォトニクス統合の段階的アプローチ</h3>
+<ul>
+<li>14.6 NVLink 6.0とCPO統合の必然性</li>
+<li>14.7 UALinkにおける光インターコネクト応用可能性</li>
+<li>14.8 コヒーレント光通信（DP-QAM）のデータセンター内転用可能性</li>
+</ul>
+<h3>①	なぜコヒーレント技術がDCI（データセンター間）から注目されるのか</h3>
+<h3>②	DSPレス「コヒーレント・ライト」アプローチと最新研究</h3>
+<ul>
+<li>14.9 CPO市場規模予測：2026年から2036年の成長軌跡</li>
+</ul>
+<h3>①	IDTechExのCPO市場予測（2026〜2036年、CAGR 37%）</h3>
+<h3>②	1.6T CPOのコスト/Gbpsが800G CPOを下回る時期（2028〜2029年）</h3>
+<ul>
+<li>14.10 シリコンフォトニクス市場とPIC市場の成長予測</li>
+</ul>
+<h3>①	SiPh光トランシーバーの市場シェア動向</h3>
+<h3>②	SiPh光トランシーバーが2026年に全光トランシーバーの50%超を占める意味</h3>
+<ul>
+<li>14.11 GPUロードマップと光モジュール進化ペースの連動性</li>
+</ul>
+<h3>①	「光の法則」：GPU演算性能倍増が光帯域倍増を引き起こすメカニズム</h3>
+<h3>②	AI光ネットワーキング市場の最終的な規模感</h3>
+<h2>15 AIファクトリーの電力設計：ギガワット時代のデータセンターエネルギーアーキテクチャ</h2>
+<ul>
+<li>15.1 AI基盤消費電力の全体像：1,100TWh経済圏の現実</li>
+<li>15.2 100kWラック・メガワットポッド・ギガワットキャンパスの設計哲学</li>
+</ul>
+<h3>①	三層アーキテクチャの設計原則</h3>
+<h3>②	液冷・液浸冷却・背面ドア熱交換器の技術比較</h3>
+<ul>
+<li>15.3 原子力・地熱・洋上風力との長期PPA設計：AIの電力革命</li>
+</ul>
+<h3>①	AIがなぜ「核の時代を復活させるか」</h3>
+<h3>②	地熱・洋上風力とのPPA多様化</h3>
+<ul>
+<li>15.4 日本固有の電力制約と「系統容量の壁」</li>
+</ul>
+<h2>16 AIデータセンター・ハイパースケーラーの実装戦略</h2>
+<ul>
+<li>16.1 AIファクトリーにおけるCPO/LPOの適用領域：スケールアップ対スケールアウトの二軸展開</li>
+</ul>
+<h3>①	スケールアウトへのCPO適用：最初の商用化フェーズの現実</h3>
+<h3>②	スケールアップへのCPO展開シナリオ：2027〜2028年の岐路</h3>
+<ul>
+<li>16.2 ハイパースケーラー各社のCPO実装戦略：先端ユーザーの現状と方針</li>
+</ul>
+<h3>①	AWS：BroadcomとMarvellの二軸調達戦略</h3>
+<h3>②	Meta：LPO/LRO独自開発と評価プログラムの深化</h3>
+<h3>③	Microsoft・OpenAI：OCI MSAによる戦略的結集</h3>
+<ul>
+<li>16.3 AIデータセンター光化の設計哲学：ラック・電力・SDN統合</li>
+</ul>
+<h3>①	AIデータセンター光化率予測と設計変革の方向性</h3>
+<h3>②	データセンター電力インフラの再設計課題</h3>
+<h3>③	SDNコントローラーと光回路スイッチの統合アーキテクチャ</h3>
+<h3>④	AI推論・学習ワークロードでの光インターコネクト要件差異</h3>
+<h2>17 製造・サプライチェーン・工業化</h2>
+<ul>
+<li>17.1 TSMC COUPE量産開始（2026年）とNVIDIAエコシステムへの貢献</li>
+</ul>
+<h3>①	COUPEサプライチェーンの核心：Himax・FOCIの独占的役割</h3>
+<h3>②	台湾シリコンフォトニクス産業アライアンス：30社体制</h3>
+<ul>
+<li>17.2 SiPhファウンドリー競合構造：GlobalFoundries・Intel・UMCの台頭</li>
+</ul>
+<h3>①	GlobalFoundriesのSiPh躍進：2025年比倍増から10億ドル目標へ</h3>
+<h3>②	Intel Foundryのシリコンフォトニクス外販サービス開始</h3>
+<h3>③	UMC：imecライセンス×TFLNという二重賭け</h3>
+<ul>
+<li>17.3 ASE GroupのOSAT能力とCPO量産化への挑戦</li>
+</ul>
+<h3>①	ASEのCPO実証とVIPack™プラットフォーム</h3>
+<h3>②	CPOパッケージング歩留まりの現状と課題</h3>
+<ul>
+<li>17.4 Foxconn・Pegatronの最終組立能力とNVIDIAサプライチェーン参加</li>
+</ul>
+<h3>①	EMS企業のCPO対応組立能力の構築</h3>
+<h3>②	NVIDIAのサプライチェーン先行確保戦略の全体像</h3>
+<ul>
+<li>17.5 CPO製造コスト構造とコスト削減ロードマップ</li>
+</ul>
+<h3>①	従来プラグアブル比40〜60%割高という現実</h3>
+<h3>②	1.6T CPOのコスト/Gbpsが800Gを下回るタイムライン</h3>
+<ul>
+<li>17.6 光エンジンの量産化技術：アライメント・ウェーハテスト・バーンイン</li>
+</ul>
+<h3>①	アクティブアライメント対パッシブアライメント：量産の選択</h3>
+<h3>②	フォトニクスウェーハレベルテストと光プローブカード</h3>
+<ul>
+<li>17.7 CPOリフロー耐性ファイバーコネクター技術：量産化の見えない壁</li>
+<li>17.8 InPウェーハ：光電融合の「隠れたボトルネック」</li>
+</ul>
+<h3>①	InP基板の地政学的リスクと生産能力制約</h3>
+<h3>②	TFLNによるInP依存低減という戦略的含意</h3>
+<h3>③	世界初6インチInP光子チップ量産ファブ（アイントホーフェン）の意義</h3>
+<h2>18 熱管理・冷却・電力効率工学</h2>
+<ul>
+<li>18.1 CPOサーマル管理の最大課題：ASIC 600W超環境における光素子の温度管理</li>
+</ul>
+<h3>①	光素子とASICの最適動作温度乖離の物理的メカニズム</h3>
+<h3>②	熱界面材料（TIM）の選択と光電子コデザイン</h3>
+<h3>③	CPOの熱抵抗目標値（1°C/W以下）とシミュレーション設計</h3>
+<ul>
+<li>18.2 液冷技術とCPOパッケージの統合：OFC 2026が示したアーキテクチャの収束</li>
+</ul>
+<h3>①	XPO液冷対応アーキテクチャとOFC 2026 Stäubli展示</h3>
+<h3>②	DLC・浸液冷却のCPO適合性と技術選択基準</h3>
+<h3>③	データセンターPUE改善へのCPO寄与とGHG排出量削減試算</h3>
+<ul>
+<li>18.3 ヒートスプレッダー・マイクロチャネル冷却の光電融合パッケージへの適用</li>
+</ul>
+<h2>19 次世代光源・レーザー技術：III-V族・TFLN・カー光周波数コム・量子ドットレーザーのCPO/LPO再定義</h2>
+<ul>
+<li>19.1 シリコンフォトニクスのレーザー統合の根本課題と回避策</li>
+<li>19.2 量子ドットレーザーのSi直接成長：CPO光源革命の実用化タイムライン</li>
+</ul>
+<h3>①	UCサンタバーバラの最新成果：105℃動作・6.2年寿命</h3>
+<h3>②	QDレーザーのCPO採用における課題と2028〜2032年タイムライン</h3>
+<ul>
+<li>19.3 TFLNの性能革命と量産課題：Vπ 1V以下への道</li>
+</ul>
+<h3>①	TFLN変調器の物理的優位性</h3>
+<h3>②	TFLN量産における残存課題</h3>
+<ul>
+<li>19.4 カー光周波数コムによるマルチ波長光源とVCSELのCPO応用</li>
+</ul>
+<h3>①	マイクロコム（カー光周波数コム）：InP依存を断ち切る可能性</h3>
+<h3>②	VCSELの超短距離CPO応用の現実性</h3>
+<h2>20 CPO/LPO熱管理・電力設計：光電融合パッケージングの熱設計革命</h2>
+<ul>
+<li>20.1 CPOパッケージングの本質的熱課題：電気-光学の熱密度10倍格差</li>
+<li>20.2 波長ドリフト問題：8°C差が9dBの致命的損失をもたらすメカニズム</li>
+</ul>
+<h3>①	サーモエレクトリックヒーター（TEC）によるアクティブ波長ロック：MRM上に金属ヒーターを集積し、フォトダイオードフィードバック（CLIPP法等）でMRM温度を±0.1K以下に制御する。精度は高いが電力消費（MRM1個あたり0.5〜5mW）と制御回路の複雑化が課題。</h3>
+<h3>②	アサーマル導波路設計：シリコンとポリマー（dn/dT&lt;0）を組み合わせた複合導波路によって、熱光学係数を±1×10⁻⁶/K程度（シリコン単体の1/100）に抑制するパッシブ温度補償設計。設計自由度は下がるが制御回路が不要。</h3>
+<h3>③	温度・波長ドリフト耐性アーキテクチャ設計：CLIPP（Current-based Locking-In on the Photonic Platform）フィードバック回路を全チェーン（変調器・多重化器・ルーター）にわたって適用し、温度変化をリアルタイムで追尾する「適応型WDM制御」として実装する。TFLN MZM変調器への移行はこの問題を根本的に緩和する（ブロードバンド動作によりMRM固有の熱感度問題を回避）。</h3>
+<ul>
+<li>20.3 液浸冷却・背面ドア熱交換器・熱-光学-電気トリプルコデザイン</li>
+</ul>
+<h3>①	液浸冷却のCPOパッケージへの適用</h3>
+<h3>②	熱-光学-電気トリプルフィジクスコデザインの実際</h3>
+<h2>21 地政学・サプライチェーン安全保障・政策</h2>
+<ul>
+<li>21.1 光電融合産業の地政学：「材料の武器化」と新たなサプライチェーン戦争</li>
+<li>21.2 InP材料危機の全貌：250%価格高騰と2028年まで続く供給不足</li>
+</ul>
+<h3>①	中国のインジウム精製支配と輸出管理の衝撃</h3>
+<h3>②	非中国代替供給の現状と制約</h3>
+<ul>
+<li>21.3 米国CHIPS法の光電融合製造能力強化：50億ドル光学投資の波</li>
+</ul>
+<h3>①	CoherentへのCHIPS法5000万ドル補助と大局的文脈</h3>
+<h3>②	NVIDIAの$40億投資が米国内製造拡張を条件とする背景</h3>
+<ul>
+<li>21.4 台湾光電融合サプライチェーンの構造分析：43社の強固な生態系</li>
+<li>21.5 欧州・中国の光電融合研究開発拠点と技術格差</li>
+</ul>
+<h3>①	欧州：IHP・Fraunhoferが担うSiGeフォトニクス</h3>
+<h3>②	中国の国内光電融合企業の現状と技術格差</h3>
+<ul>
+<li>21.6 多地域ファウンドリ分散化戦略と材料安全保障</li>
+</ul>
+<h3>①	TSMC・GlobalFoundries・Samsungの分散化アプローチ</h3>
+<h3>②	TFLNウェーハの地政学的リスク</h3>
+<h2>22 光子サプライチェーン安全保障：InP・GaAs・インジウム資源をめぐる地政学リスクと西側産業同盟の再編戦略</h2>
+<ul>
+<li>22.1 中国のInP輸出規制（2025年2月）の発動背景と影響メカニズム</li>
+</ul>
+<h3>①	「材料の武器化」の全貌</h3>
+<h3>②	McKinseyの需給試算と産業への量的影響</h3>
+<ul>
+<li>22.2 Google・NVIDIAの供給安全保障戦略とTFLNによるレーザー削減の政策的価値</li>
+</ul>
+<h3>①	GoogleのCSP「価格よりも安全保障」調達設計</h3>
+<h3>②	NVIDIAの$40億「資本による安全保障」モデル</h3>
+<h3>③	TFLNによる「シングルレーザー動作」というレーザー削減の政策的価値</h3>
+<h3>④	2030年に向けた非中国InP・インジウムサプライチェーンのシナリオ</h3>
+<h2>23 世界の主要参入企業</h2>
+<ul>
+<li>23.1 NVIDIA ― 光電融合CPO産業を垂直統合で掌握する「AIファクトリーの設計者」</li>
+<li>23.2 Broadcom Inc. ― オープンCPO戦略とTomahawk 7（204.8Tbps）が示す対NVIDIA包囲網</li>
+<li>23.3 Marvell Technology Group ― Celestial AI買収（32.5億ドル）でフォトニックファブリックの覇権を狙う</li>
+<li>23.4 Coherent Corp. ― CPO光エンジン量産のグローバルリーダー（OFC 2026・6.4Tデモ）</li>
+<li>23.5 Lumentum Holdings ― シリコンフォトニクス光トランシーバーとCPO光源の最重要サプライヤー</li>
+<li>23.6 Ayar Labs ― TeraPHY：世界初UCIe準拠光チップレットとSeries E 5億ドル調達</li>
+<li>23.7 Lightmatter Inc. ― Passage M1000（114Tbps）・L200とQualcommとの光コンピューティング連携</li>
+<li>23.8 Intel ― Silicon Photonicsの先駆者とFoundry Services「IFS SiPh」外販の転換</li>
+<li>23.9 Ciena Corporation ― Nubis買収（2.7億ドル）によるオープンCPO/NPO展開戦略</li>
+<li>23.10 TSMC ― COUPEプラットフォームとCoPoSによる光電融合産業化エンジン</li>
+<li>23.11 GlobalFoundries ― SiPhファウンドリー売上「2025年比倍増→10億ドル目標」の台頭</li>
+<li>23.12 Astera Labs ― NPO（Near-Package Optics）とCXL・PCIe接続AI半導体の急成長</li>
+<li>23.13 その他の世界主要企業（厳選プロファイル）</li>
+</ul>
+<h2>24 日本の主要参入企業</h2>
+<ul>
+<li>24.1 NTTグループ ― IOWN構想の実装とAPN（All-Photonic Network）の世界展開</li>
+<li>24.2 住友電気工業（住友電工）― InPウェーハ・光デバイスの国産戦略資産</li>
+<li>24.3 富士通 ― 光電融合チップとHPC・量子コンピューターへの展開</li>
+<li>24.4 古河電気工業（古河電工）― 光ファイバー・光デバイスのグローバルサプライヤー</li>
+<li>24.5 浜松ホトニクス ― 光センサー・光電子デバイスの世界標準</li>
+<li>24.6 その他の日本主要企業群</li>
+</ul>
+<h2>25 主な関連団体</h2>
+<ul>
+<li>25.1 OCI MSA（Optical Compute Interconnect Multi-Source Agreement） ― ハイパースケーラー主導の光AI標準の中枢</li>
+<li>25.2 OIF（Optical Internetworking Forum） ― ELSFP標準化と光インターコネクトの法定標準機関</li>
+<li>25.3 IEEE SA（IEEE Standards Association） ― 802.3シリーズによる光インターコネクト国際規格化</li>
+<li>25.4 NEDO（国立研究開発法人 新エネルギー・産業技術総合開発機構） ― 日本の光電融合産業化政策の旗手</li>
+<li>25.5 IOWN Global Forum ― NTT主導のAPNアーキテクチャ国際標準化推進機関</li>
+</ul>
+<p>［以上］</p></main></body></html>

@@ -1,132 +1,424 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>5g-6g-edge-ai-in-network-computing-local-5g</title>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: 'Meiryo', 'Yu Gothic', 'Hiragino Kaku Gothic ProN', sans-serif;
-      font-size: 13px;
-      line-height: 1.25;
-      color: #333;
-      background-color: #fcfcf9;
-      padding: 12px;
-    }
-    .container {
-      max-width: 880px;
-      margin: 0 auto;
-      background-color: white;
-      padding: 18px 20px;
-      border-radius: 10px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
-    }
-    h1 {
-      font-size: 17px;
-      color: #32808d;
-      border-bottom: 1px solid #32808d;
-      padding-bottom: 7px;
-      margin-bottom: 14px;
-      font-weight: bold;
-      line-height: 1.2;
-      letter-spacing: 0.01em;
-    }
-    h2 {
-      font-size: 13px;
-      color: #333;
-      margin-top: 14px;
-      margin-bottom: 8px;
-      padding-left: 0;
-      font-weight: bold;
-      line-height: 1.2;
-    }
-    h3 {
-      font-size: 13px;
-      color: #626c71;
-      margin-top: 14px;
-      margin-bottom: 8px;
-      padding-left: 20px;
-      font-weight: normal;
-      line-height: 1.2;
-    }
-    h4, h5, h6 {
-      font-size: 13px;
-      font-weight: bold;
-      margin-top: 14px;
-      margin-bottom: 4px;
-      line-height: 1.2;
-    }
-    p {
-      margin-bottom: 7px;
-      font-size: 1em;
-      line-height: 1.25;
-    }
-    ul {
-      list-style-type: none;
-      padding-left: 0;
-      margin-bottom: 10px;
-      font-size: 13px;
-      line-height: 1.25;
-    }
-    li {
-      padding: 4px 0;
-      padding-left: 13px;
-      border-bottom: 1px solid #eee;
-      position: relative;
-      font-size: 13px;
-      line-height: 1.25;
-    }
-    li:before {
-      content: "▸";
-      position: absolute;
-      left: 0;
-      color: #32808d;
-      font-weight: bold;
-      font-size: 12px;
-    }
-    .level-2 {
-      padding-left: 20px;
-      font-size: 12px;
-      line-height: 1.15;
-    }
-    .level-3 {
-      padding-left: 26px;
-      font-size: 11px;
-      color: #626c71;
-      line-height: 1.15;
-    }
-    .level-4 {
-      padding-left: 32px;
-      font-size: 11px;
-      color: #888;
-      line-height: 1.15;
-      margin-left: 0;
-    }
-    .h3-item {
-      padding: 0;
-      border-bottom: none;
-      padding-left: 0;
-      margin: 6px 0;
-      font-size: 13px;
-      line-height: 1.2;
-    }
-    .h3-item:before {
-      content: "";
-      display: none;
-    }
-    @media (max-width: 768px) {
-      body { padding: 7px; font-size: 12px; }
-      .container { padding: 6px 3px; }
-      h1 { font-size: 15px; }
-      h2 { font-size: 13px; }
-    }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <h1>5g-6g-edge-ai-in-network-computing-local-5g</h1>
-
-  </div>
-</body>
-</html>
+<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>5g-6g-edge-ai-in-network-computing-local-5g</title><style>
+* {box-sizing:border-box;margin:0;padding:0}
+body {font-family:Meiryo,'Yu Gothic',sans-serif;font-size:13px;line-height:1.4;color:#333;background:#fcfcf9;padding:12px}
+main {max-width:900px;margin:auto;padding:20px;background:white;border-radius:10px;box-shadow:0 2px 8px #0001;overflow-wrap:anywhere}
+.build {font-size:11px;font-weight:400;color:#666;background:#f0f7f8;padding:8px;margin-bottom:14px}
+h1 {font-size:20px;font-weight:700;color:#32808d;border-bottom:2px solid #32808d;padding-bottom:10px;margin:24px 0 18px}
+h1.title {margin-top:0;font-size:22px}
+h1.intro-heading {font-size:16px}
+h2 {font-size:16px;font-weight:700;color:#626c71;border-left:3px solid #32808d;padding-left:8px;margin:24px 0 10px}
+h3 {font-size:13px;font-weight:400;color:#333;margin:10px 0 6px 20px;white-space:pre-wrap}
+p {font-weight:400;margin-bottom:8px;white-space:pre-wrap}
+ul {list-style:none;margin-bottom:10px}
+li {font-weight:700;position:relative;padding:5px 0 5px 18px;border-bottom:1px solid #eee}
+li::before {content:'▸';position:absolute;left:0;color:#32808d}
+.level-2 {padding-left:32px}
+.level-3 {padding-left:46px;color:#626c71}
+@media(max-width:768px) {body{padding:7px} main{padding:14px} h1.title{font-size:19px} h2{font-size:15px}}
+</style></head><body><main><div class="build">書式改良版 v4.1 ／ 生成日時：2026-11-27 10:57:59</div><h1 class="title">5g-6g-edge-ai-in-network-computing-local-5g</h1><h1 class="intro-heading">【　緒言　】</h1>
+<h2>1 市場の全体像と成長構造 ― 規模・収益モデル・成長セグメント</h2>
+<ul>
+<li>1.1 市場の現在地と成長ドライバー</li>
+</ul>
+<h3>①	市場の現在地と構造変化(受動的パイプから能動的な神経網へ)</h3>
+<h3>②	市場範囲の定義と階層(5G/ローカル5G/6G/O-RAN/AI-RAN/INC/エッジAI/NTN)</h3>
+<h3>③	5G産業インフラ化の現状(製造・物流・医療・農業での商用定着:2026年)</h3>
+<h3>④	ローカル5G・プライベート5Gの市場成長(企業・自治体・公共インフラ)</h3>
+<h3>⑤	O-RAN市場規模予測(2026〜2030年)と産業別採用ドライバー</h3>
+<h3>⑥	エッジAI市場規模予測(2026〜2030年)と産業別採用率</h3>
+<h3>⑦	調査機関間の予測差異と前提条件の読み解き</h3>
+<h3>⑧	収益ベースの構造(帯域・NaaS・MEC・AI推論・ハード・SI・運用)</h3>
+<h3>⑨	市場をリードするセグメントと成長機会</h3>
+<h3>⑩	成長領域と縮小領域の見極め</h3>
+<h3>⑪	推進要因(フィジカルAI・労働力不足・低遅延要求・データ主権)</h3>
+<h3>⑫	阻害要因(5G SA移行・GPU調達・周波数・人材・標準化遅延)</h3>
+<h3>⑬	5G到達圏のデジタル格差(都市先行と地方・農山漁村の非対称)</h3>
+<h3>⑭	バリューチェーンと資金・データ・計算のフロー図</h3>
+<h3>⑮	技術・市場・政策上の転換点(年表)</h3>
+<h3>⑯	事業機会マップ(産業×技術層×成熟度)</h3>
+<h3>⑰	経営層向け要点サマリー(市場機会と主要リスク)</h3>
+<h2>2 資本の流れとビジネスモデル ― 投資・収益化・ファイナンス</h2>
+<ul>
+<li>2.1 投資・資金調達動向と投資機関</li>
+</ul>
+<h3>①	通信×AIインフラへの投資動向と主要投資機関</h3>
+<h3>②	通信事業者(MNO)の転換:帯域販売から産業インテリジェンスサービスへ</h3>
+<h3>③	NaaS(Network as a Service)の産業化とAPI調達</h3>
+<h3>④	ローカル5Gのビジネスモデル(通信事業者運用か企業自前か)</h3>
+<h3>⑤	MEC×AI推論の課金設計(クエリ数×レイテンシ保証ランク)</h3>
+<h3>⑥	O-RAN市場の収益構造(ベンダー多様化とソフトウェア付加価値への移行)</h3>
+<h3>⑦	AI-RANの投資回収モデル(GPU基地局投資に対するAI推論収益と省電力効果)</h3>
+<h3>⑧	衛星通信サービスのビジネスモデル(産業接続×データ収集×エッジAI)</h3>
+<h3>⑨	INC Edgeサービスの市場化(ネットワーク機器の余剰CPU活用)</h3>
+<h3>⑩	ローカル5Gのファイナンシング(減価償却対RaaS型調達)</h3>
+<h3>⑪	通信×AIプラットフォーム企業の株式市場評価の変化</h3>
+<h3>⑫	新興O-RANベンダー(Mavenir・Parallel Wireless・Altiostar)への資金流入</h3>
+<h3>⑬	主要VC・CVC・PE・政府系ファンドのポートフォリオ</h3>
+<h3>⑭	国別資金供給構造の比較(米・欧・中・日・韓)</h3>
+<h3>⑮	投資優先領域のスコアリング(成熟度×需要の確度×標準化リスク)</h3>
+<h3>⑯	デューデリジェンスの観点(ベンダーロックイン・周波数・セキュリティ・運用体制)</h3>
+<h3>⑰	投資判断のKPIと先行指標</h3>
+<h3>⑱	参入・提携・投資・撤退の戦略的選択肢</h3>
+<h2>3 主要プレーヤー・研究機関・エコシステムの戦略地図</h2>
+<ul>
+<li>3.1 競争構造とポジション</li>
+</ul>
+<h3>①	競争ポジション・マップ(通信×半導体×クラウド×SI)</h3>
+<h3>②	NTTグループ:IOWN×6G×INC Edgeの統合戦略</h3>
+<h3>③	NVIDIA:AI-RAN・Jetson・BlueField DPUによる統合戦略</h3>
+<h3>④	Ericsson:Radio System CloudificationとAI-RAN研究</h3>
+<h3>⑤	Nokia:AirScaleとAIネットワーク管理による自律化</h3>
+<h3>⑥	Qualcomm:モデム・端末・衛星対応のSubstrate統合</h3>
+<h3>⑦	Samsung Networks:O-RAN・vRAN・6G研究</h3>
+<h3>⑧	Fujitsu:O-RAN対応基地局(欧州キャリア参入)</h3>
+<h3>⑨	Rakuten Mobile:クラウドネイティブ×O-RAN全面採用の学習価値</h3>
+<h3>⑩	VMware(Broadcom)×Red Hat(IBM):ネットワーク仮想化プラットフォーム</h3>
+<h3>⑪	AWS・Azure・Google Cloud:MEC・O-RAN管理プラットフォームへの参入</h3>
+<h3>⑫	Intel:FlexRAN・IPUによるO-RAN・vRAN処理基盤</h3>
+<h3>⑬	DeepSig・Cohere Technologies・Picocom:AIネイティブ基地局の新興ベンダー</h3>
+<h3>⑭	産学連携拠点(Stanford Wireless・NYU Wireless・TU Dresden・京都大学・東工大)</h3>
+<h3>⑮	WRC-27:6G周波数の国際割当</h3>
+<h3>⑯	GSMAの6G産業への提言</h3>
+<h3>⑰	主要企業の提携・M&amp;Aネットワーク図</h3>
+<h3>⑱	プレイヤー別SWOT比較表</h3>
+<h3>⑲	日本企業の勝ち筋と空白領域</h3>
+<h2>4 ネットワークが自律知性体になる ― 神経網の存在論と設計哲学</h2>
+<ul>
+<li>4.1 パイプから推論する神経網への昇格</li>
+</ul>
+<h3>①	従来型ネットワーク(受動的パイプ)からインテリジェント・サブストレートへの転換</h3>
+<h3>②	INC:ネットワーク自身が推論を実行する構造変化(SubstrateとNoeticの境界の融解)</h3>
+<h3>③	NTTのINC Edge:5GコアCPU内でのAI推論オフロード実証</h3>
+<h3>④	NVIDIA AI-RAN:基地局とGPU推論の二機能一体化</h3>
+<h3>⑤	自己防衛型神経網:異常・攻撃・負荷変動を検知して自律的に経路再構成</h3>
+<h3>⑥	Substrate Holonの三段階ピボット(帯域確保→意味的QoS→感知能力獲得)</h3>
+<h3>⑦	WilberのAQAL Level 1から Level 2への昇格</h3>
+<h3>⑧	通信とAI推論が分離不能な単一システムという6G設計哲学</h3>
+<h3>⑨	ローカル5Gがフィジカルになる制御インフラとして定着する過程</h3>
+<h3>⑩	Substrate HolonとShield Holonの連携:免疫機能を持つ神経網</h3>
+<h3>⑪	強靭性(レジリエンス):中央サーバーなしに個々が自律稼働する耐断絶設計</h3>
+<h3>⑫	フラクタル的スケーラビリティ:新規ホロン追加時のコード書き換え不要</h3>
+<h3>⑬	ヒューマン・ホロンの統合:熟練工・オペレーターが同一神経網に組み込まれる設計</h3>
+<h3>⑭	存在論的先行性:Substrateなしには上位ホロンは行為できない</h3>
+<h3>⑮	Koestlerのホラーキー適用と四衝動(Agency・Communion・Self-Transformation・Self-Dissolution)の解釈</h3>
+<h3>⑯	上位ホロン全層(Corpus・Mirror・Noetic)との双方向接続の構造</h3>
+<h3>⑰	IEEE ICC 2026「6G Connected Robotics」が示す産業インフラ自律化の方向</h3>
+<h3>⑱	Substrate Holon設計の評価指標(ECA-BE・L5GII)</h3>
+<h2>5 5Gの現在地と自律化への移行</h2>
+<ul>
+<li>5.1 産業インフラとして成熟した5Gの臨界点</li>
+</ul>
+<h3>①	5Gの産業インフラ化(製造・物流・医療・農業)の定着状況</h3>
+<h3>②	ローカル5Gの普及加速(工場・病院・港湾・農場)</h3>
+<h3>③	5G Standalone(SA)への移行:エッジAI統合を可能にする設計条件</h3>
+<h3>④	5G NSAからSAへの移行ロードマップとキャリア別の実態</h3>
+<h3>⑤	5G SA移行コスト・期間・リスク</h3>
+<h3>⑥	ネットワークスライシング:タスク種別(制御・映像・センサー)への動的割当</h3>
+<h3>⑦	eMBB・URLLC・mMTCの三用途と産業ホロン対応</h3>
+<h3>⑧	5G×MEC統合:計算をフィールドの近くに置く産業実装</h3>
+<h3>⑨	TSNと5Gの融合:ワイヤレスでの時刻保証</h3>
+<h3>⑩	プライベート5Gの投資動向(企業・自治体・公共)</h3>
+<h3>⑪	5G NR-U(非免許帯域)とWi-Fi 6E共存設計</h3>
+<h3>⑫	ローカル5G×O-RAN統合:ベンダーロックイン解消</h3>
+<h3>⑬	5G CPEとFWA(固定無線アクセス):有線インフラ整備が遅れる地域の接続手段</h3>
+<h3>⑭	5G×IIoT:センサー群の超多数接続によるサプライチェーンのリアルタイム可視化</h3>
+<h3>⑮	5G-V2X:自律移動体の協調</h3>
+<h3>⑯	5G各方式の性能・コスト比較表(SA・NSA・プライベート)</h3>
+<h2>6 6Gの設計思想とAIネイティブ神経網</h2>
+<ul>
+<li>6.1 通信規格から産業インテリジェンス基盤OSへ</li>
+</ul>
+<h3>①	6G「AIネイティブ統合アーキテクチャ」:通信とAI推論の分離不能な設計</h3>
+<h3>②	CSIS提言「6Gは国家安全保障そのもの」と産業競争の地政学化</h3>
+<h3>③	ITU-R IMT-2030フレームワーク(テラビット級・サブミリ秒・AI統合)</h3>
+<h3>④	3GPP Rel-19以降の6G標準化ロードマップ(2030年商用展開)</h3>
+<h3>⑤	テラビット通信:映像・ホログラム・触覚の統合伝送</h3>
+<h3>⑥	Sub-THz帯域:高密度エリア・工場内・データセンター向け超高速通信</h3>
+<h3>⑦	通信感知統合(ISAC):通信しながら空間を感知</h3>
+<h3>⑧	ネイティブAI設計:ネットワーク制御・資源管理・セキュリティの自律実行</h3>
+<h3>⑨	6G×デジタルツイン:ネットワークのMirror Holon</h3>
+<h3>⑩	6Gテレイグジスタンス:遠隔操作の遅延ゼロ化</h3>
+<h3>⑪	6G×空中非地上ネットワーク(NTN)</h3>
+<h3>⑫	スペクトラム共有:免許帯域・非免許帯域・センシングの動的統合</h3>
+<h3>⑬	6Gエネルギー効率目標(5G比100倍)</h3>
+<h3>⑭	IEEE ICC 2026「6G Connected Robotics」ワークショップの主要論点</h3>
+<h3>⑮	MWC 2026に見る「宣言」から「実証・標準化」への移行</h3>
+<h3>⑯	6G技術要件の性能目標比較表(5G対6G)</h3>
+<h2>7 O-RAN・AI-RAN ― 開放型神経網が変える通信産業の競争構造</h2>
+<ul>
+<li>7.1 ベンダーロックイン解体と無線の知性化</li>
+</ul>
+<h3>①	O-RANアーキテクチャ:RU・DU・CUの分離とオープンインターフェース</h3>
+<h3>②	O-RAN Alliance:NTT・AT&amp;T・Deutsche Telekom・SoftBankの参加と戦略</h3>
+<h3>③	O-RAN×AI-RAN統合:オープンかつAIが無線を制御</h3>
+<h3>④	NVIDIA AI-RAN:GPU上のベースバンド処理とAI推論の同時実行</h3>
+<h3>⑤	rApp(非リアルタイムRIC)とxApp(ニアリアルタイムRIC)の役割分担</h3>
+<h3>⑥	O-RAN知性化のユースケース(電波リソース最適化・干渉管理・省エネ・異常検知)</h3>
+<h3>⑦	Telecom Infra Project(TIP)との協業</h3>
+<h3>⑧	O-RAN性能課題(レイテンシ・信頼性)と技術ロードマップ</h3>
+<h3>⑨	O-RAN×ローカル5G:企業が自前で運用する神経網</h3>
+<h3>⑩	vRANとCloud RAN:汎用サーバー上のベースバンド仮想化</h3>
+<h3>⑪	O-RANのセキュリティリスク(インターフェース開放による攻撃面拡大)</h3>
+<h3>⑫	Samsung・Ericsson・Nokia・Fujitsuのポジション変化</h3>
+<h3>⑬	新興O-RANベンダー群</h3>
+<h3>⑭	O-RAN×フィジカルAI産業展開(製造・物流・医療・農業)</h3>
+<h3>⑮	O-RAN採用パターンの産業別比較表</h3>
+<h2>8 In-Network Computing(INC)― 計算する神経網</h2>
+<ul>
+<li>8.1 通信路の中で推論が完結するAI</li>
+</ul>
+<h3>①	INCの概念定義:ネットワーク機器がデータ処理・推論を実行</h3>
+<h3>②	NTT INC Edge:5Gコア内AI推論オフロードによるゼロレイテンシ実証</h3>
+<h3>③	P4プログラマブルスイッチ:ネットワーク機器をAI推論実行体として再プログラム</h3>
+<h3>④	スマートNIC:サーバーとネットワークの境界にある小さなAIプロセッサ</h3>
+<h3>⑤	DPU(NVIDIA BlueField・Intel IPU)の台頭</h3>
+<h3>⑥	INC×フィジカルAI:ロボットの判断をネットワーク内で処理</h3>
+<h3>⑦	INC×デジタルツイン同期:物理現実の変化の即時処理</h3>
+<h3>⑧	INC×セキュリティ:通信路でのリアルタイム脅威検知</h3>
+<h3>⑨	INC×エネルギー効率:クラウド往復を省く削減効果</h3>
+<h3>⑩	INC×MEC:通信路内とエッジサーバーの役割分担</h3>
+<h3>⑪	INC標準化動向(IETF・ETSI・3GPP)</h3>
+<h3>⑫	INCプログラミングモデル(P4・DPDK・eBPF)と開発エコシステム</h3>
+<h3>⑬	INC×AIモデル展開:ネットワーク機器へのOTAアップデート運用</h3>
+<h3>⑭	INCのビジネスモデル:NaaS×INC課金設計と通信事業者の収益構造</h3>
+<h3>⑮	INC先行実装企業と研究機関(NTT・Intel・NVIDIA・Fastly・プリンストン大学)</h3>
+<h3>⑯	INC導入の判断フレームワーク(適用領域・遅延要件・コスト)</h3>
+<h2>9 エッジAIの産業展開 ― 現場で考える神経網</h2>
+<ul>
+<li>9.1 クラウド依存からの脱却</li>
+</ul>
+<h3>①	エッジAIの産業的定義:データ生成場所の近くで推論</h3>
+<h3>②	エッジ─オンプレ─クラウドのトライアングル:動的配分設計</h3>
+<h3>③	エッジAIチップの競争(NVIDIA Jetson・Intel OpenVINO・Qualcomm AI・DEEPX DX-M2・Marvell ThunderX)</h3>
+<h3>④	DEEPX DX-M2(2nmプロセス)と日本発エッジAI半導体の投入タイムライン</h3>
+<h3>⑤	エッジAI×フィジカルAI制御:感覚─判断─行動ループの完結</h3>
+<h3>⑥	連合学習(Federated Learning)によるプライバシー保護設計</h3>
+<h3>⑦	エッジAI×デジタルツイン:分散型Mirror Holon</h3>
+<h3>⑧	エッジAI×異常検知とリアルタイム品質管理</h3>
+<h3>⑨	エッジAI×コンピュータビジョン:工場監視</h3>
+<h3>⑩	エッジAI×予防保全:保守コスト構造の変化</h3>
+<h3>⑪	モデル管理課題:多拠点に分散した推論モデルの更新</h3>
+<h3>⑫	エッジAI×5G/6G統合:サブ1ミリ秒応答</h3>
+<h3>⑬	エッジAI×TEE(Trusted Execution Environment):機密推論</h3>
+<h3>⑭	エッジAIのカーボンフットプリント:クラウド集中型との比較</h3>
+<h3>⑮	3層配分(エッジ・オンプレ・クラウド)選定の比較表</h3>
+<h2>10 自律ネットワークの中核技術 ― TSN・MEC・スライシング・SDN</h2>
+<ul>
+<li>10.1 時刻・場所・機能・帯域の自律最適配分</li>
+</ul>
+<h3>①	TSNの産業標準化(IEEE 802.1)とIIoTロボット制御への適用</h3>
+<h3>②	TSN×5G融合(5G NR with TSN)の3GPP標準化進捗</h3>
+<h3>③	TSN×OPC UA:産業制御システムとネットワークの共通言語化</h3>
+<h3>④	MECの商用展開状況(ETSI標準化・キャリア・エンタープライズ協業)</h3>
+<h3>⑤	MEC×ローカル5G:同一構内に基地局とエッジサーバーを置く自律完結型</h3>
+<h3>⑥	ネットワークスライシングの産業適用</h3>
+<h3>⑦	ゼロタッチネットワーク管理(ZSM)</h3>
+<h3>⑧	SDN×エッジAI:制御プレーンのAI化</h3>
+<h3>⑨	Segment Routing×AI経路最適化</h3>
+<h3>⑩	ネットワーク自動化レベル(L0完全手動〜L5完全自律)のロードマップ</h3>
+<h3>⑪	自律ネットワークの国際標準(ETSI・TMF・GSMA)</h3>
+<h3>⑫	インテント指向ネットワーク(IBN)</h3>
+<h3>⑬	ネットワーク観測性(Observability)とテレメトリ設計</h3>
+<h3>⑭	カオスエンジニアリング×ネットワーク</h3>
+<h3>⑮	TSN×6G統合の研究課題:確定性保証の技術的ボトルネック</h3>
+<h3>⑯	中核技術の成熟度・採用状況比較表</h3>
+<h2>11 非地上ネットワーク(NTN)― 天空への拡張</h2>
+<ul>
+<li>11.1 衛星・HAPS・空中中継</li>
+</ul>
+<h3>①	NTN:3GPP Rel-17以降の衛星統合標準化の経緯</h3>
+<h3>②	LEOコンステレーション(Starlink・Kuiper・OneWeb)の競争と協調</h3>
+<h3>③	LEO衛星×エッジAI:オービタルエッジコンピューティング</h3>
+<h3>④	HAPS(成層圏プラットフォーム)が空中エッジサーバーとして機能</h3>
+<h3>⑤	衛星×5G/6G統合(3D Heterogeneous Network)</h3>
+<h3>⑥	NTN×農業:GPS・通信・画像・気象の統合</h3>
+<h3>⑦	NTN×海洋・港湾:電波の届かない海上でのフィジカルAI制御</h3>
+<h3>⑧	NTN×防災・BCP:地上インフラ壊滅時のバックアップ神経網</h3>
+<h3>⑨	NTN×宇宙インフラ:デブリ管理・軌道上サービシング・月面探査</h3>
+<h3>⑩	NTN導入コスト構造と投資回収モデル</h3>
+<h3>⑪	NTNの規制障壁(周波数・データ主権・安全保障)</h3>
+<h3>⑫	衛星通信の地政学(LEOコンステレーションの影響)</h3>
+<h2>12 産業別事例と応用パターン ― 神経網が産業ごとの形になる</h2>
+<ul>
+<li>12.1 セクター別の設計パターン</li>
+</ul>
+<h3>①	スマートファクトリー:ローカル5G×TSN×OPC UA</h3>
+<h3>②	物流・倉庫:5G×UWB測位×エッジAI</h3>
+<h3>③	建設現場:ローカル5G×ドローン×重機自律制御</h3>
+<h3>④	農業:6G衛星×ローカル5G×IoTセンサー群</h3>
+<h3>⑤	医療・病院:ローカル5G×エッジAI×ロボット外科手術支援</h3>
+<h3>⑥	港湾・空港:5G×AGV×ドローン点検</h3>
+<h3>⑦	エネルギー・電力:5G×スマートグリッド×AIロードバランシング</h3>
+<h3>⑧	スマートシティ:6G×ITS×デジタルツイン都市</h3>
+<h3>⑨	鉱業・採掘:衛星×ローカル5G×自律重機</h3>
+<h3>⑩	公共安全・防犯:5G×マルチカメラAI×緊急無線</h3>
+<h3>⑪	海底・深海:音響通信×水中ドローン×AI</h3>
+<h3>⑫	宇宙・月面:衛星中継×ローカルメッシュ×自律ロボット群</h3>
+<h3>⑬	競技施設・エンターテインメント:超密集環境の5G×AR/VR</h3>
+<h3>⑭	自動車・SDV:V2Xで車両が走る神経ノードとなる</h3>
+<h3>⑮	鉄道・公共交通:5G×センサー群×AIの統合交通神経網</h3>
+<h3>⑯	産業別の通信要件・導入ROI・障壁の比較表</h3>
+<h2>13 フィジカルAIホロン群との連携設計 ― Corpus・Mirror・Noeticとの多重接続</h2>
+<ul>
+<li>13.1 上位ホロンとの接続パターン</li>
+</ul>
+<h3>①	Substrate×Corpus:ロボット・フィジカルAIの行為を支える接続設計</h3>
+<h3>②	VLAモデルのSubstrate依存性とエンドツーエンド実行の通信要件</h3>
+<h3>③	RFMaaS(Robot Foundation Model as a Service)のSubstrate設計</h3>
+<h3>④	Substrate×Mirror:デジタルツイン2.0のリアルタイム双方向同期</h3>
+<h3>⑤	デジタルツイン更新レイテンシ目標(サブ100ミリ秒)の要件</h3>
+<h3>⑥	Substrate×Noetic:エージェントAIの実行指令を現場に届ける通信設計</h3>
+<h3>⑦	A2Aプロトコルが要求するリアルタイム協調通信の帯域</h3>
+<h3>⑧	Substrate×Foundation:レガシーシステムとのAPI神経系接続</h3>
+<h3>⑨	Substrate×Shield:神経網自身が免疫機能を持つゼロトラスト通信</h3>
+<h3>⑩	Substrate×Quantum Substrate:6G×量子暗号(QKD)の物理的統合</h3>
+<h3>⑪	ホロン間のデータ優先度制御(緊急停止・制御信号・センサー・映像)</h3>
+<h3>⑫	マルチホロン型QoS管理</h3>
+<h3>⑬	ホロン増減に自律対応するネットワーク</h3>
+<h3>⑭	エコシステム視点の設計(NVIDIAスタック×O-RAN×MEC×ローカル5G)</h3>
+<h3>⑮	連携パターン別の要件マトリクス(遅延・帯域・信頼性)</h3>
+<h2>14 ホロニック・オーケストレーション・ファブリック ― 動的編成OS</h2>
+<ul>
+<li>14.1 ホロン間相互作用を実行する制御層</li>
+</ul>
+<h3>①	クロスホロン・オーケストレーションエンジン</h3>
+<h3>②	Intent-to-Actionコンパイラ</h3>
+<h3>③	マルチエージェント協調スケジューラ(A2A実行順序の最適化)</h3>
+<h3>④	ポリシーベース自律構成(Ethosから実行制御への自動反映)</h3>
+<h3>⑤	リアルタイム制約オーケストレーション(遅延・安全・コストの同時最適化)</h3>
+<h3>⑥	イベント駆動ホロン連携基盤(EDA)</h3>
+<h3>⑦	データフロー自己再構成エンジン</h3>
+<h3>⑧	分散ワークフロー自己生成AI</h3>
+<h3>⑨	コンテキスト認識オーケストレーション</h3>
+<h3>⑩	クロスドメインAPIオーケストレーション(IT/OT/ロボット統合)</h3>
+<h3>⑪	デジタルツイン同期オーケストレータ</h3>
+<h3>⑫	フィジカル制御オーケストレーション(ロボット群の協調制御)</h3>
+<h3>⑬	サービスメッシュ2.0(エージェントネイティブ通信制御)</h3>
+<h3>⑭	AIOps統合制御ループ</h3>
+<h3>⑮	自己進化型オーケストレーション</h3>
+<h3>⑯	フラクタルオーケストレーション構造</h3>
+<h3>⑰	クロスレイヤSLO最適化エンジン</h3>
+<h3>⑱	ホロン参加/離脱の自律調停機構</h3>
+<h3>⑲	マルチクラウド・エッジ統合制御プレーン</h3>
+<h3>⑳	エージェントファクトリー連動オーケストレーション</h3>
+<h2>21 意味駆動ルーティング(セマンティックネットワーキング)</h2>
+<h2>22 自律障害回復オーケストレーション(Self-healing)</h2>
+<h2>23 デジタルスレッド統合管理</h2>
+<h2>24 クロスホロン状態同期プロトコルとリアルタイム意思決定分散実行基盤</h2>
+<h2>25 シナリオ駆動動的構成・HITL統合制御・ミッションコマンド型分散制御</h2>
+<h2>26 システム全体の意図整合性検証エンジン</h2>
+<h2>15 認知意味論と価値創造ループ ― 世界理解から経済実行まで</h2>
+<ul>
+<li>15.1 意味共有基盤と自律経済層</li>
+</ul>
+<h3>①	ワールドモデル統合基盤(物理・社会・経済)</h3>
+<h3>②	セマンティックデータスペースとナレッジグラフ統合</h3>
+<h3>③	マルチモーダル意味統合理解(Vision×Language×Action)</h3>
+<h3>④	時空間コンテキストモデリングと因果推論エンジン</h3>
+<h3>⑤	シミュレーション統合(物理・経済・行動)とデジタルツイン知識拡張</h3>
+<h3>⑥	ヒューマン意図理解モデル(BCI/行動解析)</h3>
+<h3>⑦	セマンティックセンサーフュージョンと状態推定AI</h3>
+<h3>⑧	不確実性モデリング(ベイズ・確率推論)</h3>
+<h3>⑨	Sim2Real現実適応型AIとメタ認知AI</h3>
+<h3>⑩	クロスエージェント知識共有プロトコルとNL2Action</h3>
+<h3>⑪	知識蒸留とセマンティックQoS</h3>
+<h3>⑫	状況理解AI・社会的コンテキスト理解AI</h3>
+<h3>⑬	継続学習基盤・自己教師あり環境適応・エピソディックメモリ統合</h3>
+<h3>⑭	認知デジタルツインと行動予測AI</h3>
+<h3>⑮	知識信頼性評価(Trust Scoring)とクロスドメイン意味変換</h3>
+<h3>⑯	Neuro-Symbolic AIと集合知統合エンジン</h3>
+<h3>⑰	エージェント経済圏(Agent Economy)とタスク市場(Task Marketplace)</h3>
+<h3>⑱	自律契約実行AI(Smart Contract×Agent)とリアルタイム価値評価エンジン</h3>
+<h3>⑲	リソースオークションAI(計算・ロボット)とマイクロトランザクション基盤</h3>
+<h3>⑳	機械間決済(M2M Payments)とRWA連動リアルタイム制御</h3>
+<h2>21 エージェント間交渉プロトコル・分散信用スコアリング・インセンティブ設計AI</h2>
+<h2>22 データ価値トークナイゼーションと実世界イベント連動契約(Oracle拡張)</h2>
+<h2>23 行動ベース課金(Usage-based AI Economy)とフィードバック経済ループ</h2>
+<h2>24 SLA自動履行・罰則執行AIとA2A Contract Protocol</h2>
+<h2>25 ロボット・サービス・マーケットプレイス(RaaS経済)とカーボンクレジット自動取引AI</h2>
+<h2>26 価値フロー可視化(Value Stream Twin)と実行リスク評価AI</h2>
+<h2>27 自律ビジネスモデル生成AIとクロスエコシステム収益分配エンジン</h2>
+<h2>28 通信資源を価値として取引する設計(帯域・計算・スライスの市場化)</h2>
+<h2>16 自律神経網のセキュリティ免疫設計 ― SubstrateとShieldの統合</h2>
+<ul>
+<li>16.1 物理的神経網への攻撃に備える</li>
+</ul>
+<h3>①	通信インフラへの物理・サイバー統合攻撃リスク</h3>
+<h3>②	O-RAN固有のセキュリティリスク</h3>
+<h3>③	AI-RAN・INCへのモデル汚染攻撃</h3>
+<h3>④	TSN×5Gの時刻改竄攻撃</h3>
+<h3>⑤	ゼロトラストネットワーキング(ZTNA)のSubstrate適用</h3>
+<h3>⑥	SBI(サービスベースインターフェース)セキュリティ</h3>
+<h3>⑦	NTNのセキュリティ課題(ジャミング・なりすまし・軌道サービス妨害)</h3>
+<h3>⑧	PQC×通信インフラ:5G/6G全通信路のNIST標準PQC保護への移行</h3>
+<h3>⑨	ネットワークスライシングのセキュリティ(スライス間分離・クロススライス攻撃)</h3>
+<h3>⑩	MECセキュリティ(物理アクセス管理・ソフトウェア完全性検証・テナント分離)</h3>
+<h3>⑪	AIによる自律的脅威検知(AI-native Security)</h3>
+<h3>⑫	SASE×ローカル5G:セキュリティとネットワークの一体化</h3>
+<h3>⑬	自己防衛の三段階:検知(Detect)→隔離(Isolate)→回復(Recover)</h3>
+<h3>⑭	通信インフラのサプライチェーン攻撃(ファームウェア・ハードウェア)</h3>
+<h3>⑮	ShieldとSubstrateの共進化設計</h3>
+<h3>⑯	リスクマトリクス(攻撃類型×影響×対策)</h3>
+<h2>17 グリーン神経網・競争地政学・産業政策</h2>
+<ul>
+<li>17.1 電力・周波数・標準・サプライチェーン</li>
+</ul>
+<h3>①	5G基地局の電力消費問題(普及に比例する電気代)</h3>
+<h3>②	AI駆動型省電力:トラフィック予測に基づく基地局スリープ</h3>
+<h3>③	O-RAN省エネrApp</h3>
+<h3>④	6Gエネルギー効率100倍目標の技術別寄与度</h3>
+<h3>⑤	エッジAI×省電力とINCのエネルギー効率</h3>
+<h3>⑥	再生可能エネルギー×通信インフラの一体設計</h3>
+<h3>⑦	ニューロモルフィックチップ×通信処理</h3>
+<h3>⑧	通信インフラのカーボン中立ロードマップ(NTT・Ericsson・Nokia等)</h3>
+<h3>⑨	グリーン5G認証・ラベリング制度</h3>
+<h3>⑩	6G標準化の国際競争(3GPP・ITU・IEEE・O-RAN Alliance)</h3>
+<h3>⑪	米国の6G政策(Open RAN Policy Coalition)</h3>
+<h3>⑫	EU「Hexa-X-II」プロジェクト</h3>
+<h3>⑬	中国の6G研究と独自標準化戦略</h3>
+<h3>⑭	日本の6G国家戦略(Beyond 5G推進戦略・IOWNグローバルフォーラム)</h3>
+<h3>⑮	韓国の6G研究開発投資</h3>
+<h3>⑯	スペクトラム政策の陣取り合戦(3.5GHz拡張・7/8GHz・Sub-THz)</h3>
+<h3>⑰	「Huawei排除」後のサプライチェーン再編</h3>
+<h3>⑱	信頼できるサプライヤー認定制度</h3>
+<h3>⑲	デジタル主権(Digital Sovereignty)と国家の神経網管理</h3>
+<h3>⑳	QUAD(日米豪印)×5G/6G協力</h3>
+<h2>21 軍民デュアルユースと重要インフラ管理</h2>
+<h2>22 新興国市場の5G展開とデジタルインクルージョン</h2>
+<h2>23 通信インフラのレジリエンス規制(EU通信規制・NISC指令)</h2>
+<h2>24 政策・規制の国別比較表</h2>
+<h2>18 課題・障壁と2027〜2030年フォーサイト</h2>
+<ul>
+<li>18.1 障壁の構造・展開シナリオ・実装ロードマップ</li>
+</ul>
+<h3>①	5G SA移行の遅延(4G LTE依存の日本・欧州)</h3>
+<h3>②	O-RANのインターフェース増加によるレイテンシ・信頼性のトレードオフ</h3>
+<h3>③	AI-RAN商用展開のGPU需要(電力・冷却・調達コスト)</h3>
+<h3>④	ローカル5G周波数確保の障壁(規制の断片化)</h3>
+<h3>⑤	「6Gへの過剰期待」リスク</h3>
+<h3>⑥	エッジAIのモデル管理コスト</h3>
+<h3>⑦	TSN×5Gの確定性保証問題</h3>
+<h3>⑧	NTNの規制障壁</h3>
+<h3>⑨	セキュリティと自律性のトレードオフ</h3>
+<h3>⑩	「信頼できるベンダー」の定義の国別差異による神経網の断絶リスク</h3>
+<h3>⑪	電力消費と普及速度のジレンマ</h3>
+<h3>⑫	人材不足(5G/6G×AI×セキュリティのT型人材)</h3>
+<h3>⑬	「実装3%の壁」のSubstrate版:認識は高いが実装企業は少ない</h3>
+<h3>⑭	INC普及の障壁(調達コスト・ベンダーロックイン・標準化の未成熟)</h3>
+<h3>⑮	Substrate Holonの整備シーケンス問題(上位ホロンに先行すべき)</h3>
+<h3>⑯	2026〜2027年:5G SA全国展開、ローカル5G産業定着、O-RAN商用加速の三重同時進行</h3>
+<h3>⑰	2027〜2028年:6G標準化の核心決定、INC商用サービス開始、エッジAI半導体の第二世代投入</h3>
+<h3>⑱	2028〜2029年:6G先行試験運用、NTNの産業採用、PQC全面移行義務化</h3>
+<h3>⑲	2029〜2030年:6G商用サービス開始、AI-RAN全面普及、ネットワーク自律管理L4/L5到達</h3>
+<h3>⑳	シナリオ①「インテリジェント神経網統合」:感知・推論・行動が一体化</h3>
+<h2>21 シナリオ②「技術的断絶リスク」:標準化遅延・地政学分断・半導体制約</h2>
+<h2>22 シナリオ③「非対称な地域展開」:神経網密度の地域格差</h2>
+<h2>23 シナリオを分岐させる先行指標とトリガー</h2>
+<h2>24 2030年の産業Substrateのビジョンと自律完成形(L5自律化の条件)</h2>
+<h2>25 認知能力を獲得する臨界点:INCとAI-RAN統合時のSubstrateとNoeticの境界消失</h2>
+<h2>26 2027〜2030年の主要マイルストーンとKPIツリー</h2>
+<h2>27 リスクマトリクス(技術・規制・サイバー・人材・財務・地政学)</h2>
+<h2>28 参入・提携・投資・撤退の意思決定フレームワーク</h2>
+<h2>29 実装ロードマップ(短期・中期・長期)</h2>
+<h2>30 経営層向け示唆と現場部門向け実務含意</h2>
+<p>［以上］</p></main></body></html>

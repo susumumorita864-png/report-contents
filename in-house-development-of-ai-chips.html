@@ -1,132 +1,277 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>In-house development of AI chips</title>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: 'Meiryo', 'Yu Gothic', 'Hiragino Kaku Gothic ProN', sans-serif;
-      font-size: 13px;
-      line-height: 1.25;
-      color: #333;
-      background-color: #fcfcf9;
-      padding: 12px;
-    }
-    .container {
-      max-width: 880px;
-      margin: 0 auto;
-      background-color: white;
-      padding: 18px 20px;
-      border-radius: 10px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
-    }
-    h1 {
-      font-size: 17px;
-      color: #32808d;
-      border-bottom: 1px solid #32808d;
-      padding-bottom: 7px;
-      margin-bottom: 14px;
-      font-weight: bold;
-      line-height: 1.2;
-      letter-spacing: 0.01em;
-    }
-    h2 {
-      font-size: 13px;
-      color: #333;
-      margin-top: 14px;
-      margin-bottom: 8px;
-      padding-left: 0;
-      font-weight: bold;
-      line-height: 1.2;
-    }
-    h3 {
-      font-size: 13px;
-      color: #626c71;
-      margin-top: 14px;
-      margin-bottom: 8px;
-      padding-left: 20px;
-      font-weight: normal;
-      line-height: 1.2;
-    }
-    h4, h5, h6 {
-      font-size: 13px;
-      font-weight: bold;
-      margin-top: 14px;
-      margin-bottom: 4px;
-      line-height: 1.2;
-    }
-    p {
-      margin-bottom: 7px;
-      font-size: 1em;
-      line-height: 1.25;
-    }
-    ul {
-      list-style-type: none;
-      padding-left: 0;
-      margin-bottom: 10px;
-      font-size: 13px;
-      line-height: 1.25;
-    }
-    li {
-      padding: 4px 0;
-      padding-left: 13px;
-      border-bottom: 1px solid #eee;
-      position: relative;
-      font-size: 13px;
-      line-height: 1.25;
-    }
-    li:before {
-      content: "▸";
-      position: absolute;
-      left: 0;
-      color: #32808d;
-      font-weight: bold;
-      font-size: 12px;
-    }
-    .level-2 {
-      padding-left: 20px;
-      font-size: 12px;
-      line-height: 1.15;
-    }
-    .level-3 {
-      padding-left: 26px;
-      font-size: 11px;
-      color: #626c71;
-      line-height: 1.15;
-    }
-    .level-4 {
-      padding-left: 32px;
-      font-size: 11px;
-      color: #888;
-      line-height: 1.15;
-      margin-left: 0;
-    }
-    .h3-item {
-      padding: 0;
-      border-bottom: none;
-      padding-left: 0;
-      margin: 6px 0;
-      font-size: 13px;
-      line-height: 1.2;
-    }
-    .h3-item:before {
-      content: "";
-      display: none;
-    }
-    @media (max-width: 768px) {
-      body { padding: 7px; font-size: 12px; }
-      .container { padding: 6px 3px; }
-      h1 { font-size: 15px; }
-      h2 { font-size: 13px; }
-    }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <h1>In-house development of AI chips</h1>
-
-  </div>
-</body>
-</html>
+<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>in-house-development-of-ai-chips</title><style>
+* {box-sizing:border-box;margin:0;padding:0}
+body {font-family:Meiryo,'Yu Gothic',sans-serif;font-size:13px;line-height:1.4;color:#333;background:#fcfcf9;padding:12px}
+main {max-width:900px;margin:auto;padding:20px;background:white;border-radius:10px;box-shadow:0 2px 8px #0001;overflow-wrap:anywhere}
+.build {font-size:11px;font-weight:400;color:#666;background:#f0f7f8;padding:8px;margin-bottom:14px}
+h1 {font-size:20px;font-weight:700;color:#32808d;border-bottom:2px solid #32808d;padding-bottom:10px;margin:24px 0 18px}
+h1.title {margin-top:0;font-size:22px}
+h1.intro-heading {font-size:16px}
+h2 {font-size:16px;font-weight:700;color:#626c71;border-left:3px solid #32808d;padding-left:8px;margin:24px 0 10px}
+h3 {font-size:13px;font-weight:400;color:#333;margin:10px 0 6px 20px;white-space:pre-wrap}
+p {font-weight:400;margin-bottom:8px;white-space:pre-wrap}
+ul {list-style:none;margin-bottom:10px}
+li {font-weight:700;position:relative;padding:5px 0 5px 18px;border-bottom:1px solid #eee}
+li::before {content:'▸';position:absolute;left:0;color:#32808d}
+.level-2 {padding-left:32px}
+.level-3 {padding-left:46px;color:#626c71}
+@media(max-width:768px) {body{padding:7px} main{padding:14px} h1.title{font-size:19px} h2{font-size:15px}}
+</style></head><body><main><div class="build">書式改良版 v4.1 ／ 生成日時：2026-11-27 10:57:59</div><h1 class="title">in-house-development-of-ai-chips</h1><h1 class="intro-heading">【　緒言　】</h1>
+<h2>1 市場の現在地と成長エンジン:脱NVIDIA時代のシリコン内製革命</h2>
+<ul>
+<li>1.1 市場の主要トレンドと構造変化</li>
+</ul>
+<h3>①	脱NVIDIAへの渇望とハイパースケーラーによる独自AIシリコン開発の潮流</h3>
+<h3>②	汎用GPUから推論特化ASICへ:無駄を削ぎ落とす特化型シフト</h3>
+<h3>③	ソフトウェア・ハードウェア協調設計によるLLM・インフラ特性への最適化</h3>
+<h3>④	カスタムシリコン・エコシステム(Broadcom・Marvell等との協業モデル)の確立</h3>
+<h3>⑤	製造を持たない「究極のファブレス」と水平分業の前提</h3>
+<h3>⑥	垂直統合による戦略的自由度の獲得(アルゴリズムからラック設計まで)</h3>
+<h3>⑦	TCO最適化指標としてのワット当たり性能の徹底追求</h3>
+<h3>⑧	R&amp;Dコスト高騰による少数巨大テックへの寡占化</h3>
+<h3>⑨	経済安全保障と技術自立を軸とした中国勢の内製化</h3>
+<h3>⑩	先端パッケージングへの絶対的依存というボトルネック構造</h3>
+<h3>⑪	市場の現在地を示す成熟度マップ(研究・試作・限定導入・主力運用)</h3>
+<h3>⑫	成長領域と停滞領域の見取り図(推論ASIC・学習GPU・エッジNPU・汎用アクセラレータ)</h3>
+<ul>
+<li>1.2 市場規模・CAGR・収益ベース</li>
+</ul>
+<h3>①	世界AIチップ市場の規模と成長(2026年約1,251億ドルから2034年1兆ドル超の予測)</h3>
+<h3>②	調査機関別の市場規模・CAGR推計の比較と乖離要因</h3>
+<h3>③	学習市場と推論市場の規模比較と内製チップの浸透率</h3>
+<h3>④	カスタムASIC設計受託市場の規模と成長</h3>
+<h3>⑤	エッジAIチップ市場(スマホ・自動車・産業機器)の規模</h3>
+<h3>⑥	収益モデルの内訳(自社利用によるコスト削減、クラウド従量課金、設計受託、IPライセンス、チップレット外販)</h3>
+<h3>⑦	市場をリードするセグメント(用途別・チップ種別・事業者別・地域別)</h3>
+<h3>⑧	日本・米国・台湾・韓国・中国・欧州の市場規模と成長率の比較</h3>
+<h3>⑨	内製チップ出荷量とGPU出荷量の比率推移</h3>
+<h3>⑩	内製化による削減コストの試算モデル(TCO比較)</h3>
+<ul>
+<li>1.3 成長要因と市場機会</li>
+</ul>
+<h3>①	推論コストの爆発と運用コスト削減を目的とした内製化の加速</h3>
+<h3>②	モデル開発企業(OpenAI・Anthropic・DeepSeek等)への内製化の波及</h3>
+<h3>③	クラウド価格競争と自社製アクセラレータによる低価格インスタンス</h3>
+<h3>④	HBMカスタマイズ要求とメモリメーカーとの共同開発</h3>
+<h3>⑤	自動運転SoC・オンデバイスAIの内製化拡大</h3>
+<h3>⑥	台湾・韓国エコシステム(TSMC・HBM・ODM)への資金流入</h3>
+<h3>⑦	液冷・電力インフラ・データセンター関連への波及需要</h3>
+<h3>⑧	事業機会と投資優先領域のヒートマップ(技術×成熟度×収益性)</h3>
+<h3>⑨	技術・市場・政策の転換点と内製化の臨界点</h3>
+<h2>2 資本は何に賭けているか:投資・資金調達と未来の分岐点</h2>
+<ul>
+<li>2.1 投資・資金調達動向と関与機関</li>
+</ul>
+<h3>①	ハイパースケーラーのCAPEXとAIサーバー・内製チップ向け配分の推移</h3>
+<h3>②	チップ設計NRE(初期開発費)の規模と投資回収モデル</h3>
+<h3>③	Broadcom・Marvell・Arm等のイネーブラー企業への投資と業績</h3>
+<h3>④	Tenstorrent・Groq等ディープテックスタートアップのVC・CVC調達</h3>
+<h3>⑤	大手テックによる買収・出資・人材獲得(アクハイヤー)の動向</h3>
+<h3>⑥	政府補助金・国家プロジェクトによるAIチップ開発支援(米・日・中・欧・中東)</h3>
+<h3>⑦	ソブリンファンド・PEによるAIインフラ投資</h3>
+<h3>⑧	AIモデル企業とチップ・クラウド企業の循環投資・相互出資構造</h3>
+<h3>⑨	資金・設計・製造キャパシティのフロー図(投資家→クラウド→設計受託→ファウンドリ→データセンター)</h3>
+<h3>⑩	設備過剰・AIバブル懸念を判断する指標</h3>
+<ul>
+<li>2.2 近未来シナリオ:ベース・上振れ・下振れ</li>
+</ul>
+<h3>①	ベースシナリオ:2027〜2030年のGPUと内製チップのハイブリッド構成の定着</h3>
+<h3>②	上振れシナリオ:内製チップが推論市場の大半を占め、AI自律設計が加速</h3>
+<h3>③	下振れシナリオ:アルゴリズム陳腐化・NRE回収失敗・CoWoS逼迫・輸出規制による減速</h3>
+<h3>④	シナリオを分岐させる先行指標とトリガー(推論コスト、CoWoS枠、CUDA代替の普及、輸出規制)</h3>
+<h3>⑤	推論コストの劇的低下と内製チップの覇権</h3>
+<h3>⑥	チップレット・アズ・ア・サービスの誕生</h3>
+<h3>⑦	AIによる次世代AIチップの自律設計(自己進化ループ)</h3>
+<h3>⑧	ソブリンAIと国産独自チップの融合</h3>
+<h3>⑨	マルチベンダーAIクラスターの動的オーケストレーション</h3>
+<h3>⑩	オープンハードウェア標準(RISC-V・UXL Foundation)への回帰</h3>
+<h3>⑪	カスタマイズド・ロジックHBMの標準化</h3>
+<h3>⑫	アンビエント・エッジAIの爆発的普及</h3>
+<h3>⑬	ハイブリッド・コンピュート・ファウンドリの登場</h3>
+<h3>⑭	光電融合への完全移行(CPO商用化)</h3>
+<h2>3 設計思想の解剖:アーキテクチャとフレームワーク</h2>
+<ul>
+<li>3.1 内製化の意思決定と設計モデル</li>
+</ul>
+<h3>①	内製・協業・購入の意思決定ツリー(規模・NRE・時間軸)</h3>
+<h3>②	設計受託型(Broadcom・Marvell)と自社設計型の役割分担モデル</h3>
+<h3>③	Arm Neoverse・CSSを活用したIP組み合わせ型開発</h3>
+<h3>④	DSA(ドメイン特化アーキテクチャ)の設計原則</h3>
+<h3>⑤	アルゴリズム陳腐化リスクに備える柔軟性と特化度のバランス</h3>
+<h3>⑥	チップ・サーバー・ラック・冷却を統合するシステム協調設計</h3>
+<h3>⑦	内製化の段階モデル(IP調達→部分設計→フル設計→自社ラック)</h3>
+<h3>⑧	自社ワークロード分析とチップ要件定義の手法</h3>
+<ul>
+<li>3.2 設計自動化とAIエージェント</li>
+</ul>
+<h3>①	EDA大手3社の自律型チップ設計エージェントへの進化</h3>
+<h3>②	生成AIによるRTL生成・検証環境構築の高速化事例</h3>
+<h3>③	AI駆動型DTCOによるプロセスと回路の同時最適化</h3>
+<h3>④	PPA自動最適化とAIエージェントの活用範囲</h3>
+<h3>⑤	設計検証・サインオフにおける人間の関与と品質保証</h3>
+<h3>⑥	設計人材不足を補う自動化戦略</h3>
+<h3>⑦	エミュレーション・プロトタイピング基盤と検証期間短縮</h3>
+<h3>⑧	ファウンドリPDK・設計キットとの連携</h3>
+<h2>4 技術の最前線:演算・メモリ・実装・光のブレークスルー</h2>
+<ul>
+<li>4.1 演算アーキテクチャとメモリ</li>
+</ul>
+<h3>①	低精度・専用演算フォーマット(FP8・FP4・INT4)の実装</h3>
+<h3>②	カスタム・テンソルコアの設計と省電力化</h3>
+<h3>③	インメモリコンピューティング(IMC)と非ノイマン型アーキテクチャ</h3>
+<h3>④	HBM4世代とカスタムロジックベースダイ</h3>
+<h3>⑤	推論特化LPU型アーキテクチャ(Groq・Tenstorrent等)の特性</h3>
+<h3>⑥	Transformer・MoE最適化とモデルトレンド変化への適応</h3>
+<h3>⑦	スパース演算・量子化・蒸留とハードウェアの協調</h3>
+<h3>⑧	オンチップSRAM・キャッシュ階層とメモリ帯域設計</h3>
+<h3>⑨	学習用と推論用チップのアーキテクチャ分岐</h3>
+<ul>
+<li>4.2 実装・プロセス・光電融合</li>
+</ul>
+<h3>①	CoWoS・2.5D/3D先端パッケージングとインターポーザー</h3>
+<h3>②	UCIeによるチップレット・インターコネクト</h3>
+<h3>③	BSPDNを含む2nm以降のプロセス技術</h3>
+<h3>④	シリコンフォトニクス・CPOによるチップ間通信の光化</h3>
+<h3>⑤	液冷・高発熱チップ向けファシリティ協調設計</h3>
+<h3>⑥	Known Good Dieとテスト・品質保証技術</h3>
+<h3>⑦	スケールアップ・スケールアウト向けスイッチ・ネットワーク技術</h3>
+<h3>⑧	ラックスケール・ウェーハスケール実装</h3>
+<h3>⑨	電源供給・電力密度・熱設計の限界</h3>
+<h2>5 つながる力:ソフトウェア・エコシステムとバリューチェーン</h2>
+<ul>
+<li>5.1 ソフトウェアスタックとCUDA対抗</li>
+</ul>
+<h3>①	CUDAの牙城とその対抗軸(PyTorch・OpenXLA・Triton)</h3>
+<h3>②	オープンAIコンパイラ技術と多様なチップへの最適化</h3>
+<h3>③	UXL Foundation等のオープンコンソーシアムの動き</h3>
+<h3>④	マルチチップ環境での仮想化・オーケストレーション層</h3>
+<h3>⑤	開発者エコシステム獲得のためのツール・移植支援</h3>
+<h3>⑥	モデル変換・カーネル最適化の自動化とAI活用</h3>
+<h3>⑦	推論サービングフレームワークとチップの協調</h3>
+<ul>
+<li>5.2 サプライチェーンと連携構造</li>
+</ul>
+<h3>①	ファウンドリ・OSAT・HBMメーカー・ODMの分業構造</h3>
+<h3>②	Direct-to-Cloudによるカスタムサーバー納入の拡大</h3>
+<h3>③	ファウンドリのカスタマーサポート強化とテープアウト受託</h3>
+<h3>④	設計IP・SerDes・インターフェースIPの供給構造</h3>
+<h3>⑤	HBM・基板・ガラス基板・材料の供給制約と調達戦略</h3>
+<h3>⑥	技術・データ・資金・価値のフロー構造図</h3>
+<h2>6 勢力図を読む:競争環境と主要プレーヤー</h2>
+<ul>
+<li>6.1 ハイパースケーラー・モデル開発企業の戦略</li>
+</ul>
+<h3>①	Google:TPUの10年超の先行優位とGeminiへの最適化</h3>
+<h3>②	AWS:Inferentia・TrainiumとAnnapurna Labsによる垂直統合</h3>
+<h3>③	Microsoft:Maia・CobaltとOpenAI運用コスト削減</h3>
+<h3>④	Meta:MTIAとLlama・レコメンデーション最適化</h3>
+<h3>⑤	Apple:Apple Silicon・Neural Engineによるオンデバイス内製</h3>
+<h3>⑥	Tesla:Dojo・FSDチップによる車載・学習の垂直統合</h3>
+<h3>⑦	OpenAI・Anthropic・DeepSeek等のモデル企業のチップ戦略</h3>
+<h3>⑧	Oracle・CoreWeave等のGPUクラウド・ネオクラウドの対応</h3>
+<h3>⑨	ByteDance・Alibaba・Tencent・Baiduの内製チップ戦略</h3>
+<ul>
+<li>6.2 半導体・IP・EDA・新興勢力の戦略</li>
+</ul>
+<h3>①	NVIDIA:Blackwellによる性能引き上げとカスタム設計支援の模索</h3>
+<h3>②	AMD・Intel:オープン環境とカスタム対応による対抗</h3>
+<h3>③	Broadcom・Marvell:カスタムASICの最大イネーブラー</h3>
+<h3>④	MediaTek・Alchip・GUC等のASIC設計サービス企業</h3>
+<h3>⑤	Arm:Neoverse・CSSによるビジネスモデル高度化</h3>
+<h3>⑥	TSMC:CoWoS・カスタムAIチップ受託製造の独占的地位</h3>
+<h3>⑦	Samsung・Intel Foundry:第二のファウンドリ選択肢としての位置づけ</h3>
+<h3>⑧	SK hynix・Samsung・MicronのカスタムHBM戦略</h3>
+<h3>⑨	Huawei・Alibaba等の中国国産AIチップ(Ascend・含光)</h3>
+<h3>⑩	Synopsys・Cadence・Siemens EDAの戦略</h3>
+<h3>⑪	Tenstorrent・Groq・Cerebras・SambaNova等のディープテックベンチャー</h3>
+<h3>⑫	競争ポジションマップ(ハイパースケーラー型/設計受託型/GPU型/新興特化型)</h3>
+<ul>
+<li>6.3 日本企業・競争力の源泉</li>
+</ul>
+<h3>①	日本の装置・素材・基板メーカーが担う内製化ブームの裏方役</h3>
+<h3>②	Preferred Networks・Rapidus・国内AIチップ開発の動向</h3>
+<h3>③	国内クラウド・通信・自動車企業の内製チップ戦略</h3>
+<h3>④	ソニー・ルネサス・キオクシア等の関連プレーヤー</h3>
+<h3>⑤	日本の競争優位・劣位の整理と提携余地</h3>
+<h3>⑥	競争優位の源泉(ソフトスタック・設計人材・パッケージ枠・資本力)</h3>
+<h3>⑦	提携・M&amp;A・合弁の判断基準と撤退シグナル</h3>
+<h3>⑧	勢力図を動かす先行指標(CAPEX、テープアウト数、CoWoS配分、SW採用率)</h3>
+<h2>7 応用が広がる:用途別インサイトと実装の最前線</h2>
+<ul>
+<li>7.1 クラウド・データセンター</li>
+</ul>
+<h3>①	検索・生成AI統合(AI Overviews等)の推論コスト管理</h3>
+<h3>②	レコメンデーション(DLRM)の内製チップ移行</h3>
+<h3>③	AI API提供サービスのバックエンドオフロードと利益率改善</h3>
+<h3>④	社内ERP・AIエージェント向けプライベートクラウド</h3>
+<h3>⑤	液冷・電力・立地を含むデータセンター設計</h3>
+<h3>⑥	大規模学習クラスターにおける内製チップとGPUの使い分け</h3>
+<h3>⑦	AIエージェント・推論モデルの長文推論負荷とチップ要件</h3>
+<ul>
+<li>7.2 エッジ・自動車・ロボティクス</li>
+</ul>
+<h3>①	車両統合制御・自動運転SoCの完全内製</h3>
+<h3>②	オンデバイスAI・プライバシー保護NPU</h3>
+<h3>③	産業用ロボティクス・工場自動化向けエッジ推論チップ</h3>
+<h3>④	監視カメラ・スマート家電のアンビエントAI</h3>
+<h3>⑤	AI PC・スマートフォンのNPU内製と差別化</h3>
+<h3>⑥	医療・通信基地局・防衛など高信頼領域のAIチップ</h3>
+<h3>⑦	業務別ROIと導入効果の定量指標比較</h3>
+<h2>8 信頼性という最大の壁:課題・障壁と対処</h2>
+<ul>
+<li>8.1 技術・経営上の課題</li>
+</ul>
+<h3>①	CUDAエコシステムに対抗するソフトスタック普及の困難</h3>
+<h3>②	莫大なNREと回収リスク</h3>
+<h3>③	先端パッケージング生産枠の確保</h3>
+<h3>④	チップ設計人材の世界的枯渇と人件費高騰</h3>
+<h3>⑤	ハードウェア陳腐化リスク</h3>
+<h3>⑥	NVIDIAの年次刷新に対する継続的イノベーション維持</h3>
+<h3>⑦	初回シリコンの不具合・再テープアウトによる遅延コスト</h3>
+<h3>⑧	障壁の優先度と解消難易度のマトリクス</h3>
+<ul>
+<li>8.2 品質・運用・持続可能性</li>
+</ul>
+<h3>①	テスト・品質保証コストの増大とチップレット信頼性</h3>
+<h3>②	内製チップの運用・観測・故障解析体制</h3>
+<h3>③	電力・冷却・環境負荷とESG対応</h3>
+<h3>④	サプライチェーン集中リスク(TSMC・HBM)</h3>
+<h3>⑤	設計・製造データの機密保護</h3>
+<h3>⑥	ハードウェアセキュリティ・サイドチャネル・サプライチェーン攻撃対策</h3>
+<h2>9 ルールが変わる:政策・輸出管理・標準化</h2>
+<ul>
+<li>9.1 政策・輸出管理・地政学</li>
+</ul>
+<h3>①	米国の輸出管理規則と内製チップのグローバル展開制限</h3>
+<h3>②	中国の国産化政策と自給率向上</h3>
+<h3>③	ソブリンAI政策と国営データセンターの国産チップ配備</h3>
+<h3>④	台湾集中リスクとサプライチェーン再構築</h3>
+<h3>⑤	日本・EU・中東の半導体・AI政策と支援策</h3>
+<h3>⑥	規制施行時期と企業対応のタイムライン</h3>
+<ul>
+<li>9.2 標準化・知財・法制度</li>
+</ul>
+<h3>①	UCIe・RISC-V・UXL等の標準化動向</h3>
+<h3>②	AI生成設計の特許適格性と製造物責任</h3>
+<h3>③	カスタムチップ・IPのライセンスと権利帰属</h3>
+<h3>④	独占禁止・競争政策とエコシステム囲い込み</h3>
+<h3>⑤	環境規制・エネルギー規制と電力効率基準</h3>
+<h3>⑥	チップレット間のSEP・クロスライセンスと知財クリアランス</h3>
+<h2>10 2030年への航路:ロードマップ・KPI・アクションプラン</h2>
+<ul>
+<li>10.1 実装ロードマップとKPI</li>
+</ul>
+<h3>①	2027〜2030年の技術・市場・政策の転換点を示す段階別ロードマップ</h3>
+<h3>②	内製化フェーズ別マイルストーンと成功条件</h3>
+<h3>③	経営層のKPI(TCO削減率、内製比率、NRE回収期間、ワット当たり性能)</h3>
+<h3>④	現場部門のKPI(テープアウト期間、歩留まり、ソフト移植率、稼働率)</h3>
+<h3>⑤	パイロットから本番展開へのスケール戦略</h3>
+<h3>⑥	組織・人材・サプライチェーンの再設計</h3>
+<ul>
+<li>10.2 経営層・現場への示唆</li>
+</ul>
+<h3>①	経営層が今期決めるべき内製・協業・購入の判断</h3>
+<h3>②	事業責任者向けの優先領域・ポジション選定基準</h3>
+<h3>③	実務部門向けの設計・調達・品質チェックリスト</h3>
+<h3>④	注視すべき先行指標ダッシュボード</h3>
+<h3>⑤	ハイパースケーラー・設計受託・ファウンドリ・装置材料・投資家別の推奨アクション</h3>
+<p>［以上］</p></main></body></html>
